@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Construit feed.json (cartes et resultats Hexagone, cartes ARES) pour le widget Calendrier MMA."""
-import datetime, json, pathlib, re, time, urllib.parse, urllib.robotparser
+import datetime, json, pathlib, re, time, unicodedata, urllib.parse, urllib.robotparser
 import requests
 from bs4 import BeautifulSoup
 
@@ -22,6 +22,7 @@ FR = {"unanimous decision": "Décision unanime", "split decision": "Décision pa
       "majority decision": "Décision majoritaire", "decision": "Décision", "submission": "Soumission"}
 
 robots = {}
+fighter_links = []  # fiches combattants reperees sur les pages des galas
 
 def get(url):
     host = "{0.scheme}://{0.netloc}".format(urllib.parse.urlparse(url))
@@ -102,6 +103,10 @@ def hexagone():
     for url in links[:30]:
         try:
             page = get(url)
+            for tag in BeautifulSoup(page, "html.parser").find_all("a", href=True):
+                link = urllib.parse.urljoin(url, tag["href"]).split("#")[0]
+                if "/combattant/" in link and link not in fighter_links:
+                    fighter_links.append(link)
             lines = lines_of(page)
             text = " ".join(lines)
             d = re.search(r"(\d{2})\.(\d{2})\.(\d{4})\s*[,·]?\s*(\d{1,2}:\d{2}\s*[AP]M)?", text)
@@ -162,6 +167,62 @@ def debug(name, lines):
     (ROOT / "debug").mkdir(exist_ok=True)
     (ROOT / "debug" / f"{name}.txt").write_text("\n".join(lines), encoding="utf-8")
 
+def norm(name):
+    plain = unicodedata.normalize("NFD", name).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "", plain.lower())
+
+def parse_fighter(html, url):
+    soup = BeautifulSoup(html, "html.parser")
+    head = soup.find("h1")
+    name = " ".join(head.get_text(" ").split()) if head else ""
+    if not norm(name):
+        return None
+    info = {"name": name, "url": url}
+    images = [(urllib.parse.urljoin(url, i.get("data-src") or i.get("src") or ""), (i.get("alt") or "").strip())
+              for i in soup.find_all("img")]
+    # photo : l'image dont le texte alternatif est le nom du combattant ; drapeau : l'image suivante
+    for n, (src, alt) in enumerate(images):
+        if norm(alt) == norm(name) and "/uploads/" in src:
+            info["photo"] = src
+            if n + 1 < len(images):
+                flag, country = images[n + 1]
+                if "/uploads/" in flag and country and not re.search(r"(?i)hexagone|logo", country):
+                    info["flag"], info["country"] = flag, country
+            break
+    text = " ".join(lines_of(html))
+    size = re.search(r"\b(1[4-9]\d|2[01]\d)\s*cm\b", text)
+    age = re.search(r"\b(\d{2})\s*y/o", text)
+    record = [re.search(r"\b(\d+)\s+%s\b" % w, text, re.I) for w in ("Wins?", "Loss(?:es)?", "Draws?")]
+    if size:
+        info["heightCm"] = int(size[1])
+    if age:
+        info["age"] = int(age[1])
+    if record[0] and record[1]:
+        info["record"] = "-".join(r[1] if r else "0" for r in record)
+    return info
+
+def fighters(known):
+    today = datetime.date.today()
+    seen = {f.get("url"): f for f in known.values()}
+    done = 0
+    for url in fighter_links:
+        old = seen.get(url)
+        if old and (today - datetime.date.fromisoformat(old["checked"])).days < 7:
+            continue  # deja lu cette semaine
+        if done >= 120:
+            break  # le reste au prochain passage
+        done += 1
+        try:
+            info = parse_fighter(get(url), url)
+            if info:
+                key = norm(info["name"])
+                known[key] = {**known.get(key, {}), **info, "checked": today.isoformat()}
+        except Exception as err:
+            print("fiche illisible", url, err)
+    print("fiches lues :", done, "| combattants :", len(known),
+          "| avec photo :", sum(1 for f in known.values() if f.get("photo")))
+    return known
+
 def main():
     path = ROOT / "feed.json"
     data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
@@ -186,7 +247,7 @@ def main():
     events = sorted(merged.values(), key=lambda e: e["date"])
     if not events:
         raise SystemExit("Aucun gala lu : feed.json non modifie")
-    path.write_text(json.dumps({"sources": read, "events": events}, ensure_ascii=False, indent=1), encoding="utf-8")
+    path.write_text(json.dumps({"sources": read, "events": events, "fighters": fighters(data.get("fighters", {}))}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 if __name__ == "__main__":
     main()
