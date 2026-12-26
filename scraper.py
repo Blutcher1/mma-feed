@@ -92,6 +92,16 @@ def parse_hexagone(lines):
         last = ib + 1
     return fights
 
+WHEN = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})\W*(\d{1,2}:\d{2}\s*[AP]M)")
+
+def event_start(lines):
+    """La vraie date du gala est la seule suivie d'une heure ; le bandeau n'en a pas."""
+    for i in range(len(lines)):
+        found = WHEN.search(" ".join(lines[i:i + 3]))
+        if found and re.match(r".{0,8}?\d{2}\.\d{2}\.\d{4}", lines[i]):
+            return i, found
+    return 0, None
+
 def hexagone():
     html = get(HEX_LIST)
     links = []
@@ -108,11 +118,11 @@ def hexagone():
                 if "/combattant/" in link and link not in fighter_links:
                     fighter_links.append(link)
             lines = lines_of(page)
-            text = " ".join(lines)
-            d = re.search(r"(\d{2})\.(\d{2})\.(\d{4})\s*[,·]?\s*(\d{1,2}:\d{2}\s*[AP]M)?", text)
+            start, d = event_start(lines)
             if not d:
                 print("sans date :", url)
                 continue
+            lines = lines[start:]  # ignore le bandeau "Next event" place en haut de chaque page
             date = f"{d[3]}-{d[2]}-{d[1]}"
             title = BeautifulSoup(page, "html.parser").title
             name = re.split(r"\s+[-–|]\s+", title.get_text().strip())[0] if title else "Hexagone MMA"
@@ -226,7 +236,7 @@ def fighters(known):
 def main():
     path = ROOT / "feed.json"
     data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
-    old = data.get("events", [])
+    old = data.get("events", []) if data.get("v") == 2 else []  # repart de zero : l'ancien flux avait des dates fausses
     read = data.get("sources", {})  # date de la derniere lecture reussie par source
     merged = {(e["promo"], e["date"]): e for e in old}
     for source in (hexagone, ares):
@@ -247,7 +257,7 @@ def main():
     events = sorted(merged.values(), key=lambda e: e["date"])
     if not events:
         raise SystemExit("Aucun gala lu : feed.json non modifie")
-    path.write_text(json.dumps({"sources": read, "events": events, "fighters": fighters(data.get("fighters", {}))}, ensure_ascii=False, indent=1), encoding="utf-8")
+    path.write_text(json.dumps({"v": 2, "sources": read, "events": events, "fighters": fighters(data.get("fighters", {}))}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 if __name__ == "__main__":
     main()
