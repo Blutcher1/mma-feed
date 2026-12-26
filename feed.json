@@ -1,0 +1,119 @@
+{
+ "events": [
+  {
+   "promo": "hexagone",
+   "date": "2027-01-08",
+   "name": "HEXAGONE MMA 41",
+   "fights": [
+    {
+     "a": "Anthony Morel",
+     "b": "Paul Emmanuel Gnaze",
+     "cat": "Heavyweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Allan Landouzy",
+     "b": "Anass Mehraz",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:52 R2 7:00",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kassoum Kone",
+     "b": "Rade Novaković",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Agit Hamadyan",
+     "b": "Stefan Župarić",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mathilde Aschenbrenner",
+     "b": "Diana Muzychenko",
+     "cat": "Strawweight",
+     "w": "a",
+     "m": "Soumission R1 0:34",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Salvatore Prahin",
+     "b": "Arnaldo Moska",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R2 6:13",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "William Sifran",
+     "b": "Ibrahima N’Diaye",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R1 4:46",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "ares",
+   "date": "2027-01-16",
+   "time": "2027-01-16T19:00:00+01:00",
+   "name": "ARES 47 : Masmoudi vs Oudelha",
+   "lieu": "Palais des Sports, Marseille",
+   "fights": [
+    {
+     "a": "Walid Masmoudi",
+     "b": "Ghilas Oudelha",
+     "cat": "",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "ares",
+   "date": "2027-02-05",
+   "time": "2027-02-05T19:30:00+01:00",
+   "name": "ARES 48 : O'Connor vs Diakite",
+   "lieu": "Adidas Arena, Paris",
+   "fights": [
+    {
+     "a": "Josh O'Connor",
+     "b": "Modibo Diakite",
+     "cat": "",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  }
+ ]
+}
