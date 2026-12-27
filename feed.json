@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-27T13:21:57+00:00",
-  "ares": "2026-12-27T13:22:00+00:00",
-  "ksw": "2026-12-27T13:22:37+00:00",
-  "news": "2026-12-27T13:23:05+00:00"
+  "hexagone": "2026-12-27T18:54:25+00:00",
+  "ares": "2026-12-27T18:54:29+00:00",
+  "ksw": "2026-12-27T18:55:04+00:00",
+  "news": "2026-12-27T18:55:36+00:00"
  },
  "events": [
   {
@@ -2866,6 +2866,11 @@
  },
  "videos": [
   {
+   "id": "Mvw75xH4pvc",
+   "title": "BLINK AND YOU'LL MISS IT! ⚡| Taylor Lapilus v Mitch McKee | Full Fight | PFL Lyon",
+   "date": "2026-12-27T17:00:18Z"
+  },
+  {
    "id": "XLKBQRPhlg4",
    "title": "Carlos Prates vs Michael Morales 🔥 | Full Fight Marathon",
    "date": "2026-12-27T12:45:08Z"
@@ -4467,6 +4472,42 @@
   }
  ],
  "news": [
+  {
+   "title": "UFC Vegas 125 : Curtis Blaydes affronte Tyrell Fortune chez les poids lourds le 23 janvier",
+   "link": "https://mma-official.com/ufc-vegas-125-curtis-blaydes-affronte-tyrell-fortune-chez-les-poids-lourds-le-23-janvier/",
+   "source": "MMA Official",
+   "date": "2026-12-27T18:30:15+00:00",
+   "img": "",
+   "summary": "Curtis Blaydes affronte Tyrell Fortune en poids lourds à l'UFC Vegas 125, le 23 janvier. Une victoire rapprocherait Fortune du top 10 de la division.",
+   "frame": true
+  },
+  {
+   "title": "« Il deviendra champion un jour, mais pas le 30 janvier » : Carlos Prates prévient Michael Morales avant l’UFC 336",
+   "link": "https://boxemag.ouest-france.fr/ufc/il-deviendra-champion-un-jour-mais-pas-le-30-janvier-carlos-prates-previent-michael-morales-avant-lufc-336/",
+   "source": "Boxemag",
+   "date": "2026-12-27T17:41:17+00:00",
+   "img": "",
+   "summary": "Carlos Prates ne cache pas son respect pour Michael Morales, mais il est formel : le titre intérimaire des poids welters ne changera pas de mains le 30 janvier. Les deux hommes s’affrontent en co-main event de l’UFC 336, à la Scotiabank Arena de Toronto, et le Brésilien s’est confié à l’émission UFC on Paramount+, […] L’article « Il deviendra champion un jour, mais pas le 30 janvier » : Carlos Prates prévient Michael Morales avant l’UFC 336 est apparu en premier sur Boxemag .",
+   "frame": true
+  },
+  {
+   "title": "« Je ne sais vraiment pas comment j’arrive à faire le poids » : Michael Morales admet qu’il ne lui reste que peu de combats chez les poids welters",
+   "link": "https://boxemag.ouest-france.fr/ufc/je-ne-sais-vraiment-pas-comment-jarrive-a-faire-le-poids-michael-morales-admet-quil-ne-lui-reste-que-peu-de-combats-chez-les-poids-welters/",
+   "source": "Boxemag",
+   "date": "2026-12-27T17:29:08+00:00",
+   "img": "",
+   "summary": "Michael Morales le reconnaît lui-même : ses jours chez les poids welters sont comptés. L’Équatorien invaincu (19–0) affronte Carlos Prates pour le titre intérimaire de la catégorie en co-main event de l’UFC 336, le 30 janvier à la Scotiabank Arena de Toronto, et il s’est confié sur son rapport au poids à l’émission UFC on […] L’article « Je ne sais vraiment pas comment j’arrive à faire le poids » : Michael Morales admet qu’il ne lui reste que peu de combats chez les poids welters est apparu en premier sur Boxemag .",
+   "frame": true
+  },
+  {
+   "title": "UFC Vegas 125 : Curtis Blaydes vs Tyrell Fortune et deux autres combats officialisés pour la carte du 23 janvier",
+   "link": "https://boxemag.ouest-france.fr/ufc/ufc-vegas-125-curtis-blaydes-vs-tyrell-fortune-et-deux-autres-combats-officialises-pour-la-carte-du-23-janvier/",
+   "source": "Boxemag",
+   "date": "2026-12-27T17:26:49+00:00",
+   "img": "",
+   "summary": "L’UFC a officialisé l’ajout de trois combats à la carte de l’UFC Fight Night 297, aussi appelé UFC Vegas 125, prévu le 23 janvier au Meta APEX de Las Vegas. La soirée, la première de l’année au siège de l’organisation, sera menée par le choc des poids welters entre Gabriel Bonfim et Sean Brady. Chez […] L’article UFC Vegas 125 : Curtis Blaydes vs Tyrell Fortune et deux autres combats officialisés pour la carte du 23 janvier est apparu en premier sur Boxemag .",
+   "frame": true
+  },
   {
    "title": "Une organisation pourrait menacer la domination de l’UFC en 2027",
    "link": "https://lasueur.com/organisation-pourrait-menacer-domination-ufc-2027-27-12-2026",
