@@ -1,25 +1,2998 @@
-name: feed
-on:
-  schedule:
-    - cron: "17 */6 * * *"
-  workflow_dispatch:
-permissions:
-  contents: write
-jobs:
-  feed:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install requests beautifulsoup4
-      - run: python scraper.py
-        env:
-          YT_API_KEY: ${{ secrets.YT_API_KEY }}
-      - name: Publier
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A feed.json debug
-          git diff --cached --quiet || (git commit -m "Mise a jour du flux" && git push)
+{
+ "v": 2,
+ "sources": {
+  "hexagone": "2026-12-27T13:00:02+00:00",
+  "ares": "2026-12-27T13:00:05+00:00",
+  "ksw": "2026-12-27T13:00:40+00:00",
+  "news": "2026-12-27T13:01:05+00:00"
+ },
+ "events": [
+  {
+   "promo": "hexagone",
+   "date": "2026-03-06",
+   "name": "HEXAGONE MMA 41",
+   "fights": [
+    {
+     "a": "Anthony Morel",
+     "b": "Paul Emmanuel Gnaze",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:52",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Allan Landouzy",
+     "b": "Anass Mehraz",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:52 R2 7:00",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kassoum Kone",
+     "b": "Rade Novaković",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Agit Hamadyan",
+     "b": "Stefan Župarić",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mathilde Aschenbrenner",
+     "b": "Diana Muzychenko",
+     "cat": "Strawweight",
+     "w": "a",
+     "m": "Soumission R1 0:34",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Salvatore Prahin",
+     "b": "Arnaldo Moska",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R2 6:13",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "William Sifran",
+     "b": "Ibrahima N’Diaye",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R1 4:46",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-03-06T19:00:00+01:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-03-26",
+   "name": "HEXAGONE MMA 42",
+   "fights": [
+    {
+     "a": "Norbert Novenyi Jr",
+     "b": "Clement Giordanengo",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R1 4:39",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Océane Samson",
+     "b": "María Rodríguez",
+     "cat": "Strawweight",
+     "w": "a",
+     "m": "KO/TKO R1 4:39 R1 4:20",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mădălin Pîrvulescu",
+     "b": "Stéphane Coignon",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "Soumission R1 1:42",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Zelimkhan Umarov",
+     "b": "Adel Ain Zerga",
+     "cat": "Flyweight",
+     "w": "a",
+     "m": "Soumission R1 0:28",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Olivier Fleurmon",
+     "b": "Alex Hue",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Tom Belmont",
+     "b": "Kenzi Khouadra",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Soumission R2 8:50",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-03-26T19:00:00+01:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-04-02",
+   "name": "HEXAGONE MMA SERIES",
+   "fights": [
+    {
+     "a": "Arnaud Prigent",
+     "b": "Alan Cordeiro",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kevin Del",
+     "b": "Bastien Petit",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Haik Khodedanian",
+     "b": "Raphael Mebenga",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R1 0:15",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Laetitia Gallardo",
+     "b": "Laurane Maamar",
+     "cat": "",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-04-02T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-04-11",
+   "name": "HEXAGONE MMA 43",
+   "fights": [
+    {
+     "a": "MATTHIEU LETHO DUCLOS",
+     "b": "Ilian Bouafia",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R1 1:04",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Bafodé Gassama",
+     "b": "Lajos Papp",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "KO/TKO R1 1:04 R5",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Souhil Arezki",
+     "b": "Maximilien Vallot",
+     "cat": "Flyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "ALIX JEANGUILLAUME",
+     "b": "Christopher Odena",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "KO/TKO R3 4:52",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mathieu Szymborski",
+     "b": "Michal Jelínek",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Soumission R1 2:43",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Abdul Hussainkhil",
+     "b": "Alan Nkeletela",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-04-11T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-04-25",
+   "name": "HEXAGONE MMA SERIES",
+   "fights": [
+    {
+     "a": "Romain Debienne",
+     "b": "Adam Jankowski",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:48",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Alexandra Tekenah",
+     "b": "Jenethzareth McTurk",
+     "cat": "Flyweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:48 R3",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mathys Duragrin",
+     "b": "Heimo Gregório",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Soumission R2 7:11",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "William Sifran",
+     "b": "Samuel Akesse",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Shirzay Toraby",
+     "b": "Sabir Talmoust",
+     "cat": "Flyweight",
+     "w": "a",
+     "m": "Soumission R3 10:56",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-04-25T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-05-29",
+   "name": "HEXAGONE MMA 44",
+   "fights": [
+    {
+     "a": "Oualy Tandia",
+     "b": "Romain Debienne",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "KO/TKO R3 12:57",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Davy Gallon",
+     "b": "WILSON VARELA",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R3 12:57 R3",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Théo Ulrich",
+     "b": "Nicolae Bivol",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "NIKA KOBAKHIDZE",
+     "b": "Magomed Abdulaev",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Soumission R4 19:02",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Veronika Zajícová",
+     "b": "María Rodríguez",
+     "cat": "Strawweight",
+     "w": "a",
+     "m": "Soumission R1 1:49",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Magomed Umalov",
+     "b": "Ibrahima Dosso",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-05-29T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-06-12",
+   "name": "HEXAGONE MMA 45",
+   "fights": [
+    {
+     "a": "Anzor Baybatyrov",
+     "b": "Paul Denis Navero",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "KO/TKO R1 1:38",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Samba Sima",
+     "b": "Leonardo de Oliveira",
+     "cat": "Flyweight",
+     "w": "a",
+     "m": "KO/TKO R1 1:38 R1 3:46",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Damien Lapilus",
+     "b": "Ryan Eren Agbo",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Anas Azizoun",
+     "b": "Youssouf Ouattara",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R2 9:38",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Muhammed-Fatih Ozturk",
+     "b": "Nezar Bahaji",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:07",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Allan Landouzy",
+     "b": "Abdul Hussainkhil",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Malik Bendaho",
+     "b": "Guillaume Delattre",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "NESSIM KHETTOU",
+     "b": "Mazri Ammar",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Soumission R1 3:20",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Tamerlan Albiekov",
+     "b": "Samuele Di Guardo",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:30",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-06-12T19:00:00+02:00"
+  },
+  {
+   "promo": "ksw",
+   "date": "2026-07-18",
+   "time": "2026-07-18T19:00:00+02:00",
+   "name": "KSW 120",
+   "lieu": "Polsat Plus Arena, Gdynia",
+   "fights": [
+    {
+     "a": "Bartosz Leśko",
+     "b": "Rafał Haratyk",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Artur Szpilka",
+     "b": "Augusto Sakai",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Sebastian Przybysz",
+     "b": "Edgars Skrīvers",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Adam Niedźwiedź",
+     "b": "Mateusz Pawlik",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Rayla Nascimento",
+     "b": "Laura Grzyb",
+     "cat": "Women's flyweight",
+     "w": "a",
+     "m": "Soumission R2 4:42",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Maciej Różański",
+     "b": "Ibragim Chuzhigaev",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "KO/TKO R2 3:59",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Przemysław Górny",
+     "b": "Grzegorz Stabach",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Oskar Stachura",
+     "b": "Mateusz Balko",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-09-12",
+   "name": "HEXAGONE MMA",
+   "fights": [
+    {
+     "a": "Anzor Baybatyrov",
+     "b": "Božidar Trivunović",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "KO/TKO R1 0:44",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Alan Baudot",
+     "b": "Lamine Sene",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "KO/TKO R1 0:44 R3",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Veronika Zajícová",
+     "b": "Laetitia Gallardo",
+     "cat": "Strawweight",
+     "w": "a",
+     "m": "Soumission R1 3:33",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Souhil Arezki",
+     "b": "Zelimkhan Umarov",
+     "cat": "Flyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mouhamed Gueye",
+     "b": "Jozef Jaloviar",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:43",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Jonathan Garcia",
+     "b": "Alan Cordeiro",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "KO/TKO R2 6:24",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Hugo Boigeol Baggioni",
+     "b": "Haik Khodedanian",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R3 13:52",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-09-12T19:00:00+02:00"
+  },
+  {
+   "promo": "ksw",
+   "date": "2026-09-19",
+   "time": "2026-09-19T19:00:00+02:00",
+   "name": "KSW 121",
+   "lieu": "Liberec, Czechy",
+   "fights": [
+    {
+     "a": "Štefan Vojčák",
+     "b": "Marcin Wójcik",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "KO/TKO R4 2:36",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Michał Michalski",
+     "b": "Radosław Paczuski",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "Soumission R1 4:15",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kacper Formela",
+     "b": "Leo Brichta",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision majoritaire",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Muslim Tulshaev",
+     "b": "Kacper Koziorzębski",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Josef Štummer",
+     "b": "Łukasz Charzewski",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Décision partagée",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Małgorzata Popowicz",
+     "b": "Hanka Gelnarová",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R3 1:50",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Borys Dzikowski",
+     "b": "Adrian Dudek",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R2 5:00",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Dominik Zadora",
+     "b": "Samuel Bílý",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-09-25",
+   "name": "HEXAGONE MMA 47",
+   "fights": [
+    {
+     "a": "Nicolae Bivol",
+     "b": "David Sipra",
+     "cat": "Titre Lightweight",
+     "w": "a",
+     "m": "KO/TKO R1 1:40",
+     "ha": {},
+     "hb": {},
+     "rounds": 5
+    },
+    {
+     "a": "Elie Caille",
+     "b": "Mahamadou Soukouna",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "KO/TKO R1 1:40 R3",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Tomáš Galko",
+     "b": "Axel Alfandari",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Soumission R2 8:46",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "NESSIM KHETTOU",
+     "b": "Mohammed Amine Moufrij",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "KO/TKO R3 11:07",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Ugo Vidal",
+     "b": "Morgan Thong",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "KO/TKO R1 4:21",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Morgane Dehaye",
+     "b": "Alison Canot",
+     "cat": "Flyweight",
+     "w": "a",
+     "m": "KO/TKO R1 0:57",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Quentin Arola",
+     "b": "Azevedo Junior",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "KO/TKO R1 1:54",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-09-25T19:00:00+02:00"
+  },
+  {
+   "promo": "ksw",
+   "date": "2026-10-10",
+   "time": "2026-10-10T19:00:00+02:00",
+   "name": "KSW 122",
+   "lieu": "Hala Podpromie, Rzeszów",
+   "fights": [
+    {
+     "a": "Vitalii Yakymenko",
+     "b": "Marcelo Morelli",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R5 1:09",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Andrzej Grzebyk",
+     "b": "Laïd Zerhouni",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "Décision majoritaire",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Adam Soldaev",
+     "b": "Mateusz Makarowski",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R1 4:17",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Wilson Varela",
+     "b": "Marian Ziółkowski",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Soumission R1 3:40",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Igor Włodarczyk",
+     "b": "Welisson Paiva",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Szymon Bajor",
+     "b": "Kacper Paczóski",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Andrzej Karkula",
+     "b": "Kamil Korzeniowski",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kristians Boguzs",
+     "b": "Kacper Cholewa",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R3 1:36",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Sergiusz Zając",
+     "b": "Salim El Ouassaidi",
+     "cat": "Catchweight",
+     "w": "a",
+     "m": "KO/TKO R1 1:09",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-10-24",
+   "name": "HEXAGONE MMA 48",
+   "fights": [
+    {
+     "a": "Leopold Goi",
+     "b": "Samba Sima",
+     "cat": "Titre Bantamweight",
+     "w": "a",
+     "m": "KO/TKO R4 19:55",
+     "ha": {},
+     "hb": {},
+     "rounds": 5
+    },
+    {
+     "a": "Paul Denis Navero",
+     "b": "Bilal Labid",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "KO/TKO R4 19:55 R3",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Arnaud Prigent",
+     "b": "Ibrahim Diallo",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Soumission R1 2:22",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Alex Hue",
+     "b": "Pierre Manzo",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Saber Cherifi",
+     "b": "Axel Jean Alphonse",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mahamade Demba Samba",
+     "b": "Dany Gbeassor",
+     "cat": "Catchweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:23",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-10-24T19:00:00+02:00"
+  },
+  {
+   "promo": "ksw",
+   "date": "2026-11-21",
+   "time": "2026-11-21T19:00:00+01:00",
+   "name": "KSW 123",
+   "lieu": "Enea Arena, Szczecin",
+   "fights": [
+    {
+     "a": "Marcin Held",
+     "b": "Valeriu Mircea",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Marian Ziółkowski",
+     "b": "Roman Szymański",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "KO/TKO R1 3:31",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Madars Fleminas",
+     "b": "Mateusz Pawlik",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kamil Szkaradek",
+     "b": "Rogério Bontorin",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R1 2:33",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Oleksandr Moisa",
+     "b": "Wojciech Kawa",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R2 2:55",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Oskar Szczepaniak",
+     "b": "Arbi Dzhambulatov",
+     "cat": "Catchweight",
+     "w": "a",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Dominik Dymiński",
+     "b": "Przemysław Górny",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Soumission R1 2:01",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Maciej Kazieczko",
+     "b": "Bohdan Danylko",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Alain Van De Merckt",
+     "b": "Szymon Herrmann",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "hexagone",
+   "date": "2026-11-27",
+   "name": "HEXAGONE MMA 49",
+   "fights": [
+    {
+     "a": "Davy Gallon",
+     "b": "Théo Ulrich",
+     "cat": "",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Tamerlan Albiekov",
+     "b": "Anthony Morel",
+     "cat": "Titre Heavyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 5
+    },
+    {
+     "a": "Antero dos Santos",
+     "b": "Georges N’Goma",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:55",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Allan Landouzy",
+     "b": "Benjamin Molnar",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R3 11:45",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Vaclav Zemla",
+     "b": "Louis Bokola",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Soumission R2 7:50",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Océane Samson",
+     "b": "Laetitia Gallardo",
+     "cat": "Catchweight",
+     "w": "a",
+     "m": "KO/TKO R1 3:10",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kalim Mastouri",
+     "b": "Mathieu Abbé",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Soumission R1 1:02",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mathieu Szymborski",
+     "b": "Olivier Fleurmon",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Soumission R2 9:28",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2026-11-27T19:00:00+01:00"
+  },
+  {
+   "promo": "ksw",
+   "date": "2026-12-19",
+   "time": "2026-12-19T19:00:00+01:00",
+   "name": "KSW 124",
+   "lieu": "Prezero Arena, Gliwice",
+   "fights": [
+    {
+     "a": "Piotr Kuberski",
+     "b": "Paweł Pawlak",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R3 2:33",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Patryk Kaczmarczyk",
+     "b": "Josef Štummer",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Soumission R4 0:27",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Artur Szpilka",
+     "b": "Štefan Vojčák",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "KO/TKO R1 0:18",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Rafał Haratyk",
+     "b": "Andi Vrtačić",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R3 1:45",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Oleksii Polishchuk",
+     "b": "Souheil Kaouchen",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "KO/TKO R1 4:02",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Adam Niedźwiedź",
+     "b": "Dawid Kuczmarski",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Soumission R1 3:52",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Aleksander Winiarski",
+     "b": "Kacper Sochacki",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:19",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Daniel Tărchilă",
+     "b": "Michał Domin",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:25",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Karol Durszlewicz",
+     "b": "Nazariy Yuriv",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision partagée",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Grzegorz Kowalski",
+     "b": "Jakub Cichowicz",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R2 1:35",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-01-08",
+   "name": "HEXAGONE MMA 50",
+   "fights": [
+    {
+     "a": "NIKA KOBAKHIDZE",
+     "b": "Damien Lapilus",
+     "cat": "Titre Featherweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 5
+    },
+    {
+     "a": "Samba Sima",
+     "b": "Uuganbayar Batsukh",
+     "cat": "Titre Flyweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 5
+    },
+    {
+     "a": "Romain Debienne",
+     "b": "Christopher Odena",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mouhamed Gueye",
+     "b": "Danny Hartwell",
+     "cat": "Light heavyweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "William Sifran",
+     "b": "Oliver Buendia",
+     "cat": "Middleweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Ihsan Guerard",
+     "b": "Hordy Tandala",
+     "cat": "Featherweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Abdul Hussainkhil",
+     "b": "Jonathan Mavakala",
+     "cat": "Bantamweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ],
+   "time": "2027-01-08T19:00:00+01:00"
+  },
+  {
+   "promo": "ares",
+   "date": "2027-01-16",
+   "time": "2027-01-16T19:30:00+01:00",
+   "name": "ARES 47 : Masmoudi vs Oudelha",
+   "lieu": "Palais des Sports, Marseille",
+   "fights": [
+    {
+     "a": "Walid Masmoudi",
+     "b": "Ghilas Oudelha",
+     "cat": "",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "ksw",
+   "date": "2027-01-23",
+   "time": "2027-01-23T19:00:00+01:00",
+   "name": "KSW 125",
+   "lieu": "Atm Studio, Warszawa",
+   "fights": [
+    {
+     "a": "Bartosz Leśko",
+     "b": "Maciej Różański",
+     "cat": "Light heavyweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Sara Luzar-Smajić",
+     "b": "Myllena Messias",
+     "cat": "Women's bantamweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Radosław Paczuski",
+     "b": "Bartosz Kurek",
+     "cat": "Middleweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Ewelina Woźniak",
+     "b": "Chiara Penco",
+     "cat": "Women's strawweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mariusz Książkiewicz",
+     "b": "Ibragim Chuzhigaev",
+     "cat": "Light heavyweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Edgars Skrīvers",
+     "b": "Marcello Morelli",
+     "cat": "Bantamweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Nacim Belhouachi",
+     "b": "Wojciech Kazieczko",
+     "cat": "Featherweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Jan Mašek",
+     "b": "Slimen Hassaini",
+     "cat": "Featherweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "ares",
+   "date": "2027-02-05",
+   "time": "2027-02-05T19:30:00+01:00",
+   "name": "ARES 48 : O'Connor vs Diakite",
+   "lieu": "Adidas Arena, Paris",
+   "fights": [
+    {
+     "a": "Josh O'Connor",
+     "b": "Modibo Diakite",
+     "cat": "",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-02-06",
+   "name": "HEXAGONE MMA 51",
+   "fights": [],
+   "time": "2027-02-06T19:00:00+01:00"
+  },
+  {
+   "promo": "ksw",
+   "date": "2027-02-20",
+   "time": "2027-02-20T19:00:00+01:00",
+   "name": "KSW 126",
+   "lieu": "Hala Orbita, Wrocław",
+   "fights": [
+    {
+     "a": "Adrian Bartosiński",
+     "b": "Tymoteusz Łopaczyk",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Michał Michalski",
+     "b": "TBA",
+     "cat": "Middleweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Łukasz Charzewski",
+     "b": "TBA",
+     "cat": "Featherweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-03-19",
+   "name": "HEXAGONE MMA SERIES WINAMAX",
+   "fights": [],
+   "time": "2027-03-19T19:00:00+01:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-04-02",
+   "name": "HEXAGONE MMA WINAMAX",
+   "fights": [],
+   "time": "2027-04-02T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-04-10",
+   "name": "HEXAGONE MMA WINAMAX",
+   "fights": [],
+   "time": "2027-04-10T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-04-17",
+   "name": "HEXAGONE MMA WINAMAX",
+   "fights": [],
+   "time": "2027-04-17T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-04-23",
+   "name": "HEXAGONE MMA SERIES WINAMAX",
+   "fights": [],
+   "time": "2027-04-23T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-05-07",
+   "name": "HEXAGONE MMA",
+   "fights": [],
+   "time": "2027-05-07T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-05-29",
+   "name": "HEXAGONE MMA WINAMAX",
+   "fights": [],
+   "time": "2027-05-29T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-06-04",
+   "name": "HEXAGONE MMA WINAMAX",
+   "fights": [],
+   "time": "2027-06-04T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-06-18",
+   "name": "HEXAGONE MMA SERIES WINAMAX",
+   "fights": [],
+   "time": "2027-06-18T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-09-24",
+   "name": "HEXAGONE MMA WINAMAX",
+   "fights": [],
+   "time": "2027-09-24T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-10-01",
+   "name": "HEXAGONE MMA WINAMAX",
+   "fights": [],
+   "time": "2027-10-01T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-10-16",
+   "name": "HEXAGONE MMA SERIES WINAMAX",
+   "fights": [],
+   "time": "2027-10-16T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-10-22",
+   "name": "HEXAGONE MMA",
+   "fights": [],
+   "time": "2027-10-22T19:00:00+02:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-11-19",
+   "name": "HEXAGONE MMA WINAMAX",
+   "fights": [],
+   "time": "2027-11-19T19:00:00+01:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-12-03",
+   "name": "HEXAGONE MMA SERIES WINAMAX",
+   "fights": [],
+   "time": "2027-12-03T19:00:00+01:00"
+  },
+  {
+   "promo": "hexagone",
+   "date": "2027-12-10",
+   "name": "HEXAGONE MMA SERIES WINAMAX",
+   "fights": [],
+   "time": "2027-12-10T19:00:00+01:00"
+  }
+ ],
+ "fighters": {
+  "nikakobakhidze": {
+   "name": "NIKA KOBAKHIDZE",
+   "url": "https://hexagonemma.fr/en/combattant/nika-kobaxidze-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Kobakhidze-ceinture.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/georgia.png",
+   "country": "Georgia",
+   "heightCm": 180,
+   "age": 31,
+   "record": "8-3-0",
+   "checked": "2026-12-26"
+  },
+  "damienlapilus": {
+   "name": "Damien Lapilus",
+   "url": "https://hexagonemma.fr/en/combattant/damien-lapilus-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Lapilus.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 173,
+   "age": 37,
+   "record": "22-15-3",
+   "checked": "2026-12-26"
+  },
+  "sambasima": {
+   "name": "Samba Sima",
+   "url": "https://hexagonemma.fr/en/combattant/samba-sima-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Sima.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 174,
+   "age": 23,
+   "record": "4-1-0",
+   "checked": "2026-12-26"
+  },
+  "uuganbayarbatsukh": {
+   "name": "Uuganbayar Batsukh",
+   "url": "https://hexagonemma.fr/en/combattant/uuganbayar-batsukh-2/",
+   "record": "5-1-0",
+   "checked": "2026-12-26"
+  },
+  "romaindebienne": {
+   "name": "Romain Debienne",
+   "url": "https://hexagonemma.fr/en/combattant/4444-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Debienne.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/12/france.png",
+   "country": "France",
+   "heightCm": 177,
+   "age": 30,
+   "record": "12-8-0",
+   "checked": "2026-12-26"
+  },
+  "christopherodena": {
+   "name": "Christopher Odena",
+   "url": "https://hexagonemma.fr/en/combattant/christopher-odena-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Odena-2.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 186,
+   "record": "4-3-0",
+   "checked": "2026-12-26"
+  },
+  "mouhamedgueye": {
+   "name": "Mouhamed Gueye",
+   "url": "https://hexagonemma.fr/en/combattant/mouhamed-gueye-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-7.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/07/senegal.png",
+   "country": "Senegal",
+   "age": 23,
+   "record": "3-0-0",
+   "checked": "2026-12-26"
+  },
+  "dannyhartwell": {
+   "name": "Danny Hartwell",
+   "url": "https://hexagonemma.fr/en/combattant/danny-hartwell-2/",
+   "record": "5-1-0",
+   "checked": "2026-12-26"
+  },
+  "williamsifran": {
+   "name": "William Sifran",
+   "url": "https://hexagonemma.fr/en/combattant/william-sifran-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Sifran.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "3-0-0",
+   "checked": "2026-12-26"
+  },
+  "oliverbuendia": {
+   "name": "Oliver Buendia",
+   "url": "https://hexagonemma.fr/en/combattant/oliver-buendia-2/",
+   "record": "0-0-0",
+   "checked": "2026-12-26"
+  },
+  "ihsanguerard": {
+   "name": "Ihsan Guerard",
+   "url": "https://hexagonemma.fr/en/combattant/ihsan-guerard-2/",
+   "record": "0-0-0",
+   "checked": "2026-12-26"
+  },
+  "hordytandala": {
+   "name": "Hordy Tandala",
+   "url": "https://hexagonemma.fr/en/combattant/hordy-tandala-2/",
+   "record": "0-0-0",
+   "checked": "2026-12-26"
+  },
+  "abdulhussainkhil": {
+   "name": "Abdul Hussainkhil",
+   "url": "https://hexagonemma.fr/en/combattant/abdul-hussainkhil-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Hussainkhil.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "1-1-0",
+   "checked": "2026-12-26"
+  },
+  "jonathanmavakala": {
+   "name": "Jonathan Mavakala",
+   "url": "https://hexagonemma.fr/en/combattant/jonathan-mavakala-2/",
+   "record": "1-1-0",
+   "checked": "2026-12-26"
+  },
+  "davygallon": {
+   "name": "Davy Gallon",
+   "url": "https://hexagonemma.fr/en/combattant/davy-gallon-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Gallon-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 173,
+   "age": 37,
+   "record": "25-10-2",
+   "checked": "2026-12-26"
+  },
+  "theoulrich": {
+   "name": "Théo Ulrich",
+   "url": "https://hexagonemma.fr/en/combattant/theo-ulrich-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Ulrich-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 185,
+   "age": 25,
+   "record": "8-1-0",
+   "checked": "2026-12-26"
+  },
+  "tamerlanalbiekov": {
+   "name": "Tamerlan Albiekov",
+   "url": "https://hexagonemma.fr/en/combattant/tamerlan-albiekov-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Albiekov-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 180,
+   "age": 26,
+   "record": "6-1-0",
+   "checked": "2026-12-26"
+  },
+  "anthonymorel": {
+   "name": "Anthony Morel",
+   "url": "https://hexagonemma.fr/en/combattant/anthony-morel/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Morel-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 184,
+   "record": "7-3-0",
+   "checked": "2026-12-26"
+  },
+  "anterodossantos": {
+   "name": "Antero dos Santos",
+   "url": "https://hexagonemma.fr/en/combattant/antero-dos-santos-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/DosSantos-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 165,
+   "age": 29,
+   "record": "8-0-0",
+   "checked": "2026-12-26"
+  },
+  "georgesngoma": {
+   "name": "Georges N’Goma",
+   "url": "https://hexagonemma.fr/en/combattant/georges-ngoma-2/",
+   "heightCm": 173,
+   "record": "5-6-0",
+   "checked": "2026-12-26"
+  },
+  "allanlandouzy": {
+   "name": "Allan Landouzy",
+   "url": "https://hexagonemma.fr/en/combattant/allan-landouzy-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Landouzy-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 171,
+   "record": "3-0-0",
+   "checked": "2026-12-26"
+  },
+  "benjaminmolnar": {
+   "name": "Benjamin Molnar",
+   "url": "https://hexagonemma.fr/en/combattant/benjamin-molnar-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Molnar-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/07/hungary.png",
+   "country": "Hungary",
+   "heightCm": 167,
+   "age": 37,
+   "record": "14-13-0",
+   "checked": "2026-12-26"
+  },
+  "vaclavzemla": {
+   "name": "Vaclav Zemla",
+   "url": "https://hexagonemma.fr/en/combattant/vaclav-zemla-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Zemla-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/czech-republic.png",
+   "country": "Czech republic",
+   "heightCm": 186,
+   "age": 28,
+   "record": "5-0-1",
+   "checked": "2026-12-26"
+  },
+  "louisbokola": {
+   "name": "Louis Bokola",
+   "url": "https://hexagonemma.fr/en/combattant/louis-bokola-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Bokola-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "1-3-0",
+   "checked": "2026-12-26"
+  },
+  "oceanesamson": {
+   "name": "Océane Samson",
+   "url": "https://hexagonemma.fr/en/combattant/oceane-samson-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/Samson.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 161,
+   "age": 29,
+   "record": "4-1-0",
+   "checked": "2026-12-26"
+  },
+  "laetitiagallardo": {
+   "name": "Laetitia Gallardo",
+   "url": "https://hexagonemma.fr/en/combattant/laetitia-gallardo-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-5.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "4-7-0",
+   "checked": "2026-12-26"
+  },
+  "kalimmastouri": {
+   "name": "Kalim Mastouri",
+   "url": "https://hexagonemma.fr/en/combattant/kalim-mastouri-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Mastouri-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "age": 27,
+   "record": "1-0-0",
+   "checked": "2026-12-26"
+  },
+  "mathieuabbe": {
+   "name": "Mathieu Abbé",
+   "url": "https://hexagonemma.fr/en/combattant/mathieu-abbe-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Abbe-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "1-2-0",
+   "checked": "2026-12-26"
+  },
+  "mathieuszymborski": {
+   "name": "Mathieu Szymborski",
+   "url": "https://hexagonemma.fr/en/combattant/mathieu-szymborski-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Szymborski-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "3-0-0",
+   "checked": "2026-12-26"
+  },
+  "olivierfleurmon": {
+   "name": "Olivier Fleurmon",
+   "url": "https://hexagonemma.fr/en/combattant/olivier-fleurmon-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/12/Fleurmon-HMMA49.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "1-1-0",
+   "checked": "2026-12-26"
+  },
+  "leopoldgoi": {
+   "name": "Leopold Goi",
+   "url": "https://hexagonemma.fr/en/combattant/leopold-goi-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Goi.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 173,
+   "age": 29,
+   "record": "9-3-0",
+   "checked": "2026-12-26"
+  },
+  "pauldenisnavero": {
+   "name": "Paul Denis Navero",
+   "url": "https://hexagonemma.fr/en/combattant/paul-denis-navero-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Dena.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 173,
+   "age": 24,
+   "record": "4-1-0",
+   "checked": "2026-12-26"
+  },
+  "bilallabid": {
+   "name": "Bilal Labid",
+   "url": "https://hexagonemma.fr/en/combattant/bilal-labid-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Labid.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/02/maroc.png",
+   "country": "Morocco",
+   "heightCm": 173,
+   "record": "3-2-0",
+   "checked": "2026-12-26"
+  },
+  "arnaudprigent": {
+   "name": "Arnaud Prigent",
+   "url": "https://hexagonemma.fr/en/combattant/arnaud-prigent-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Prigent.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 175,
+   "age": 27,
+   "record": "5-1-0",
+   "checked": "2026-12-26"
+  },
+  "ibrahimdiallo": {
+   "name": "Ibrahim Diallo",
+   "url": "https://hexagonemma.fr/en/combattant/ibrahim-diallo-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Diallo.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "age": 38,
+   "record": "4-2-0",
+   "checked": "2026-12-26"
+  },
+  "alexhue": {
+   "name": "Alex Hue",
+   "url": "https://hexagonemma.fr/en/combattant/alex-hue-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Hue.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "2-1-0",
+   "checked": "2026-12-26"
+  },
+  "pierremanzo": {
+   "name": "Pierre Manzo",
+   "url": "https://hexagonemma.fr/en/combattant/pierre-manzo-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Manzo.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 180,
+   "record": "2-1-0",
+   "checked": "2026-12-26"
+  },
+  "rayanbalbali": {
+   "name": "Rayan Balbali",
+   "url": "https://hexagonemma.fr/en/combattant/rayan-balbali-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Balbali.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 173,
+   "record": "2-0-0",
+   "checked": "2026-12-26"
+  },
+  "youssoufouattara": {
+   "name": "Youssouf Ouattara",
+   "url": "https://hexagonemma.fr/en/combattant/youssouf-ouattara-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Ouattara.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 174,
+   "age": 30,
+   "record": "4-2-0",
+   "checked": "2026-12-26"
+  },
+  "sabercherifi": {
+   "name": "Saber Cherifi",
+   "url": "https://hexagonemma.fr/en/combattant/saber-cherifi-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Cherifi.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "1-0-0",
+   "checked": "2026-12-26"
+  },
+  "axeljeanalphonse": {
+   "name": "Axel Jean Alphonse",
+   "url": "https://hexagonemma.fr/en/combattant/axel-jean-alphonse-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Jean-Alphonse.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "1-1-0",
+   "checked": "2026-12-26"
+  },
+  "mahamadedembasamba": {
+   "name": "Mahamade Demba Samba",
+   "url": "https://hexagonemma.fr/en/combattant/mahamade-demba-samba-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Demba_samba.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "1-0-0",
+   "checked": "2026-12-26"
+  },
+  "danygbeassor": {
+   "name": "Dany Gbeassor",
+   "url": "https://hexagonemma.fr/en/combattant/dany-gbeassor-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/10/HX48-Gbeassor.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "0-2-0",
+   "checked": "2026-12-26"
+  },
+  "nicolaebivol": {
+   "name": "Nicolae Bivol",
+   "url": "https://hexagonemma.fr/en/combattant/nicolae-bivol-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Nicolae-Bivol.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/06/moldova.png",
+   "country": "Moldavia",
+   "heightCm": 178,
+   "age": 30,
+   "record": "8-3-0",
+   "checked": "2026-12-26"
+  },
+  "davidsipra": {
+   "name": "David Sipra",
+   "url": "https://hexagonemma.fr/en/combattant/david-sipra-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Sipra-David.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 179,
+   "age": 34,
+   "record": "5-2-0",
+   "checked": "2026-12-26"
+  },
+  "eliecaille": {
+   "name": "Elie Caille",
+   "url": "https://hexagonemma.fr/en/combattant/elie-caille-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Elie-Caille.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 183,
+   "age": 26,
+   "record": "8-3-0",
+   "checked": "2026-12-26"
+  },
+  "mahamadousoukouna": {
+   "name": "Mahamadou Soukouna",
+   "url": "https://hexagonemma.fr/en/combattant/mahamadou-soukouna-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Mahamadou-Soukouna.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/08/mali.png",
+   "country": "Mali",
+   "heightCm": 180,
+   "age": 25,
+   "record": "5-2-0",
+   "checked": "2026-12-26"
+  },
+  "tomasgalko": {
+   "name": "Tomáš Galko",
+   "url": "https://hexagonemma.fr/en/combattant/tomas-galko-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Tomas-Galko.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/04/slovakia.png",
+   "country": "Slovakia",
+   "heightCm": 173,
+   "record": "2-1-0",
+   "checked": "2026-12-26"
+  },
+  "axelalfandari": {
+   "name": "Axel Alfandari",
+   "url": "https://hexagonemma.fr/en/combattant/axel-alfandari-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Axel-Alfandari.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 178,
+   "age": 25,
+   "record": "2-2-0",
+   "checked": "2026-12-26"
+  },
+  "nessimkhettou": {
+   "name": "NESSIM KHETTOU",
+   "url": "https://hexagonemma.fr/en/combattant/nessim-khettou-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Nessim-Khettou.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 175,
+   "age": 28,
+   "record": "3-1-0",
+   "checked": "2026-12-26"
+  },
+  "mohammedaminemoufrij": {
+   "name": "Mohammed Amine Moufrij",
+   "url": "https://hexagonemma.fr/en/combattant/mohammed-amine-moufrij-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Mohammed-Amine-Moufrij.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/02/maroc.png",
+   "country": "Morocco",
+   "heightCm": 179,
+   "age": 25,
+   "record": "1-2-0",
+   "checked": "2026-12-26"
+  },
+  "ugovidal": {
+   "name": "Ugo Vidal",
+   "url": "https://hexagonemma.fr/en/combattant/ugo-vidal-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Ugo-Vidal.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 170,
+   "record": "1-0-0",
+   "checked": "2026-12-26"
+  },
+  "morganthong": {
+   "name": "Morgan Thong",
+   "url": "https://hexagonemma.fr/en/combattant/morgan-thong-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Morgan-Thong.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "0-2-0",
+   "checked": "2026-12-26"
+  },
+  "morganedehaye": {
+   "name": "Morgane Dehaye",
+   "url": "https://hexagonemma.fr/en/combattant/morgane-dehaye-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Morgane-Dehaye.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 162,
+   "age": 29,
+   "record": "5-1-0",
+   "checked": "2026-12-26"
+  },
+  "alisoncanot": {
+   "name": "Alison Canot",
+   "url": "https://hexagonemma.fr/en/combattant/alison-canot-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Alison-Canot.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 163,
+   "record": "0-3-0",
+   "checked": "2026-12-26"
+  },
+  "quentinarola": {
+   "name": "Quentin Arola",
+   "url": "https://hexagonemma.fr/en/combattant/quentin-arola-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Quentin-Arola.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 176,
+   "record": "7-7-1",
+   "checked": "2026-12-26"
+  },
+  "azevedojunior": {
+   "name": "Azevedo Junior",
+   "url": "https://hexagonemma.fr/en/combattant/azevedo-junior-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/Azevedo-Junior.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/portugal.png",
+   "country": "Portugal",
+   "heightCm": 168,
+   "record": "5-2-0",
+   "checked": "2026-12-26"
+  },
+  "anzorbaybatyrov": {
+   "name": "Anzor Baybatyrov",
+   "url": "https://hexagonemma.fr/en/combattant/anzor-baybatyrov-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "age": 24,
+   "record": "8-2-0",
+   "checked": "2026-12-26"
+  },
+  "bozidartrivunovic": {
+   "name": "Božidar Trivunović",
+   "url": "https://hexagonemma.fr/en/combattant/bozidar-trivunovic-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-11.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2024/06/serbia.gif",
+   "country": "Serbia",
+   "heightCm": 186,
+   "record": "7-3-0",
+   "checked": "2026-12-26"
+  },
+  "alanbaudot": {
+   "name": "Alan Baudot",
+   "url": "https://hexagonemma.fr/en/combattant/alan-baudot-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-2.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 191,
+   "age": 38,
+   "record": "8-5-0",
+   "checked": "2026-12-26"
+  },
+  "laminesene": {
+   "name": "Lamine Sene",
+   "url": "https://hexagonemma.fr/en/combattant/lamine-sene-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-10.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/07/senegal.png",
+   "country": "Senegal",
+   "heightCm": 188,
+   "age": 38,
+   "record": "7-10-0",
+   "checked": "2026-12-26"
+  },
+  "veronikazajicova": {
+   "name": "Veronika Zajícová",
+   "url": "https://hexagonemma.fr/en/combattant/veronika-zajicova-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-13.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/czech-republic.png",
+   "country": "Czech republic",
+   "heightCm": 163,
+   "age": 23,
+   "record": "6-3-0",
+   "checked": "2026-12-26"
+  },
+  "souhilarezki": {
+   "name": "Souhil Arezki",
+   "url": "https://hexagonemma.fr/en/combattant/souhil-arezki-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-1.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 170,
+   "age": 23,
+   "record": "4-0-0",
+   "checked": "2026-12-26"
+  },
+  "zelimkhanumarov": {
+   "name": "Zelimkhan Umarov",
+   "url": "https://hexagonemma.fr/en/combattant/zelimkhan-umarov-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-12.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/08/russia.png",
+   "country": "Russia",
+   "heightCm": 173,
+   "age": 26,
+   "record": "2-4-0",
+   "checked": "2026-12-26"
+  },
+  "jozefjaloviar": {
+   "name": "Jozef Jaloviar",
+   "url": "https://hexagonemma.fr/en/combattant/jozef-jaloviar-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-8.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/04/slovakia.png",
+   "country": "Slovakia",
+   "heightCm": 185,
+   "age": 36,
+   "record": "5-6-0",
+   "checked": "2026-12-26"
+  },
+  "jonathangarcia": {
+   "name": "Jonathan Garcia",
+   "url": "https://hexagonemma.fr/en/combattant/jonathan-garcia-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-6.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/10/spain.png",
+   "country": "Spain",
+   "heightCm": 173,
+   "record": "6-2-0",
+   "checked": "2026-12-26"
+  },
+  "alancordeiro": {
+   "name": "Alan Cordeiro",
+   "url": "https://hexagonemma.fr/en/combattant/alan-cordeiro-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-4.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/brazil-1.png",
+   "country": "Brazil",
+   "heightCm": 172,
+   "age": 33,
+   "record": "5-4-0",
+   "checked": "2026-12-26"
+  },
+  "hugoboigeolbaggioni": {
+   "name": "Hugo Boigeol Baggioni",
+   "url": "https://hexagonemma.fr/en/combattant/hugo-boigeol-baggioni-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-3.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 183,
+   "age": 24,
+   "record": "3-1-0",
+   "checked": "2026-12-26"
+  },
+  "haikkhodedanian": {
+   "name": "Haik Khodedanian",
+   "url": "https://hexagonemma.fr/en/combattant/haik-khodedanian-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/09/image-9.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 180,
+   "record": "1-1-0",
+   "checked": "2026-12-26"
+  },
+  "leonardodeoliveira": {
+   "name": "Leonardo de Oliveira",
+   "url": "https://hexagonemma.fr/en/combattant/leonardo-de-oliveira-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/De-Oliveira.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/brazil-1.png",
+   "country": "Brazil",
+   "heightCm": 163,
+   "age": 35,
+   "record": "11-8-0",
+   "checked": "2026-12-26"
+  },
+  "ryanerenagbo": {
+   "name": "Ryan Eren Agbo",
+   "url": "https://hexagonemma.fr/en/combattant/ryan-eren-agbo-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Agbo-Eren.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 188,
+   "record": "5-2-0",
+   "checked": "2026-12-26"
+  },
+  "anasazizoun": {
+   "name": "Anas Azizoun",
+   "url": "https://hexagonemma.fr/en/combattant/anas-azizoun-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Azizoun.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 183,
+   "age": 28,
+   "record": "6-2-0",
+   "checked": "2026-12-26"
+  },
+  "muhammedfatihozturk": {
+   "name": "Muhammed-Fatih Ozturk",
+   "url": "https://hexagonemma.fr/en/combattant/muhammed-fatih-ozturk-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Ozturk.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/09/turkey.png",
+   "country": "Turkey",
+   "record": "4-2-0",
+   "checked": "2026-12-26"
+  },
+  "nezarbahaji": {
+   "name": "Nezar Bahaji",
+   "url": "https://hexagonemma.fr/en/combattant/nezar-bahaji-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Bahaji.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 173,
+   "record": "4-3-0",
+   "checked": "2026-12-26"
+  },
+  "malikbendaho": {
+   "name": "Malik Bendaho",
+   "url": "https://hexagonemma.fr/en/combattant/malik-bendaho-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Bendaho.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/02/algeria.png",
+   "country": "Algeria",
+   "age": 23,
+   "record": "5-1-0",
+   "checked": "2026-12-26"
+  },
+  "guillaumedelattre": {
+   "name": "Guillaume Delattre",
+   "url": "https://hexagonemma.fr/en/combattant/guillaume-delattre-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/Delattre.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 175,
+   "age": 28,
+   "record": "4-3-0",
+   "checked": "2026-12-26"
+  },
+  "mazriammar": {
+   "name": "Mazri Ammar",
+   "url": "https://hexagonemma.fr/en/combattant/mazri-ammar-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Ammar.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "3-2-1",
+   "checked": "2026-12-26"
+  },
+  "samuelediguardo": {
+   "name": "Samuele Di Guardo",
+   "url": "https://hexagonemma.fr/en/combattant/samuele-di-guardo-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Di-Guardo.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/07/italy.png",
+   "country": "Italy",
+   "heightCm": 185,
+   "record": "4-4-0",
+   "checked": "2026-12-26"
+  },
+  "oualytandia": {
+   "name": "Oualy Tandia",
+   "url": "https://hexagonemma.fr/en/combattant/oualy-tandia-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Tandia.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 190,
+   "age": 24,
+   "record": "5-0-0",
+   "checked": "2026-12-26"
+  },
+  "wilsonvarela": {
+   "name": "WILSON VARELA",
+   "url": "https://hexagonemma.fr/en/combattant/wilson-varela-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/Varela-ceinture-1.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france.jpg",
+   "country": "Portugal",
+   "heightCm": 184,
+   "age": 31,
+   "record": "13-8-0",
+   "checked": "2026-12-26"
+  },
+  "magomedabdulaev": {
+   "name": "Magomed Abdulaev",
+   "url": "https://hexagonemma.fr/en/combattant/magomed-abdulaev-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Abdulaev.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 178,
+   "age": 28,
+   "record": "4-1-0",
+   "checked": "2026-12-26"
+  },
+  "mariarodriguez": {
+   "name": "María Rodríguez",
+   "url": "https://hexagonemma.fr/en/combattant/maria-rodriguez-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Rodriguez.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/10/spain.png",
+   "country": "Spain",
+   "heightCm": 164,
+   "age": 30,
+   "record": "1-2-0",
+   "checked": "2026-12-26"
+  },
+  "magomedumalov": {
+   "name": "Magomed Umalov",
+   "url": "https://hexagonemma.fr/en/combattant/magomed-umalov-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Umalov.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 185,
+   "record": "2-1-0",
+   "checked": "2026-12-26"
+  },
+  "ibrahimadosso": {
+   "name": "Ibrahima Dosso",
+   "url": "https://hexagonemma.fr/en/combattant/ibrahima-dosso-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2026/06/Dosso.png",
+   "heightCm": 186,
+   "age": 26,
+   "record": "2-2-0",
+   "checked": "2026-12-26"
+  },
+  "adamjankowski": {
+   "name": "Adam Jankowski",
+   "url": "https://hexagonemma.fr/en/combattant/adam-jankowski-2/",
+   "heightCm": 180,
+   "age": 40,
+   "record": "6-4-1",
+   "checked": "2026-12-26"
+  },
+  "alexandratekenah": {
+   "name": "Alexandra Tekenah",
+   "url": "https://hexagonemma.fr/en/combattant/alexandra-tekenah-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Tekenah-Alexandra.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 175,
+   "age": 33,
+   "record": "7-3-0",
+   "checked": "2026-12-26"
+  },
+  "jenethzarethmcturk": {
+   "name": "Jenethzareth McTurk",
+   "url": "https://hexagonemma.fr/en/combattant/jenethzareth-mcturk-2/",
+   "heightCm": 163,
+   "age": 26,
+   "record": "3-2-0",
+   "checked": "2026-12-26"
+  },
+  "mathysduragrin": {
+   "name": "Mathys Duragrin",
+   "url": "https://hexagonemma.fr/en/combattant/mathys-duragrin-2/",
+   "heightCm": 173,
+   "record": "5-3-0",
+   "checked": "2026-12-26"
+  },
+  "heimogregorio": {
+   "name": "Heimo Gregório",
+   "url": "https://hexagonemma.fr/en/combattant/heimo-gregorio-2/",
+   "heightCm": 165,
+   "age": 32,
+   "record": "4-5-0",
+   "checked": "2026-12-26"
+  },
+  "samuelakesse": {
+   "name": "Samuel Akesse",
+   "url": "https://hexagonemma.fr/en/combattant/samuel-akesse-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Akesse-Samuel.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 188,
+   "record": "0-2-0",
+   "checked": "2026-12-26"
+  },
+  "shirzaytoraby": {
+   "name": "Shirzay Toraby",
+   "url": "https://hexagonemma.fr/en/combattant/shirzay-toraby-2/",
+   "record": "2-1-0",
+   "checked": "2026-12-26"
+  },
+  "sabirtalmoust": {
+   "name": "Sabir Talmoust",
+   "url": "https://hexagonemma.fr/en/combattant/sabir-talmoust-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Talmoust.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/02/maroc.png",
+   "country": "Morocco",
+   "heightCm": 165,
+   "age": 29,
+   "record": "1-3-0",
+   "checked": "2026-12-26"
+  },
+  "matthieulethoduclos": {
+   "name": "MATTHIEU LETHO DUCLOS",
+   "url": "https://hexagonemma.fr/en/combattant/matthieu-letho-duclos-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/LethoHexagone-MMA.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 191,
+   "age": 31,
+   "record": "11-3-0",
+   "checked": "2026-12-26"
+  },
+  "ilianbouafia": {
+   "name": "Ilian Bouafia",
+   "url": "https://hexagonemma.fr/en/combattant/ilian-bouafia-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Bouafia-1.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/03/Flag_of_Algeria.svg.webp",
+   "country": "Algeria",
+   "heightCm": 196,
+   "age": 30,
+   "record": "8-1-0",
+   "checked": "2026-12-26"
+  },
+  "bafodegassama": {
+   "name": "Bafodé Gassama",
+   "url": "https://hexagonemma.fr/en/combattant/bafode-gassama-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Gassama-Ceinture-800.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 187,
+   "age": 32,
+   "record": "4-0-0",
+   "checked": "2026-12-26"
+  },
+  "lajospapp": {
+   "name": "Lajos Papp",
+   "url": "https://hexagonemma.fr/en/combattant/lajos-papp-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Papp.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/04/slovakia.png",
+   "country": "Slovakia",
+   "heightCm": 187,
+   "age": 29,
+   "record": "7-3-0",
+   "checked": "2026-12-26"
+  },
+  "maximilienvallot": {
+   "name": "Maximilien Vallot",
+   "url": "https://hexagonemma.fr/en/combattant/maximilien-vallot-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Vallot-1.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 168,
+   "age": 33,
+   "record": "7-6-0",
+   "checked": "2026-12-26"
+  },
+  "alixjeanguillaume": {
+   "name": "ALIX JEANGUILLAUME",
+   "url": "https://hexagonemma.fr/en/combattant/alix-jeanguillaume-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/JeanGuillaume-1.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 183,
+   "age": 39,
+   "record": "9-10-0",
+   "checked": "2026-12-26"
+  },
+  "michaljelinek": {
+   "name": "Michal Jelínek",
+   "url": "https://hexagonemma.fr/en/combattant/michal-jelinek-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Jelinek.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/czech-republic.png",
+   "country": "Czech republic",
+   "checked": "2026-12-26"
+  },
+  "alannkeletela": {
+   "name": "Alan Nkeletela",
+   "url": "https://hexagonemma.fr/en/combattant/alan-nkeletela-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Nkeletela.png",
+   "record": "0-2-0",
+   "checked": "2026-12-26"
+  },
+  "kevindel": {
+   "name": "Kevin Del",
+   "url": "https://hexagonemma.fr/en/combattant/kevin-del-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2023/06/DEL-500.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 188,
+   "record": "7-8-1",
+   "checked": "2026-12-26"
+  },
+  "bastienpetit": {
+   "name": "Bastien Petit",
+   "url": "https://hexagonemma.fr/en/combattant/bastien-petit-2/",
+   "age": 29,
+   "record": "2-3-0",
+   "checked": "2026-12-26"
+  },
+  "raphaelmebenga": {
+   "name": "Raphael Mebenga",
+   "url": "https://hexagonemma.fr/en/combattant/raphael-mebengua-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/ShakaZulu.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 190,
+   "age": 40,
+   "record": "1-3-0",
+   "checked": "2026-12-26"
+  },
+  "lauranemaamar": {
+   "name": "Laurane Maamar",
+   "url": "https://hexagonemma.fr/en/combattant/laurane-maamar-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/Maamar.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 152,
+   "age": 23,
+   "record": "2-2-0",
+   "checked": "2026-12-26"
+  },
+  "norbertnovenyijr": {
+   "name": "Norbert Novenyi Jr",
+   "url": "https://hexagonemma.fr/en/combattant/norbert-novenyi-jr-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/NovenyiHexagone-MMA.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2023/07/hungary.png",
+   "country": "Hungary",
+   "heightCm": 180,
+   "age": 27,
+   "record": "10-1-0",
+   "checked": "2026-12-26"
+  },
+  "clementgiordanengo": {
+   "name": "Clement Giordanengo",
+   "url": "https://hexagonemma.fr/en/combattant/clement-giordanengo-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/Giordanengo.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 185,
+   "age": 29,
+   "record": "7-2-0",
+   "checked": "2026-12-26"
+  },
+  "madalinpirvulescu": {
+   "name": "Mădălin Pîrvulescu",
+   "url": "https://hexagonemma.fr/en/combattant/madalin-pirvulescu-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/Pirvulescu.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/11/Flag_of_Romania.svg.jpg",
+   "country": "Romania",
+   "heightCm": 180,
+   "age": 31,
+   "record": "8-4-0",
+   "checked": "2026-12-26"
+  },
+  "stephanecoignon": {
+   "name": "Stéphane Coignon",
+   "url": "https://hexagonemma.fr/en/combattant/stepahne-coignon-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Coignon.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 192,
+   "age": 34,
+   "record": "4-5-0",
+   "checked": "2026-12-26"
+  },
+  "adelainzerga": {
+   "name": "Adel Ain Zerga",
+   "url": "https://hexagonemma.fr/en/combattant/adel-ain-zerga-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/Ain-Zerga.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/03/Flag_of_Algeria.svg.webp",
+   "country": "Algeria",
+   "heightCm": 170,
+   "age": 27,
+   "record": "2-3-0",
+   "checked": "2026-12-26"
+  },
+  "tombelmont": {
+   "name": "Tom Belmont",
+   "url": "https://hexagonemma.fr/en/combattant/tom-belmont-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/Belmont.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "1-0-0",
+   "checked": "2026-12-26"
+  },
+  "kenzikhouadra": {
+   "name": "Kenzi Khouadra",
+   "url": "https://hexagonemma.fr/en/combattant/kenzi-khouadra-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/04/Khoudra.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "record": "0-2-0",
+   "checked": "2026-12-26"
+  },
+  "paulemmanuelgnaze": {
+   "name": "Paul Emmanuel Gnaze",
+   "url": "https://hexagonemma.fr/en/combattant/paul-emmanuel-gnaze-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Gnaze.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 193,
+   "age": 33,
+   "record": "8-7-0",
+   "checked": "2026-12-26"
+  },
+  "anassmehraz": {
+   "name": "Anass Mehraz",
+   "url": "https://hexagonemma.fr/en/combattant/anass-mehraz-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Mehraz.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 170,
+   "record": "3-5-0",
+   "checked": "2026-12-26"
+  },
+  "kassoumkone": {
+   "name": "Kassoum Kone",
+   "url": "https://hexagonemma.fr/en/combattant/kassoum-kone-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Kone.png",
+   "heightCm": 192,
+   "age": 39,
+   "record": "4-2-0",
+   "checked": "2026-12-26"
+  },
+  "radenovakovic": {
+   "name": "Rade Novaković",
+   "url": "https://hexagonemma.fr/en/combattant/rade-novakovic-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Novakovic.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2024/06/serbia.gif",
+   "country": "Serbia",
+   "heightCm": 191,
+   "record": "4-4-0",
+   "checked": "2026-12-26"
+  },
+  "agithamadyan": {
+   "name": "Agit Hamadyan",
+   "url": "https://hexagonemma.fr/en/combattant/agit-hamadyan-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Hamadyan.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "age": 26,
+   "record": "2-1-0",
+   "checked": "2026-12-26"
+  },
+  "stefanzuparic": {
+   "name": "Stefan Župarić",
+   "url": "https://hexagonemma.fr/en/combattant/stefan-zuparic-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/zuparic.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2024/06/serbia.gif",
+   "country": "Serbia",
+   "heightCm": 181,
+   "record": "3-1-0",
+   "checked": "2026-12-26"
+  },
+  "mathildeaschenbrenner": {
+   "name": "Mathilde Aschenbrenner",
+   "url": "https://hexagonemma.fr/en/combattant/mathilde-aschenbrenner-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Aschenbrenner-1.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 164,
+   "age": 29,
+   "record": "3-0-0",
+   "checked": "2026-12-26"
+  },
+  "dianamuzychenko": {
+   "name": "Diana Muzychenko",
+   "url": "https://hexagonemma.fr/en/combattant/diana-muzychenko-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Muzychenko.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/ukraine.png",
+   "country": "Ukraine",
+   "heightCm": 163,
+   "age": 27,
+   "record": "1-3-0",
+   "checked": "2026-12-26"
+  },
+  "salvatoreprahin": {
+   "name": "Salvatore Prahin",
+   "url": "https://hexagonemma.fr/en/combattant/salvatore-prahin-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Prahin.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
+   "country": "France",
+   "heightCm": 180,
+   "age": 23,
+   "record": "2-1-0",
+   "checked": "2026-12-26"
+  },
+  "arnaldomoska": {
+   "name": "Arnaldo Moska",
+   "url": "https://hexagonemma.fr/en/combattant/arnaldo-moska-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Moska.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/11/Flag_of_Portugal_official.svg",
+   "country": "Portugal",
+   "heightCm": 175,
+   "age": 31,
+   "record": "3-4-0",
+   "checked": "2026-12-27"
+  },
+  "ibrahimandiaye": {
+   "name": "Ibrahima N’Diaye",
+   "url": "https://hexagonemma.fr/en/combattant/ibrahima-ndiaye-2/",
+   "heightCm": 185,
+   "record": "1-2-0",
+   "checked": "2026-12-27"
+  }
+ },
+ "news": [
+  {
+   "title": "Tony Ferguson contre Tommy McMillen au RAF 17 : un combat de lutte le 23 janvier à Charlotte",
+   "link": "https://mma-official.com/tony-ferguson-contre-tommy-mcmillen-au-raf-17-un-combat-de-lutte-le-23-janvier-a-charlotte/",
+   "source": "MMA Official",
+   "date": "2026-12-27T12:40:14+00:00",
+   "summary": "Tony Ferguson affronte Tommy McMillen en lutte libre au RAF 17, le 23 janvier 2027 à Charlotte. Le poids plume invaincu de l'UFC y fait ses débuts."
+  },
+  {
+   "title": "Bandes de boxe pour le MMA en 2026 : le top 5 selon votre usage",
+   "link": "https://mma-official.com/bandes-de-boxe-pour-le-mma-en-2026-le-top-5-selon-votre-usage/",
+   "source": "MMA Official",
+   "date": "2026-12-27T11:00:15+00:00",
+   "summary": "Les bandes de boxe protègent le poignet et séparent les phalanges à l'impact. Ce guide choisit un modèle par usage, du débutant à l'entraînement intensif."
+  },
+  {
+   "title": "Dana White lâche un chiffre astronomique sur la valorisation de l’UFC",
+   "link": "https://lasueur.com/dana-white-lache-un-chiffre-astronomique-sur-la-valorisation-de-lufc-27-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-27T09:42:00+00:00",
+   "summary": "MMA – Dana White estime que l’UFC devrait aujourd’hui afficher une valorisation de 50 milliards de dollars. Pour…"
+  },
+  {
+   "title": "3 mois après avoir quitté l’UFC, Michael Venom Page dévoile les dessous de son contrat XXL",
+   "link": "https://lasueur.com/3-mois-apres-avoir-quitte-lufc-michael-venom-page-devoile-les-dessous-de-son-contrat-xxl-27-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-27T09:20:00+00:00",
+   "summary": "MMA – Trois mois après son départ de l’UFC, Michael Venom Page assure avoir considérablement amélioré sa situation…"
+  },
+  {
+   "title": "Islam Makhachev surprend et dévoile une nouvelle technique à l’entraînement",
+   "link": "https://lasueur.com/islam-makhachev-surprend-et-devoile-une-nouvelle-technique-a-lentrainement-27-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-27T09:14:36+00:00",
+   "summary": "MMA – Islam Makhachev surprend avec une technique inédite à l’entraînement. Islam Makhachev attend son prochain prétendant. En…"
+  },
+  {
+   "title": "Ouvrir une section MMA dans un club de judo, de lutte ou de boxe : l’équipement à ajouter",
+   "link": "https://mma-official.com/ouvrir-une-section-mma-dans-un-club-de-judo-de-lutte-ou-de-boxe-lequipement-a-ajouter/",
+   "source": "MMA Official",
+   "date": "2026-12-27T08:40:13+00:00",
+   "summary": "Un club de judo, de lutte ou de boxe garde une partie de son matériel pour ouvrir une section MMA. Tatamis, mur de cage, cage mobile et murs, poste par poste."
+  },
+  {
+   "title": "Paddy Pimblett se fait rouler dessus en compétition",
+   "link": "https://lasueur.com/paddy-pimblett-se-fait-rouler-dessus-en-competition-27-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-27T05:58:00+00:00",
+   "summary": "MMA – Le Britannique a trouvé son maître. En effet, Paddy Pimblett se fait littéralement rouler dessus en…"
+  },
+  {
+   "title": "Un ex-champion UFC confiant après un sparring contre Francis Ngannou",
+   "link": "https://lasueur.com/ex-champion-ufc-confiant-apres-sparring-francis-ngannou-26-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-26T22:08:00+00:00",
+   "summary": "MMA – Jamahal Hill va monter chez les lourds. Justement, l’ex-champion UFC est confiant après un sparring contre…"
+  },
+  {
+   "title": "Michael Morales a un plan après sa victoire contre Islam Makhachev",
+   "link": "https://lasueur.com/michael-morales-plan-apres-victoire-islam-makhachev-26-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-26T13:47:00+00:00",
+   "summary": "MMA – Le prodige a de la suite dans les idées. Ainsi, Michael Morales a un plan après…"
+  },
+  {
+   "title": "Cédric Doumbé après le KO de Jake Paul : MVP veut le garder et organiser un grand événement en France",
+   "link": "https://mma-official.com/cedric-doumbe-apres-le-ko-de-jake-paul-mvp-veut-le-garder-et-organiser-un-grand-evenement-en-france/",
+   "source": "MMA Official",
+   "date": "2026-12-26T12:40:14+00:00",
+   "summary": "Cédric Doumbé se dit « toujours ouvert » après son KO de Jake Paul à Dubaï. Nakisa Bidarian, de MVP, veut organiser avec lui un grand événement en France."
+  },
+  {
+   "title": "Islam Makhachev met fin aux comparaisons avec Ilia Topuria",
+   "link": "https://lasueur.com/islam-makhachev-met-fin-aux-comparaisons-avec-ilia-topuria-26-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-26T12:04:07+00:00",
+   "summary": "MMA – Islam Makhachev refuse d’être comparé à Ilia Topuria. Islam Makhachev est le numéro un toutes catégories…"
+  },
+  {
+   "title": "Jake Paul critiqué par une légende de l’UFC après sa défaite",
+   "link": "https://lasueur.com/jake-paul-critique-par-une-legende-de-lufc-apres-sa-defaite-26-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-26T11:23:46+00:00",
+   "summary": "Boxe – Une légende de l’UFC s’attaque à Jake Paul après son revers face à Cédric Doumbé. Jake…"
+  },
+  {
+   "title": "Usman Nurmagomedov agent libre : son manager promet une suite « qui va choquer »",
+   "link": "https://mma-official.com/usman-nurmagomedov-agent-libre-son-manager-promet-une-suite-qui-va-choquer/",
+   "source": "MMA Official",
+   "date": "2026-12-26T09:30:14+00:00",
+   "summary": "Le manager d'Usman Nurmagomedov promet une suite qui va « choquer », sans nommer de ligue. Le champion invaincu attend une offre de l'UFC depuis octobre."
+  },
+  {
+   "title": "Sac de frappe cuir ou synthétique : quelle enveloppe choisir pour un club de MMA",
+   "link": "https://mma-official.com/sac-de-frappe-cuir-ou-synthetique-quelle-enveloppe-choisir-pour-un-club-de-mma/",
+   "source": "MMA Official",
+   "date": "2026-12-26T08:40:14+00:00",
+   "summary": "Cuir pleine fleur, similicuir PU, vinyle ou toile : l'enveloppe d'un sac de frappe décide de sa tenue en club. Durabilité, coutures et entretien par matière."
+  },
+  {
+   "title": "« Je n’ai pas été surpris par le résultat » : Nakisa Bidarian, le patron de MVP, réagit au KO de Jake Paul contre Cédric Doumbé",
+   "link": "https://boxemag.ouest-france.fr/boxe/je-nai-pas-ete-surpris-par-le-resultat-nakisa-bidarian-le-patron-de-mvp-reagit-au-ko-de-jake-paul-contre-cedric-doumbe/",
+   "source": "Boxemag",
+   "date": "2026-12-25T08:54:30+00:00",
+   "summary": "Jake Paul a été mis KO par Cédric Doumbé au round 6 (2:59), hier soir à la Coca-Cola Arena de Dubaï, en tête d’affiche de la soirée Jake Paul vs Cédric Doumbé. Une défaite qui n’a pas surpris Nakisa Bidarian, le PDG de M…"
+  },
+  {
+   "title": "Cédric Doumbé révèle qu’il s’était bien blessé avant son combat contre Jake Paul",
+   "link": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-revele-quil-setait-bien-blesse-avant-son-combat-contre-jake-paul/",
+   "source": "Boxemag",
+   "date": "2026-12-25T08:08:31+00:00",
+   "summary": "Cédric Doumbé a mis KO Jake Paul au round 6 (2:59), hier soir à la Coca-Cola Arena de Dubaï, en tête d’affiche de la soirée Jake Paul vs Cédric Doumbé. Mais l’exploit du Français est encore plus grand qu’il n’y paraît : …"
+  },
+  {
+   "title": "Saint Denis vs Salkilld : date, heure et enjeu à Sydney",
+   "link": "https://combatsmma.fr/saint-denis-salkilld-ufc-sydney/",
+   "source": "Combats MMA",
+   "date": "2026-12-24T07:30:00+00:00",
+   "summary": "Benoît Saint Denis retrouve l'Australie pour affronter Quillan Salkilld en tête d'affiche de l'UFC Sydney."
+  },
+  {
+   "title": "MVP MMA remplace le PFL : ce qui change au 1er janvier 2027",
+   "link": "https://combatsmma.fr/mvp-mma-remplace-pfl-2027/",
+   "source": "Combats MMA",
+   "date": "2026-12-23T16:00:00+00:00",
+   "summary": "Le PFL prend le nom de MVP MMA au 1er janvier 2027. Ce que cela change pour les champions, les Français et la diffusion."
+  }
+ ],
+ "logos": {
+  "rmc": "https://static.s-sfr.fr/media/rmcsport-logo.ico"
+ }
+}
