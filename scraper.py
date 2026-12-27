@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Construit feed.json (cartes et resultats Hexagone, cartes ARES) pour le widget Calendrier MMA."""
-import datetime, json, pathlib, re, time, unicodedata, urllib.parse, urllib.robotparser
+"""Construit feed.json (Hexagone, ARES, KSW, actus en francais) pour le widget Calendrier MMA."""
+import datetime, email.utils, html, json, pathlib, re, time, unicodedata, urllib.parse, urllib.robotparser
+import xml.etree.ElementTree as ET
 import requests
 from bs4 import BeautifulSoup
 
@@ -8,10 +9,15 @@ ROOT = pathlib.Path(__file__).parent
 UA = "CalendrierMMA-perso/1.0"
 HEX_LIST = "https://hexagonemma.fr/en/events/"
 ARES_HOME = "https://www.aresfighting.com/"
+KSW_LIST = "https://www.kswmma.com/events"
+KSW_WIKI = "https://en.wikipedia.org/wiki/{}_in_Konfrontacja_Sztuk_Walki"
+NEWS_SITES = {"La Sueur": "https://lasueur.com/", "Combats MMA": "https://combatsmma.fr/",
+              "Boxemag": "https://boxemag.ouest-france.fr/mma/", "MMA Official": "https://mma-official.com/"}
+LOGO_SITES = {"rmc": "https://www.rmcsport.tv/", "canal": "https://www.canalplus.com/"}
 
 # ARES n'affiche pas les dates sur sa page d'accueil : ajoute ici chaque nouveau gala.
 ARES = {
-    "47": ("2027-01-16", "19:00", "ARES 47 : Masmoudi vs Oudelha", "Palais des Sports, Marseille"),
+    "47": ("2027-01-16", "19:30", "ARES 47 : Masmoudi vs Oudelha", "Palais des Sports, Marseille"),
     "48": ("2027-02-05", "19:30", "ARES 48 : O'Connor vs Diakite", "Adidas Arena, Paris"),
 }
 
@@ -36,6 +42,8 @@ def get(url):
     time.sleep(2)  # on menage les sites
     r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
     r.raise_for_status()
+    if "charset" not in r.headers.get("content-type", "").lower():
+        r.encoding = "utf-8"  # sinon les accents sont abimes
     return r.text
 
 def lines_of(html):
@@ -84,7 +92,16 @@ def parse_hexagone(lines):
             if found:
                 key = found.group(1).lower()
                 m = FR.get(key, key.upper())
-                extra = re.findall(r"R\d|\d:\d\d", found.group(2))
+                extra = re.findall(r"R\d|\d{1,2}:\d\d", found.group(2))
+                if extra and "Décision" not in m:
+                    m += " " + " ".join(extra)
+        if word != "def." and any(l.lower() == "winner" for l in lines[max(last, ia - 3):ia]):
+            w = "a"  # combat principal : le vainqueur est place a gauche
+            after = next((METHOD.search(l) for l in lines[ib + 1:ib + 12] if METHOD.search(l)), None)
+            if after:
+                key = after.group(1).lower()
+                m = FR.get(key, key.upper())
+                extra = re.findall(r"R\d|\d{1,2}:\d\d", after.group(2))
                 if extra and "Décision" not in m:
                     m += " " + " ".join(extra)
         seen.add((a.lower(), b.lower()))
@@ -173,6 +190,141 @@ def ares():
             print(f"ARES {num} trouve mais sans date : ajoute-le dans ARES en haut de scraper.py")
     return events
 
+def local_time(date, hour):
+    summer = "03-28" <= date[5:] < "10-31"  # heure d'ete (approximation 2027)
+    return f"{date}T{hour}:00{'+02:00' if summer else '+01:00'}"
+
+def parse_ksw(lines, url):
+    """Page d'un gala sur kswmma.com : date, salle et combat principal."""
+    when = at = None
+    for i in range(len(lines)):
+        when = re.search(r"(\d{4}-\d\d-\d\d)\s*\|\s*(\d\d:\d\d)", " ".join(lines[i:i + 3]))
+        if when and re.match(r"\d{4}-\d\d-\d\d", lines[i]):
+            at = i
+            break
+    num = re.search(r"ksw-(\d+)", url)
+    if not when or not num:
+        return None
+    venue = next((l for l in lines[at:at + 5] if "," in l and not re.search(r"\d{4}|\|", l)), "")
+    card = []
+    for i in range(1, at):
+        if lines[i].lower() in ("vs", "vs."):
+            title = next((l for l in reversed(lines[max(0, i - 4):i - 1]) if "TITLE" in l.upper()), "")
+            card.append(fight(lines[i - 1].title(), lines[i + 1].title(),
+                              category(title.upper().replace("KSW", "").lower()) if title else ""))
+            break
+    return {"promo": "ksw", "date": when[1], "time": local_time(when[1], when[2]), "name": "KSW " + num[1],
+            "lieu": venue.title(), "fights": card}
+
+def parse_wiki(page):
+    """Tableaux de resultats de Wikipedia : {numero du gala: [combats]}."""
+    cards, num = {}, None
+    for tag in BeautifulSoup(page, "html.parser").find_all(["h2", "h3", "tr"]):
+        if tag.name != "tr":
+            found = re.search(r"KSW\s+(\d+)", tag.get_text())
+            if found:
+                num = found[1]
+            elif tag.name == "h2":
+                num = None
+            continue
+        cells = [re.sub(r"\[[^\]]*\]|\((c|ic)\)", "", c.get_text(" ")).strip() for c in tag.find_all(["td", "th"])]
+        sep = next((i for i, c in enumerate(cells) if c.lower() in ("def.", "vs.")), None)
+        if num is None or sep is None or sep < 1 or sep + 1 >= len(cells):
+            continue
+        a, b = cells[sep - 1], cells[sep + 1]
+        cat = category(cells[sep - 2]) if sep >= 2 else ""
+        w = m = ""
+        if cells[sep].lower() == "def.":
+            w = "a"
+            raw = cells[sep + 2] if sep + 2 < len(cells) else ""
+            found = re.match(r"(?i)(TKO|KO|submission|decision)\s*(\((.*?)\))?", raw)
+            if found:
+                kind = found[1].lower()
+                m = {"tko": "KO/TKO", "ko": "KO/TKO", "submission": "Soumission", "decision": "Décision"}[kind]
+                if kind == "decision" and found[3]:
+                    m = FR.get(found[3].strip().lower() + " decision", m)
+                rest = cells[sep + 3:sep + 5]
+                if kind != "decision" and len(rest) == 2 and rest[0].isdigit():
+                    m += f" R{rest[0]} {rest[1]}"
+            if re.search(r"(?i)no contest|draw", raw):
+                w, m = "nc", raw
+        cards.setdefault(num, []).append(fight(a, b, cat, w, m))
+    return cards
+
+def ksw():
+    page = get(KSW_LIST)
+    links = []
+    for tag in BeautifulSoup(page, "html.parser").find_all("a", href=True):
+        url = urllib.parse.urljoin(KSW_LIST, tag["href"]).split("#")[0]
+        if "/gala/" in url and url not in links:
+            links.append(url)
+    events = []
+    for url in links[:10]:
+        try:
+            lines = lines_of(get(url))
+            ev = parse_ksw(lines, url)
+            if ev:
+                events.append(ev)
+                debug("ksw-" + ev["date"], lines)
+        except Exception as err:
+            print("erreur", url, err)
+    year = datetime.date.today().year
+    full = {}
+    for y in (year - 1, year, year + 1):
+        try:
+            full.update(parse_wiki(get(KSW_WIKI.format(y))))
+        except Exception as err:
+            print("wikipedia", y, err)
+    for ev in events:
+        card = full.get(ev["name"].split()[-1], [])
+        if len(card) > len(ev["fights"]) or any(f["w"] for f in card):
+            ev["fights"] = card
+    return events
+
+def parse_rss(xml, source):
+    items = []
+    for it in ET.fromstring(xml.strip()).iter("item"):
+        text = lambda tag: (it.findtext(tag) or "").strip()
+        title, link = html.unescape(text("title")), text("link")
+        summary = " ".join(BeautifulSoup(text("description"), "html.parser").get_text(" ").split())
+        if not title or not link.startswith("http"):
+            continue
+        if not re.search(r"(?i)\b(mma|ufc|ksw|ares|hexagone|pfl|mvp|octogone)\b", title + " " + summary):
+            continue
+        try:
+            date = email.utils.parsedate_to_datetime(text("pubDate")).isoformat()
+        except (TypeError, ValueError):
+            continue
+        items.append({"title": title, "link": link, "source": source, "date": date,
+                      "summary": summary[:220] + ("…" if len(summary) > 220 else "")})
+    return items[:8]
+
+def news():
+    items = []
+    for name, site in NEWS_SITES.items():
+        try:
+            link = BeautifulSoup(get(site), "html.parser").find("link", type="application/rss+xml")
+            feed = urllib.parse.urljoin(site, link["href"] if link else "feed/")
+            found = parse_rss(get(feed), name)
+            print("actus", name, len(found))
+            items += found
+        except Exception as err:
+            print("actus en echec :", name, err)
+    stamp = lambda n: datetime.datetime.fromisoformat(n["date"]).timestamp()
+    return sorted(items, key=stamp, reverse=True)[:25]
+
+def logos(known):
+    """Adresse de l'icone officielle de chaque diffuseur (l'image reste sur leur site)."""
+    for key, site in LOGO_SITES.items():
+        try:
+            soup = BeautifulSoup(get(site), "html.parser")
+            icon = soup.find("link", rel="apple-touch-icon") or soup.find("link", rel="icon")
+            if icon:
+                known[key] = urllib.parse.urljoin(site, icon["href"])
+        except Exception as err:
+            print("logo introuvable", key, err)
+    return known
+
 def debug(name, lines):
     (ROOT / "debug").mkdir(exist_ok=True)
     (ROOT / "debug" / f"{name}.txt").write_text("\n".join(lines), encoding="utf-8")
@@ -239,7 +391,7 @@ def main():
     old = data.get("events", []) if data.get("v") == 2 else []  # repart de zero : l'ancien flux avait des dates fausses
     read = data.get("sources", {})  # date de la derniere lecture reussie par source
     merged = {(e["promo"], e["date"]): e for e in old}
-    for source in (hexagone, ares):
+    for source in (hexagone, ares, ksw):
         try:
             found = source()
             if any(ev["fights"] for ev in found):
@@ -247,8 +399,13 @@ def main():
             for ev in found:
                 previous = merged.get((ev["promo"], ev["date"]))
                 # ne jamais remplacer une carte remplie par une page vide ou illisible
-                if previous and previous["fights"] and not ev["fights"]:
+                if previous and previous["fights"] and (not ev["fights"] or
+                        ev["promo"] == "ksw" and len(previous["fights"]) > len(ev["fights"])):
                     ev["fights"] = previous["fights"]
+                if re.search(r"\d", ev["name"]):  # gala numerote reporte : on oublie l'ancienne date
+                    for k in [k for k, e in merged.items()
+                              if e["promo"] == ev["promo"] and e["name"] == ev["name"] and k[1] != ev["date"]]:
+                        del merged[k]
                 merged[(ev["promo"], ev["date"])] = ev
                 print(ev["promo"], ev["date"], ev["name"], len(ev["fights"]), "combats,",
                       sum(1 for f in ev["fights"] if f["w"]), "resultats")
@@ -257,7 +414,12 @@ def main():
     events = sorted(merged.values(), key=lambda e: e["date"])
     if not events:
         raise SystemExit("Aucun gala lu : feed.json non modifie")
-    path.write_text(json.dumps({"v": 2, "sources": read, "events": events, "fighters": fighters(data.get("fighters", {}))}, ensure_ascii=False, indent=1), encoding="utf-8")
+    headlines = news()
+    if headlines:
+        read["news"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    out = {"v": 2, "sources": read, "events": events, "fighters": fighters(data.get("fighters", {})),
+           "news": headlines or data.get("news", []), "logos": logos(data.get("logos", {}))}
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 if __name__ == "__main__":
     main()
