@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Construit feed.json (Hexagone, ARES, KSW, actus en francais) pour le widget Calendrier MMA."""
+import os
 import datetime, email.utils, html, json, pathlib, re, time, unicodedata, urllib.parse, urllib.robotparser
 import xml.etree.ElementTree as ET
 import requests
@@ -281,6 +282,23 @@ def ksw():
             ev["fights"] = card
     return events
 
+def rss_image(it, body):
+    for el in it:
+        if el.tag.endswith(("enclosure", "content", "thumbnail")) and el.get("url", "").startswith("https://") \
+                and re.search(r"(?i)\.(jpe?g|png|webp)", el.get("url")):
+            return el.get("url")
+    m = re.search(r'<img[^>]+src="(https://[^"]+)"', body)
+    return m.group(1) if m else ""
+
+def frame_ok(url):
+    """Le site accepte-t-il que sa page soit affichee dans le widget ?"""
+    try:
+        with requests.get(url, headers={"User-Agent": UA}, timeout=20, stream=True) as r:
+            policy = r.headers.get("content-security-policy", "").lower()
+            return r.ok and not r.headers.get("x-frame-options") and "frame-ancestors" not in policy
+    except requests.RequestException:
+        return False
+
 def parse_rss(xml, source):
     items = []
     for it in ET.fromstring(xml.strip()).iter("item"):
@@ -295,8 +313,9 @@ def parse_rss(xml, source):
             date = email.utils.parsedate_to_datetime(text("pubDate")).isoformat()
         except (TypeError, ValueError):
             continue
-        items.append({"title": title, "link": link, "source": source, "date": date,
-                      "summary": summary[:220] + ("…" if len(summary) > 220 else "")})
+        body = "".join(el.text or "" for el in it if el.tag.endswith("encoded")) + text("description")
+        items.append({"title": title, "link": link, "source": source, "date": date, "img": rss_image(it, body),
+                      "summary": summary[:600] + ("…" if len(summary) > 600 else "")})
     return items[:8]
 
 def news():
@@ -306,6 +325,10 @@ def news():
             link = BeautifulSoup(get(site), "html.parser").find("link", type="application/rss+xml")
             feed = urllib.parse.urljoin(site, link["href"] if link else "feed/")
             found = parse_rss(get(feed), name)
+            if found:
+                allowed = frame_ok(found[0]["link"])
+                for item in found:
+                    item["frame"] = allowed
             print("actus", name, len(found))
             items += found
         except Exception as err:
@@ -324,6 +347,63 @@ def logos(known):
         except Exception as err:
             print("logo introuvable", key, err)
     return known
+
+# ---------- videos (API officielle YouTube, cle gratuite dans le secret YT_API_KEY) ----------
+YT_API = "https://www.googleapis.com/youtube/v3/"
+YT_CHANNELS = {  # identifiant ou @nom de chaine -> nombre de pages de 50 videos a lire
+    "UCDqrC9HH1w7hyZCspmukU6A": 6,  # RMC Sport Combat (resumes en francais)
+    "@ufc": 6, "@PFLMMA": 2, "@HEXAGONEMMA": 4,
+    "UCKvc7DzyLhhECmqqN81YYhA": 3,  # ARES
+    "UCv_fwQqff6zEFDxfJh_03fg": 3,  # KSW
+}
+KEEP = r"(?i)r[ée]sum[ée]|highlight|recap|\bko\b|knockout|submission|soumission|finish|full fight|combat complet|\bvs?\b"
+DROP = r"(?i)weigh|pes[ée]e|conf[ée]rence|countdown|embedded|preview|face.?off|workout|\blive\b|trailer|bande.annonce|pronostic"
+
+def yt(path, key, **params):
+    r = requests.get(YT_API + path, params={**params, "key": key}, timeout=30)
+    if not r.ok:  # ne jamais afficher l'adresse : elle contient la cle
+        raise RuntimeError(f"YouTube a repondu {r.status_code} sur {path}")
+    return r.json()
+
+def videos(known):
+    key = os.environ.get("YT_API_KEY", "").strip()
+    if not key:
+        print("videos : pas de cle YT_API_KEY, etape ignoree")
+        return known
+    seen = {v["id"]: v for v in known}
+    new = {}
+    for channel, pages in YT_CHANNELS.items():
+        try:
+            if channel.startswith("@"):
+                info = yt("channels", key, part="contentDetails", forHandle=channel)
+                uploads = info["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+            else:
+                uploads = "UU" + channel[2:]
+            token, count = "", 0
+            for _ in range(pages):
+                page = yt("playlistItems", key, part="snippet,contentDetails", playlistId=uploads,
+                          maxResults=50, **({"pageToken": token} if token else {}))
+                for it in page.get("items", []):
+                    vid, title = it["contentDetails"].get("videoId"), html.unescape(it["snippet"]["title"])
+                    date = it["contentDetails"].get("videoPublishedAt")
+                    if vid and date and vid not in seen and re.search(KEEP, title) and not re.search(DROP, title):
+                        new[vid] = {"id": vid, "title": title, "date": date}
+                        count += 1
+                token = page.get("nextPageToken", "")
+                if not token:
+                    break
+            print("videos", channel, count, "nouvelles")
+        except Exception as err:
+            print("videos en echec :", channel, err)
+    ids = list(new)
+    for n in range(0, len(ids), 50):  # retirer celles dont la lecture hors YouTube est interdite
+        try:
+            for it in yt("videos", key, part="status", id=",".join(ids[n:n + 50])).get("items", []):
+                if it["status"].get("embeddable"):
+                    seen[it["id"]] = new[it["id"]]
+        except Exception as err:
+            print("videos : verification en echec", err)
+    return sorted(seen.values(), key=lambda v: v["date"], reverse=True)[:1500]
 
 def debug(name, lines):
     (ROOT / "debug").mkdir(exist_ok=True)
@@ -418,7 +498,7 @@ def main():
     if headlines:
         read["news"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     out = {"v": 2, "sources": read, "events": events, "fighters": fighters(data.get("fighters", {})),
-           "news": headlines or data.get("news", []), "logos": logos(data.get("logos", {}))}
+           "videos": videos(data.get("videos", [])), "news": headlines or data.get("news", []), "logos": logos(data.get("logos", {}))}
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 if __name__ == "__main__":
