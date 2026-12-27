@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-27T09:06:33+00:00",
-  "ares": "2026-12-27T09:06:37+00:00",
-  "ksw": "2026-12-27T09:07:12+00:00",
-  "news": "2026-12-27T09:07:39+00:00"
+  "hexagone": "2026-12-27T13:00:02+00:00",
+  "ares": "2026-12-27T13:00:05+00:00",
+  "ksw": "2026-12-27T13:00:40+00:00",
+  "news": "2026-12-27T13:01:05+00:00"
  },
  "events": [
   {
@@ -2866,6 +2866,41 @@
  },
  "news": [
   {
+   "title": "Tony Ferguson contre Tommy McMillen au RAF 17 : un combat de lutte le 23 janvier à Charlotte",
+   "link": "https://mma-official.com/tony-ferguson-contre-tommy-mcmillen-au-raf-17-un-combat-de-lutte-le-23-janvier-a-charlotte/",
+   "source": "MMA Official",
+   "date": "2026-12-27T12:40:14+00:00",
+   "summary": "Tony Ferguson affronte Tommy McMillen en lutte libre au RAF 17, le 23 janvier 2027 à Charlotte. Le poids plume invaincu de l'UFC y fait ses débuts."
+  },
+  {
+   "title": "Bandes de boxe pour le MMA en 2026 : le top 5 selon votre usage",
+   "link": "https://mma-official.com/bandes-de-boxe-pour-le-mma-en-2026-le-top-5-selon-votre-usage/",
+   "source": "MMA Official",
+   "date": "2026-12-27T11:00:15+00:00",
+   "summary": "Les bandes de boxe protègent le poignet et séparent les phalanges à l'impact. Ce guide choisit un modèle par usage, du débutant à l'entraînement intensif."
+  },
+  {
+   "title": "Dana White lâche un chiffre astronomique sur la valorisation de l’UFC",
+   "link": "https://lasueur.com/dana-white-lache-un-chiffre-astronomique-sur-la-valorisation-de-lufc-27-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-27T09:42:00+00:00",
+   "summary": "MMA – Dana White estime que l’UFC devrait aujourd’hui afficher une valorisation de 50 milliards de dollars. Pour…"
+  },
+  {
+   "title": "3 mois après avoir quitté l’UFC, Michael Venom Page dévoile les dessous de son contrat XXL",
+   "link": "https://lasueur.com/3-mois-apres-avoir-quitte-lufc-michael-venom-page-devoile-les-dessous-de-son-contrat-xxl-27-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-27T09:20:00+00:00",
+   "summary": "MMA – Trois mois après son départ de l’UFC, Michael Venom Page assure avoir considérablement amélioré sa situation…"
+  },
+  {
+   "title": "Islam Makhachev surprend et dévoile une nouvelle technique à l’entraînement",
+   "link": "https://lasueur.com/islam-makhachev-surprend-et-devoile-une-nouvelle-technique-a-lentrainement-27-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-27T09:14:36+00:00",
+   "summary": "MMA – Islam Makhachev surprend avec une technique inédite à l’entraînement. Islam Makhachev attend son prochain prétendant. En…"
+  },
+  {
    "title": "Ouvrir une section MMA dans un club de judo, de lutte ou de boxe : l’équipement à ajouter",
    "link": "https://mma-official.com/ouvrir-une-section-mma-dans-un-club-de-judo-de-lutte-ou-de-boxe-lequipement-a-ajouter/",
    "source": "MMA Official",
@@ -2915,13 +2950,6 @@
    "summary": "Boxe – Une légende de l’UFC s’attaque à Jake Paul après son revers face à Cédric Doumbé. Jake…"
   },
   {
-   "title": "Carlos Prates relance les hostilités avec Islam Makhachev",
-   "link": "https://lasueur.com/carlos-prates-relance-les-hostilites-avec-islam-makhachev-26-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-26T10:06:18+00:00",
-   "summary": "MMA – Carlos Prates en remet une couche sur Islam Makhachev. Islam Makhachev est le roi de la…"
-  },
-  {
    "title": "Usman Nurmagomedov agent libre : son manager promet une suite « qui va choquer »",
    "link": "https://mma-official.com/usman-nurmagomedov-agent-libre-son-manager-promet-une-suite-qui-va-choquer/",
    "source": "MMA Official",
@@ -2934,13 +2962,6 @@
    "source": "MMA Official",
    "date": "2026-12-26T08:40:14+00:00",
    "summary": "Cuir pleine fleur, similicuir PU, vinyle ou toile : l'enveloppe d'un sac de frappe décide de sa tenue en club. Durabilité, coutures et entretien par matière."
-  },
-  {
-   "title": "Khabib répond à une rumeur qui touche sa famille",
-   "link": "https://lasueur.com/khabib-repond-une-rumeur-qui-touche-sa-famille-25-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-25T20:28:00+00:00",
-   "summary": "MMA – Une sortie peu habituelle pour l’athlète. Pourtant, Khabib répond à une rumeur qui touche actuellement sa…"
   },
   {
    "title": "« Je n’ai pas été surpris par le résultat » : Nakisa Bidarian, le patron de MVP, réagit au KO de Jake Paul contre Cédric Doumbé",
