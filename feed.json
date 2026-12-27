@@ -1,8 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-27T07:06:06+00:00",
-  "ares": "2026-12-27T07:06:10+00:00"
+  "hexagone": "2026-12-27T09:06:33+00:00",
+  "ares": "2026-12-27T09:06:37+00:00",
+  "ksw": "2026-12-27T09:07:12+00:00",
+  "news": "2026-12-27T09:07:39+00:00"
  },
  "events": [
   {
@@ -14,8 +16,8 @@
      "a": "Anthony Morel",
      "b": "Paul Emmanuel Gnaze",
      "cat": "Heavyweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "KO/TKO R1 2:52",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -92,8 +94,8 @@
      "a": "Norbert Novenyi Jr",
      "b": "Clement Giordanengo",
      "cat": "Middleweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "KO/TKO R1 4:39",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -160,8 +162,8 @@
      "a": "Arnaud Prigent",
      "b": "Alan Cordeiro",
      "cat": "Featherweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "Décision unanime",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -208,8 +210,8 @@
      "a": "MATTHIEU LETHO DUCLOS",
      "b": "Ilian Bouafia",
      "cat": "Middleweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "KO/TKO R1 1:04",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -276,8 +278,8 @@
      "a": "Romain Debienne",
      "b": "Adam Jankowski",
      "cat": "Middleweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "KO/TKO R1 2:48",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -317,7 +319,7 @@
      "b": "Sabir Talmoust",
      "cat": "Flyweight",
      "w": "a",
-     "m": "Soumission R3 0:56",
+     "m": "Soumission R3 10:56",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -334,8 +336,8 @@
      "a": "Oualy Tandia",
      "b": "Romain Debienne",
      "cat": "Welterweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "KO/TKO R3 12:57",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -345,7 +347,7 @@
      "b": "WILSON VARELA",
      "cat": "Lightweight",
      "w": "a",
-     "m": "KO/TKO R3 2:57 R3",
+     "m": "KO/TKO R3 12:57 R3",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -365,7 +367,7 @@
      "b": "Magomed Abdulaev",
      "cat": "Featherweight",
      "w": "a",
-     "m": "Soumission R4 9:02",
+     "m": "Soumission R4 19:02",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -402,8 +404,8 @@
      "a": "Anzor Baybatyrov",
      "b": "Paul Denis Navero",
      "cat": "Featherweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "KO/TKO R1 1:38",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -492,6 +494,95 @@
    "time": "2026-06-12T19:00:00+02:00"
   },
   {
+   "promo": "ksw",
+   "date": "2026-07-18",
+   "time": "2026-07-18T19:00:00+02:00",
+   "name": "KSW 120",
+   "lieu": "Polsat Plus Arena, Gdynia",
+   "fights": [
+    {
+     "a": "Bartosz Leśko",
+     "b": "Rafał Haratyk",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Artur Szpilka",
+     "b": "Augusto Sakai",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Sebastian Przybysz",
+     "b": "Edgars Skrīvers",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Adam Niedźwiedź",
+     "b": "Mateusz Pawlik",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Rayla Nascimento",
+     "b": "Laura Grzyb",
+     "cat": "Women's flyweight",
+     "w": "a",
+     "m": "Soumission R2 4:42",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Maciej Różański",
+     "b": "Ibragim Chuzhigaev",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "KO/TKO R2 3:59",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Przemysław Górny",
+     "b": "Grzegorz Stabach",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Oskar Stachura",
+     "b": "Mateusz Balko",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
    "promo": "hexagone",
    "date": "2026-09-12",
    "name": "HEXAGONE MMA",
@@ -500,8 +591,8 @@
      "a": "Anzor Baybatyrov",
      "b": "Božidar Trivunović",
      "cat": "Featherweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "KO/TKO R1 0:44",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -561,13 +652,102 @@
      "b": "Haik Khodedanian",
      "cat": "Lightweight",
      "w": "a",
-     "m": "KO/TKO R3 3:52",
+     "m": "KO/TKO R3 13:52",
      "ha": {},
      "hb": {},
      "rounds": 3
     }
    ],
    "time": "2026-09-12T19:00:00+02:00"
+  },
+  {
+   "promo": "ksw",
+   "date": "2026-09-19",
+   "time": "2026-09-19T19:00:00+02:00",
+   "name": "KSW 121",
+   "lieu": "Liberec, Czechy",
+   "fights": [
+    {
+     "a": "Štefan Vojčák",
+     "b": "Marcin Wójcik",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "KO/TKO R4 2:36",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Michał Michalski",
+     "b": "Radosław Paczuski",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "Soumission R1 4:15",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kacper Formela",
+     "b": "Leo Brichta",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision majoritaire",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Muslim Tulshaev",
+     "b": "Kacper Koziorzębski",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Josef Štummer",
+     "b": "Łukasz Charzewski",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Décision partagée",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Małgorzata Popowicz",
+     "b": "Hanka Gelnarová",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R3 1:50",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Borys Dzikowski",
+     "b": "Adrian Dudek",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R2 5:00",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Dominik Zadora",
+     "b": "Samuel Bílý",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
   },
   {
    "promo": "hexagone",
@@ -578,8 +758,8 @@
      "a": "Nicolae Bivol",
      "b": "David Sipra",
      "cat": "Titre Lightweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "KO/TKO R1 1:40",
      "ha": {},
      "hb": {},
      "rounds": 5
@@ -609,7 +789,7 @@
      "b": "Mohammed Amine Moufrij",
      "cat": "Featherweight",
      "w": "a",
-     "m": "KO/TKO R3 1:07",
+     "m": "KO/TKO R3 11:07",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -648,6 +828,105 @@
    "time": "2026-09-25T19:00:00+02:00"
   },
   {
+   "promo": "ksw",
+   "date": "2026-10-10",
+   "time": "2026-10-10T19:00:00+02:00",
+   "name": "KSW 122",
+   "lieu": "Hala Podpromie, Rzeszów",
+   "fights": [
+    {
+     "a": "Vitalii Yakymenko",
+     "b": "Marcelo Morelli",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R5 1:09",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Andrzej Grzebyk",
+     "b": "Laïd Zerhouni",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "Décision majoritaire",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Adam Soldaev",
+     "b": "Mateusz Makarowski",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R1 4:17",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Wilson Varela",
+     "b": "Marian Ziółkowski",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Soumission R1 3:40",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Igor Włodarczyk",
+     "b": "Welisson Paiva",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Szymon Bajor",
+     "b": "Kacper Paczóski",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Andrzej Karkula",
+     "b": "Kamil Korzeniowski",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kristians Boguzs",
+     "b": "Kacper Cholewa",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R3 1:36",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Sergiusz Zając",
+     "b": "Salim El Ouassaidi",
+     "cat": "Catchweight",
+     "w": "a",
+     "m": "KO/TKO R1 1:09",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
    "promo": "hexagone",
    "date": "2026-10-24",
    "name": "HEXAGONE MMA 48",
@@ -656,8 +935,8 @@
      "a": "Leopold Goi",
      "b": "Samba Sima",
      "cat": "Titre Bantamweight",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "KO/TKO R4 19:55",
      "ha": {},
      "hb": {},
      "rounds": 5
@@ -667,7 +946,7 @@
      "b": "Bilal Labid",
      "cat": "Bantamweight",
      "w": "a",
-     "m": "KO/TKO R4 9:55 R3",
+     "m": "KO/TKO R4 19:55 R3",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -716,6 +995,105 @@
    "time": "2026-10-24T19:00:00+02:00"
   },
   {
+   "promo": "ksw",
+   "date": "2026-11-21",
+   "time": "2026-11-21T19:00:00+01:00",
+   "name": "KSW 123",
+   "lieu": "Enea Arena, Szczecin",
+   "fights": [
+    {
+     "a": "Marcin Held",
+     "b": "Valeriu Mircea",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Marian Ziółkowski",
+     "b": "Roman Szymański",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "KO/TKO R1 3:31",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Madars Fleminas",
+     "b": "Mateusz Pawlik",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Kamil Szkaradek",
+     "b": "Rogério Bontorin",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R1 2:33",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Oleksandr Moisa",
+     "b": "Wojciech Kawa",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "KO/TKO R2 2:55",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Oskar Szczepaniak",
+     "b": "Arbi Dzhambulatov",
+     "cat": "Catchweight",
+     "w": "a",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Dominik Dymiński",
+     "b": "Przemysław Górny",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Soumission R1 2:01",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Maciej Kazieczko",
+     "b": "Bohdan Danylko",
+     "cat": "Lightweight",
+     "w": "a",
+     "m": "Décision unanime",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Alain Van De Merckt",
+     "b": "Szymon Herrmann",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
    "promo": "hexagone",
    "date": "2026-11-27",
    "name": "HEXAGONE MMA 49",
@@ -724,8 +1102,8 @@
      "a": "Davy Gallon",
      "b": "Théo Ulrich",
      "cat": "",
-     "w": "",
-     "m": "",
+     "w": "a",
+     "m": "Décision unanime",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -755,7 +1133,7 @@
      "b": "Benjamin Molnar",
      "cat": "Bantamweight",
      "w": "a",
-     "m": "Soumission R3 1:45",
+     "m": "Soumission R3 11:45",
      "ha": {},
      "hb": {},
      "rounds": 3
@@ -802,6 +1180,115 @@
     }
    ],
    "time": "2026-11-27T19:00:00+01:00"
+  },
+  {
+   "promo": "ksw",
+   "date": "2026-12-19",
+   "time": "2026-12-19T19:00:00+01:00",
+   "name": "KSW 124",
+   "lieu": "Prezero Arena, Gliwice",
+   "fights": [
+    {
+     "a": "Piotr Kuberski",
+     "b": "Paweł Pawlak",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R3 2:33",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Patryk Kaczmarczyk",
+     "b": "Josef Štummer",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "Soumission R4 0:27",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Artur Szpilka",
+     "b": "Štefan Vojčák",
+     "cat": "Heavyweight",
+     "w": "a",
+     "m": "KO/TKO R1 0:18",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Rafał Haratyk",
+     "b": "Andi Vrtačić",
+     "cat": "Middleweight",
+     "w": "a",
+     "m": "KO/TKO R3 1:45",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Oleksii Polishchuk",
+     "b": "Souheil Kaouchen",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "KO/TKO R1 4:02",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Adam Niedźwiedź",
+     "b": "Dawid Kuczmarski",
+     "cat": "Welterweight",
+     "w": "a",
+     "m": "Soumission R1 3:52",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Aleksander Winiarski",
+     "b": "Kacper Sochacki",
+     "cat": "Light heavyweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:19",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Daniel Tărchilă",
+     "b": "Michał Domin",
+     "cat": "Featherweight",
+     "w": "a",
+     "m": "KO/TKO R1 2:25",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Karol Durszlewicz",
+     "b": "Nazariy Yuriv",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Décision partagée",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Grzegorz Kowalski",
+     "b": "Jakub Cichowicz",
+     "cat": "Bantamweight",
+     "w": "a",
+     "m": "Soumission R2 1:35",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
   },
   {
    "promo": "hexagone",
@@ -884,7 +1371,7 @@
   {
    "promo": "ares",
    "date": "2027-01-16",
-   "time": "2027-01-16T19:00:00+01:00",
+   "time": "2027-01-16T19:30:00+01:00",
    "name": "ARES 47 : Masmoudi vs Oudelha",
    "lieu": "Palais des Sports, Marseille",
    "fights": [
@@ -892,6 +1379,95 @@
      "a": "Walid Masmoudi",
      "b": "Ghilas Oudelha",
      "cat": "",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "promo": "ksw",
+   "date": "2027-01-23",
+   "time": "2027-01-23T19:00:00+01:00",
+   "name": "KSW 125",
+   "lieu": "Atm Studio, Warszawa",
+   "fights": [
+    {
+     "a": "Bartosz Leśko",
+     "b": "Maciej Różański",
+     "cat": "Light heavyweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Sara Luzar-Smajić",
+     "b": "Myllena Messias",
+     "cat": "Women's bantamweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Radosław Paczuski",
+     "b": "Bartosz Kurek",
+     "cat": "Middleweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Ewelina Woźniak",
+     "b": "Chiara Penco",
+     "cat": "Women's strawweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Mariusz Książkiewicz",
+     "b": "Ibragim Chuzhigaev",
+     "cat": "Light heavyweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Edgars Skrīvers",
+     "b": "Marcello Morelli",
+     "cat": "Bantamweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Nacim Belhouachi",
+     "b": "Wojciech Kazieczko",
+     "cat": "Featherweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Jan Mašek",
+     "b": "Slimen Hassaini",
+     "cat": "Featherweight",
      "w": "",
      "m": "",
      "ha": {},
@@ -925,6 +1501,45 @@
    "name": "HEXAGONE MMA 51",
    "fights": [],
    "time": "2027-02-06T19:00:00+01:00"
+  },
+  {
+   "promo": "ksw",
+   "date": "2027-02-20",
+   "time": "2027-02-20T19:00:00+01:00",
+   "name": "KSW 126",
+   "lieu": "Hala Orbita, Wrocław",
+   "fights": [
+    {
+     "a": "Adrian Bartosiński",
+     "b": "Tymoteusz Łopaczyk",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Michał Michalski",
+     "b": "TBA",
+     "cat": "Middleweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Łukasz Charzewski",
+     "b": "TBA",
+     "cat": "Featherweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    }
+   ]
   },
   {
    "promo": "hexagone",
@@ -2248,5 +2863,115 @@
    "record": "1-2-0",
    "checked": "2026-12-27"
   }
+ },
+ "news": [
+  {
+   "title": "Ouvrir une section MMA dans un club de judo, de lutte ou de boxe : l’équipement à ajouter",
+   "link": "https://mma-official.com/ouvrir-une-section-mma-dans-un-club-de-judo-de-lutte-ou-de-boxe-lequipement-a-ajouter/",
+   "source": "MMA Official",
+   "date": "2026-12-27T08:40:13+00:00",
+   "summary": "Un club de judo, de lutte ou de boxe garde une partie de son matériel pour ouvrir une section MMA. Tatamis, mur de cage, cage mobile et murs, poste par poste."
+  },
+  {
+   "title": "Paddy Pimblett se fait rouler dessus en compétition",
+   "link": "https://lasueur.com/paddy-pimblett-se-fait-rouler-dessus-en-competition-27-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-27T05:58:00+00:00",
+   "summary": "MMA – Le Britannique a trouvé son maître. En effet, Paddy Pimblett se fait littéralement rouler dessus en…"
+  },
+  {
+   "title": "Un ex-champion UFC confiant après un sparring contre Francis Ngannou",
+   "link": "https://lasueur.com/ex-champion-ufc-confiant-apres-sparring-francis-ngannou-26-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-26T22:08:00+00:00",
+   "summary": "MMA – Jamahal Hill va monter chez les lourds. Justement, l’ex-champion UFC est confiant après un sparring contre…"
+  },
+  {
+   "title": "Michael Morales a un plan après sa victoire contre Islam Makhachev",
+   "link": "https://lasueur.com/michael-morales-plan-apres-victoire-islam-makhachev-26-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-26T13:47:00+00:00",
+   "summary": "MMA – Le prodige a de la suite dans les idées. Ainsi, Michael Morales a un plan après…"
+  },
+  {
+   "title": "Cédric Doumbé après le KO de Jake Paul : MVP veut le garder et organiser un grand événement en France",
+   "link": "https://mma-official.com/cedric-doumbe-apres-le-ko-de-jake-paul-mvp-veut-le-garder-et-organiser-un-grand-evenement-en-france/",
+   "source": "MMA Official",
+   "date": "2026-12-26T12:40:14+00:00",
+   "summary": "Cédric Doumbé se dit « toujours ouvert » après son KO de Jake Paul à Dubaï. Nakisa Bidarian, de MVP, veut organiser avec lui un grand événement en France."
+  },
+  {
+   "title": "Islam Makhachev met fin aux comparaisons avec Ilia Topuria",
+   "link": "https://lasueur.com/islam-makhachev-met-fin-aux-comparaisons-avec-ilia-topuria-26-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-26T12:04:07+00:00",
+   "summary": "MMA – Islam Makhachev refuse d’être comparé à Ilia Topuria. Islam Makhachev est le numéro un toutes catégories…"
+  },
+  {
+   "title": "Jake Paul critiqué par une légende de l’UFC après sa défaite",
+   "link": "https://lasueur.com/jake-paul-critique-par-une-legende-de-lufc-apres-sa-defaite-26-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-26T11:23:46+00:00",
+   "summary": "Boxe – Une légende de l’UFC s’attaque à Jake Paul après son revers face à Cédric Doumbé. Jake…"
+  },
+  {
+   "title": "Carlos Prates relance les hostilités avec Islam Makhachev",
+   "link": "https://lasueur.com/carlos-prates-relance-les-hostilites-avec-islam-makhachev-26-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-26T10:06:18+00:00",
+   "summary": "MMA – Carlos Prates en remet une couche sur Islam Makhachev. Islam Makhachev est le roi de la…"
+  },
+  {
+   "title": "Usman Nurmagomedov agent libre : son manager promet une suite « qui va choquer »",
+   "link": "https://mma-official.com/usman-nurmagomedov-agent-libre-son-manager-promet-une-suite-qui-va-choquer/",
+   "source": "MMA Official",
+   "date": "2026-12-26T09:30:14+00:00",
+   "summary": "Le manager d'Usman Nurmagomedov promet une suite qui va « choquer », sans nommer de ligue. Le champion invaincu attend une offre de l'UFC depuis octobre."
+  },
+  {
+   "title": "Sac de frappe cuir ou synthétique : quelle enveloppe choisir pour un club de MMA",
+   "link": "https://mma-official.com/sac-de-frappe-cuir-ou-synthetique-quelle-enveloppe-choisir-pour-un-club-de-mma/",
+   "source": "MMA Official",
+   "date": "2026-12-26T08:40:14+00:00",
+   "summary": "Cuir pleine fleur, similicuir PU, vinyle ou toile : l'enveloppe d'un sac de frappe décide de sa tenue en club. Durabilité, coutures et entretien par matière."
+  },
+  {
+   "title": "Khabib répond à une rumeur qui touche sa famille",
+   "link": "https://lasueur.com/khabib-repond-une-rumeur-qui-touche-sa-famille-25-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-25T20:28:00+00:00",
+   "summary": "MMA – Une sortie peu habituelle pour l’athlète. Pourtant, Khabib répond à une rumeur qui touche actuellement sa…"
+  },
+  {
+   "title": "« Je n’ai pas été surpris par le résultat » : Nakisa Bidarian, le patron de MVP, réagit au KO de Jake Paul contre Cédric Doumbé",
+   "link": "https://boxemag.ouest-france.fr/boxe/je-nai-pas-ete-surpris-par-le-resultat-nakisa-bidarian-le-patron-de-mvp-reagit-au-ko-de-jake-paul-contre-cedric-doumbe/",
+   "source": "Boxemag",
+   "date": "2026-12-25T08:54:30+00:00",
+   "summary": "Jake Paul a été mis KO par Cédric Doumbé au round 6 (2:59), hier soir à la Coca-Cola Arena de Dubaï, en tête d’affiche de la soirée Jake Paul vs Cédric Doumbé. Une défaite qui n’a pas surpris Nakisa Bidarian, le PDG de M…"
+  },
+  {
+   "title": "Cédric Doumbé révèle qu’il s’était bien blessé avant son combat contre Jake Paul",
+   "link": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-revele-quil-setait-bien-blesse-avant-son-combat-contre-jake-paul/",
+   "source": "Boxemag",
+   "date": "2026-12-25T08:08:31+00:00",
+   "summary": "Cédric Doumbé a mis KO Jake Paul au round 6 (2:59), hier soir à la Coca-Cola Arena de Dubaï, en tête d’affiche de la soirée Jake Paul vs Cédric Doumbé. Mais l’exploit du Français est encore plus grand qu’il n’y paraît : …"
+  },
+  {
+   "title": "Saint Denis vs Salkilld : date, heure et enjeu à Sydney",
+   "link": "https://combatsmma.fr/saint-denis-salkilld-ufc-sydney/",
+   "source": "Combats MMA",
+   "date": "2026-12-24T07:30:00+00:00",
+   "summary": "Benoît Saint Denis retrouve l'Australie pour affronter Quillan Salkilld en tête d'affiche de l'UFC Sydney."
+  },
+  {
+   "title": "MVP MMA remplace le PFL : ce qui change au 1er janvier 2027",
+   "link": "https://combatsmma.fr/mvp-mma-remplace-pfl-2027/",
+   "source": "Combats MMA",
+   "date": "2026-12-23T16:00:00+00:00",
+   "summary": "Le PFL prend le nom de MVP MMA au 1er janvier 2027. Ce que cela change pour les champions, les Français et la diffusion."
+  }
+ ],
+ "logos": {
+  "rmc": "https://static.s-sfr.fr/media/rmcsport-logo.ico"
  }
 }
