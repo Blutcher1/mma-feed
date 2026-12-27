@@ -1,8 +1,8 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-26T22:14:09+00:00",
-  "ares": "2026-12-26T22:14:13+00:00"
+  "hexagone": "2026-12-27T01:12:57+00:00",
+  "ares": "2026-12-27T01:13:00+00:00"
  },
  "events": [
   {
@@ -2229,6 +2229,24 @@
    "age": 23,
    "record": "2-1-0",
    "checked": "2026-12-26"
+  },
+  "arnaldomoska": {
+   "name": "Arnaldo Moska",
+   "url": "https://hexagonemma.fr/en/combattant/arnaldo-moska-2/",
+   "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Moska.png",
+   "flag": "https://hexagonemma.fr/wp-content/uploads/2025/11/Flag_of_Portugal_official.svg",
+   "country": "Portugal",
+   "heightCm": 175,
+   "age": 31,
+   "record": "3-4-0",
+   "checked": "2026-12-27"
+  },
+  "ibrahimandiaye": {
+   "name": "Ibrahima N’Diaye",
+   "url": "https://hexagonemma.fr/en/combattant/ibrahima-ndiaye-2/",
+   "heightCm": 185,
+   "record": "1-2-0",
+   "checked": "2026-12-27"
   }
  }
 }
