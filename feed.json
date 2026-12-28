@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-28T07:40:44+00:00",
-  "ares": "2026-12-28T07:40:47+00:00",
-  "ksw": "2026-12-28T07:41:19+00:00",
-  "news": "2026-12-28T07:41:46+00:00"
+  "hexagone": "2026-12-28T13:14:47+00:00",
+  "ares": "2026-12-28T13:14:51+00:00",
+  "ksw": "2026-12-28T13:15:30+00:00",
+  "news": "2026-12-28T13:16:01+00:00"
  },
  "events": [
   {
@@ -4478,6 +4478,69 @@
  ],
  "news": [
   {
+   "title": "Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï",
+   "link": "https://boxemag.ouest-france.fr/mma/jon-jones-francis-ngannou-mvp-dubai-noel-2027/",
+   "source": "Boxemag",
+   "date": "2026-12-28T13:12:19+00:00",
+   "img": "",
+   "summary": "Le superfight entre Jon Jones et Francis Ngannou est de nouveau sur la table. Selon Bloody Elbow, Nakisa Bidarian, cofondateur de Most Valuable Promotions et associé de Jake Paul, a affiché son ambition : faire de ce choc entre les deux anciens champions lourds de l’UFC la tête d’affiche de MVP Dubaï, le 24 décembre […] L’article Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï est apparu en premier sur Boxemag .",
+   "frame": true
+  },
+  {
+   "title": "Salahdine Parnasse nommé pour un prestigieux titre à l’UFC",
+   "link": "https://lasueur.com/salahdine-parnasse-nomme-pour-un-prestigieux-titre-a-lufc-28-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-28T11:28:23+00:00",
+   "img": "",
+   "summary": "MMA – Salahdine Parnasse en lice pour une prestigieuse distinction à l’UFC. Salahdine Parnasse a fait ses débuts…",
+   "frame": true
+  },
+  {
+   "title": "Comment choisir ses protège-tibias de MMA en 2026 : taille, rembourrage et fixation",
+   "link": "https://mma-official.com/comment-choisir-ses-protege-tibias-de-mma-en-2026-taille-rembourrage-et-fixation/",
+   "source": "MMA Official",
+   "date": "2026-12-28T11:02:23+00:00",
+   "img": "",
+   "summary": "Un protège-tibias trop grand glisse en sparring, un modèle serré gêne la garde. Ce guide détaille la taille, le rembourrage et la fixation avant un achat.",
+   "frame": true
+  },
+  {
+   "title": "Khabib Nurmagomedov dévoile le secret de sa réussite",
+   "link": "https://lasueur.com/khabib-nurmagomedov-devoile-le-secret-de-sa-reussite-28-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-28T10:50:13+00:00",
+   "img": "",
+   "summary": "MMA – Khabib Nurmagomedov révèle le secret de sa réussite en carrière. Khabib Nurmagomedov est considéré par beaucoup…",
+   "frame": true
+  },
+  {
+   "title": "Paulo Costa accepte le défi de Navajo Stirling et réclame son contrat à l’UFC",
+   "link": "https://mma-official.com/paulo-costa-accepte-le-defi-de-navajo-stirling-et-reclame-son-contrat-a-lufc/",
+   "source": "MMA Official",
+   "date": "2026-12-28T09:30:15+00:00",
+   "img": "",
+   "summary": "Paulo Costa répond à Navajo Stirling sur X et réclame son contrat à l'UFC pour un combat de mi-lourds. Stirling accepte et le prévient qu'il est « cuit ».",
+   "frame": true
+  },
+  {
+   "title": "Salahdine Parnasse : son clan annonce ses objectifs pour 2027",
+   "link": "https://lasueur.com/salahdine-parnasse-son-clan-annonce-ses-objectifs-pour-2027-28-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-28T08:51:00+00:00",
+   "img": "",
+   "summary": "MMA – Après des débuts fracassants à l’UFC, le manager de Salahdine Parnasse annonce de grandes ambitions pour…",
+   "frame": true
+  },
+  {
+   "title": "Défibrillateur salle de sport obligatoire : ce que la loi impose à une salle de MMA",
+   "link": "https://mma-official.com/defibrillateur-salle-de-sport-obligatoire-ce-que-la-loi-impose-a-une-salle-de-mma/",
+   "source": "MMA Official",
+   "date": "2026-12-28T08:40:16+00:00",
+   "img": "",
+   "summary": "Les établissements sportifs clos et couverts doivent avoir un défibrillateur depuis 2022. Emplacement, signalétique, maintenance et trousse de secours.",
+   "frame": true
+  },
+  {
    "title": "Conor McGregor confirme son objectif pour 2027",
    "link": "https://lasueur.com/conor-mcgregor-confirme-objectif-2027-28-12-2026",
    "source": "La Sueur",
@@ -4577,66 +4640,12 @@
    "frame": true
   },
   {
-   "title": "3 mois après avoir quitté l’UFC, Michael Venom Page dévoile les dessous de son contrat XXL",
-   "link": "https://lasueur.com/3-mois-apres-avoir-quitte-lufc-michael-venom-page-devoile-les-dessous-de-son-contrat-xxl-27-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-27T09:20:00+00:00",
-   "img": "",
-   "summary": "MMA – Trois mois après son départ de l’UFC, Michael Venom Page assure avoir considérablement amélioré sa situation…",
-   "frame": true
-  },
-  {
-   "title": "Islam Makhachev surprend et dévoile une nouvelle technique à l’entraînement",
-   "link": "https://lasueur.com/islam-makhachev-surprend-et-devoile-une-nouvelle-technique-a-lentrainement-27-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-27T09:14:36+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f32a.png",
-   "summary": "MMA – Islam Makhachev surprend avec une technique inédite à l’entraînement. Islam Makhachev attend son prochain prétendant. En…",
-   "frame": true
-  },
-  {
    "title": "Ouvrir une section MMA dans un club de judo, de lutte ou de boxe : l’équipement à ajouter",
    "link": "https://mma-official.com/ouvrir-une-section-mma-dans-un-club-de-judo-de-lutte-ou-de-boxe-lequipement-a-ajouter/",
    "source": "MMA Official",
    "date": "2026-12-27T08:40:13+00:00",
    "img": "",
    "summary": "Un club de judo, de lutte ou de boxe garde une partie de son matériel pour ouvrir une section MMA. Tatamis, mur de cage, cage mobile et murs, poste par poste.",
-   "frame": true
-  },
-  {
-   "title": "Paddy Pimblett se fait rouler dessus en compétition",
-   "link": "https://lasueur.com/paddy-pimblett-se-fait-rouler-dessus-en-competition-27-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-27T05:58:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f525.png",
-   "summary": "MMA – Le Britannique a trouvé son maître. En effet, Paddy Pimblett se fait littéralement rouler dessus en…",
-   "frame": true
-  },
-  {
-   "title": "Cédric Doumbé après le KO de Jake Paul : MVP veut le garder et organiser un grand événement en France",
-   "link": "https://mma-official.com/cedric-doumbe-apres-le-ko-de-jake-paul-mvp-veut-le-garder-et-organiser-un-grand-evenement-en-france/",
-   "source": "MMA Official",
-   "date": "2026-12-26T12:40:14+00:00",
-   "img": "",
-   "summary": "Cédric Doumbé se dit « toujours ouvert » après son KO de Jake Paul à Dubaï. Nakisa Bidarian, de MVP, veut organiser avec lui un grand événement en France.",
-   "frame": true
-  },
-  {
-   "title": "Usman Nurmagomedov agent libre : son manager promet une suite « qui va choquer »",
-   "link": "https://mma-official.com/usman-nurmagomedov-agent-libre-son-manager-promet-une-suite-qui-va-choquer/",
-   "source": "MMA Official",
-   "date": "2026-12-26T09:30:14+00:00",
-   "img": "",
-   "summary": "Le manager d'Usman Nurmagomedov promet une suite qui va « choquer », sans nommer de ligue. Le champion invaincu attend une offre de l'UFC depuis octobre.",
-   "frame": true
-  },
-  {
-   "title": "Sac de frappe cuir ou synthétique : quelle enveloppe choisir pour un club de MMA",
-   "link": "https://mma-official.com/sac-de-frappe-cuir-ou-synthetique-quelle-enveloppe-choisir-pour-un-club-de-mma/",
-   "source": "MMA Official",
-   "date": "2026-12-26T08:40:14+00:00",
-   "img": "",
-   "summary": "Cuir pleine fleur, similicuir PU, vinyle ou toile : l'enveloppe d'un sac de frappe décide de sa tenue en club. Durabilité, coutures et entretien par matière.",
    "frame": true
   },
   {
