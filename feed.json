@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-27T18:54:25+00:00",
-  "ares": "2026-12-27T18:54:29+00:00",
-  "ksw": "2026-12-27T18:55:04+00:00",
-  "news": "2026-12-27T18:55:36+00:00"
+  "hexagone": "2026-12-28T01:22:04+00:00",
+  "ares": "2026-12-28T01:22:08+00:00",
+  "ksw": "2026-12-28T01:22:45+00:00",
+  "news": "2026-12-28T01:23:14+00:00"
  },
  "events": [
   {
@@ -4473,6 +4473,15 @@
  ],
  "news": [
   {
+   "title": "Paulo Costa défié par l’étoile montante des light-heavyweights",
+   "link": "https://lasueur.com/paulo-costa-defie-par-etoile-montante-light-heavyweights-28-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-27T23:02:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
+   "summary": "MMA – Un futur superfight à venir ? En tout cas, Paulo Costa est défié par l’étoile montante…",
+   "frame": true
+  },
+  {
    "title": "UFC Vegas 125 : Curtis Blaydes affronte Tyrell Fortune chez les poids lourds le 23 janvier",
    "link": "https://mma-official.com/ufc-vegas-125-curtis-blaydes-affronte-tyrell-fortune-chez-les-poids-lourds-le-23-janvier/",
    "source": "MMA Official",
@@ -4596,15 +4605,6 @@
    "date": "2026-12-26T22:08:00+00:00",
    "img": "",
    "summary": "MMA – Jamahal Hill va monter chez les lourds. Justement, l’ex-champion UFC est confiant après un sparring contre…",
-   "frame": true
-  },
-  {
-   "title": "Michael Morales a un plan après sa victoire contre Islam Makhachev",
-   "link": "https://lasueur.com/michael-morales-plan-apres-victoire-islam-makhachev-26-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-26T13:47:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3c6.png",
-   "summary": "MMA – Le prodige a de la suite dans les idées. Ainsi, Michael Morales a un plan après…",
    "frame": true
   },
   {
