@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-28T01:22:04+00:00",
-  "ares": "2026-12-28T01:22:08+00:00",
-  "ksw": "2026-12-28T01:22:45+00:00",
-  "news": "2026-12-28T01:23:14+00:00"
+  "hexagone": "2026-12-28T07:40:44+00:00",
+  "ares": "2026-12-28T07:40:47+00:00",
+  "ksw": "2026-12-28T07:41:19+00:00",
+  "news": "2026-12-28T07:41:46+00:00"
  },
  "events": [
   {
@@ -3156,6 +3156,11 @@
    "date": "2026-12-11T20:17:57Z"
   },
   {
+   "id": "XXFWTVNMmAo",
+   "title": "🔴 Della Maddalena vs Makhachev | UFC 322 | FULL EVENT",
+   "date": "2026-12-11T16:50:20Z"
+  },
+  {
    "id": "BuJPxU9LF3M",
    "title": "Mehdi Saadi met KO Elias Boudegzdame !!",
    "date": "2026-12-11T16:10:03Z"
@@ -4473,6 +4478,15 @@
  ],
  "news": [
   {
+   "title": "Conor McGregor confirme son objectif pour 2027",
+   "link": "https://lasueur.com/conor-mcgregor-confirme-objectif-2027-28-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-28T05:57:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
+   "summary": "MMA – Et si cette fois, c’était la bonne pour l’Irlandais ? En tout cas, Conor McGregor confirme…",
+   "frame": true
+  },
+  {
    "title": "Paulo Costa défié par l’étoile montante des light-heavyweights",
    "link": "https://lasueur.com/paulo-costa-defie-par-etoile-montante-light-heavyweights-28-12-2026",
    "source": "La Sueur",
@@ -4596,15 +4610,6 @@
    "date": "2026-12-27T05:58:00+00:00",
    "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f525.png",
    "summary": "MMA – Le Britannique a trouvé son maître. En effet, Paddy Pimblett se fait littéralement rouler dessus en…",
-   "frame": true
-  },
-  {
-   "title": "Un ex-champion UFC confiant après un sparring contre Francis Ngannou",
-   "link": "https://lasueur.com/ex-champion-ufc-confiant-apres-sparring-francis-ngannou-26-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-26T22:08:00+00:00",
-   "img": "",
-   "summary": "MMA – Jamahal Hill va monter chez les lourds. Justement, l’ex-champion UFC est confiant après un sparring contre…",
    "frame": true
   },
   {
