@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-28T13:14:47+00:00",
-  "ares": "2026-12-28T13:14:51+00:00",
-  "ksw": "2026-12-28T13:15:30+00:00",
-  "news": "2026-12-28T13:16:01+00:00"
+  "hexagone": "2026-12-28T19:00:50+00:00",
+  "ares": "2026-12-28T19:00:53+00:00",
+  "ksw": "2026-12-28T19:01:25+00:00",
+  "news": "2026-12-28T19:01:51+00:00"
  },
  "events": [
   {
@@ -2866,6 +2866,11 @@
  },
  "videos": [
   {
+   "id": "NrreLwYogGk",
+   "title": "NO ROOM FOR MERCY! | Bryan Battle v Boris Atangana | Full Fight | PFL Lyon",
+   "date": "2026-12-28T17:00:00Z"
+  },
+  {
    "id": "Mvw75xH4pvc",
    "title": "BLINK AND YOU'LL MISS IT! ⚡| Taylor Lapilus v Mitch McKee | Full Fight | PFL Lyon",
    "date": "2026-12-27T17:00:18Z"
@@ -4478,6 +4483,42 @@
  ],
  "news": [
   {
+   "title": "Usman Nurmagomedov provoque Arman Tsarukyan",
+   "link": "https://lasueur.com/usman-nurmagomedov-provoque-arman-tsarukyan-28-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-28T17:15:00+00:00",
+   "img": "",
+   "summary": "MMA – Un choc inévitable à venir prochainement à l’UFC ? En tout cas, Usman Nurmagomedov provoque Arman…",
+   "frame": true
+  },
+  {
+   "title": "Francis Ngannou vs Jon Jones : la date du superfight annoncée",
+   "link": "https://lasueur.com/francis-ngannou-vs-jon-jones-la-date-superfight-annoncee-28-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-28T15:40:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+   "summary": "MMA – La piste est sérieusement relancée. Plus que ça, le Francis Ngannou vs Jon Jones hérite d’une…",
+   "frame": true
+  },
+  {
+   "title": "Strickland vs Imavov 2 : le pronostic de Khamzat Chimaev",
+   "link": "https://lasueur.com/strickland-vs-imavov-2-le-pronostic-de-khamzat-chimaev-28-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-28T15:15:19+00:00",
+   "img": "",
+   "summary": "MMA – Khamzat Chimaev livre son pronostic avant le choc entre Sean Strickland et Nassourdine Imavov. Sean Strickland…",
+   "frame": true
+  },
+  {
+   "title": "Salahdine Parnasse troisième meilleur débutant de l’année 2026 selon UFC.com",
+   "link": "https://mma-official.com/salahdine-parnasse-troisieme-meilleur-debutant-de-lannee-2026-selon-ufc-com/",
+   "source": "MMA Official",
+   "date": "2026-12-28T13:30:52+00:00",
+   "img": "",
+   "summary": "Salahdine Parnasse est troisième du classement UFC.com des meilleurs débutants de 2026. Son KO d'entrée contre Dan Hooker lui vaut cette place.",
+   "frame": true
+  },
+  {
    "title": "Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï",
    "link": "https://boxemag.ouest-france.fr/mma/jon-jones-francis-ngannou-mvp-dubai-noel-2027/",
    "source": "Boxemag",
@@ -4595,24 +4636,6 @@
    "frame": true
   },
   {
-   "title": "Une organisation pourrait menacer la domination de l’UFC en 2027",
-   "link": "https://lasueur.com/organisation-pourrait-menacer-domination-ufc-2027-27-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-27T13:15:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f525.png",
-   "summary": "MMA – Faut-il craindre la domination de Real American Freestyle ? L’organisation pourrait menacer la domination de l’UFC…",
-   "frame": true
-  },
-  {
-   "title": "Paddy Pimblett nomme le GOAT de sa division",
-   "link": "https://lasueur.com/paddy-pimblett-nomme-le-goat-de-sa-division-27-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-27T13:03:01+00:00",
-   "img": "",
-   "summary": "MMA – Paddy Pimblett nomme le combattant qu’il considère comme le GOAT de sa division. Paddy Pimblett est…",
-   "frame": true
-  },
-  {
    "title": "Tony Ferguson contre Tommy McMillen au RAF 17 : un combat de lutte le 23 janvier à Charlotte",
    "link": "https://mma-official.com/tony-ferguson-contre-tommy-mcmillen-au-raf-17-un-combat-de-lutte-le-23-janvier-a-charlotte/",
    "source": "MMA Official",
@@ -4628,24 +4651,6 @@
    "date": "2026-12-27T11:00:15+00:00",
    "img": "",
    "summary": "Les bandes de boxe protègent le poignet et séparent les phalanges à l'impact. Ce guide choisit un modèle par usage, du débutant à l'entraînement intensif.",
-   "frame": true
-  },
-  {
-   "title": "Dana White lâche un chiffre astronomique sur la valorisation de l’UFC",
-   "link": "https://lasueur.com/dana-white-lache-un-chiffre-astronomique-sur-la-valorisation-de-lufc-27-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-27T09:42:00+00:00",
-   "img": "",
-   "summary": "MMA – Dana White estime que l’UFC devrait aujourd’hui afficher une valorisation de 50 milliards de dollars. Pour…",
-   "frame": true
-  },
-  {
-   "title": "Ouvrir une section MMA dans un club de judo, de lutte ou de boxe : l’équipement à ajouter",
-   "link": "https://mma-official.com/ouvrir-une-section-mma-dans-un-club-de-judo-de-lutte-ou-de-boxe-lequipement-a-ajouter/",
-   "source": "MMA Official",
-   "date": "2026-12-27T08:40:13+00:00",
-   "img": "",
-   "summary": "Un club de judo, de lutte ou de boxe garde une partie de son matériel pour ouvrir une section MMA. Tatamis, mur de cage, cage mobile et murs, poste par poste.",
    "frame": true
   },
   {
