@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-28T19:00:50+00:00",
-  "ares": "2026-12-28T19:00:53+00:00",
-  "ksw": "2026-12-28T19:01:25+00:00",
-  "news": "2026-12-28T19:01:51+00:00"
+  "hexagone": "2026-12-29T01:59:38+00:00",
+  "ares": "2026-12-29T01:59:42+00:00",
+  "ksw": "2026-12-29T02:00:15+00:00",
+  "news": "2026-12-29T02:00:44+00:00"
  },
  "events": [
   {
@@ -4483,6 +4483,15 @@
  ],
  "news": [
   {
+   "title": "Bagarre générale : Shara Bullet couche Giga Chikadze",
+   "link": "https://lasueur.com/bagarre-generale-shara-bullet-couche-giga-chikadze-28-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-28T19:40:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f633.png",
+   "summary": "MMA – Tout s’est déroulé sous les yeux d’Arman Tsarukyan. Lors d’une grosse bagarre, Shara Bullet couche Giga…",
+   "frame": true
+  },
+  {
    "title": "Usman Nurmagomedov provoque Arman Tsarukyan",
    "link": "https://lasueur.com/usman-nurmagomedov-provoque-arman-tsarukyan-28-12-2026",
    "source": "La Sueur",
@@ -4588,15 +4597,6 @@
    "date": "2026-12-28T05:57:00+00:00",
    "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
    "summary": "MMA – Et si cette fois, c’était la bonne pour l’Irlandais ? En tout cas, Conor McGregor confirme…",
-   "frame": true
-  },
-  {
-   "title": "Paulo Costa défié par l’étoile montante des light-heavyweights",
-   "link": "https://lasueur.com/paulo-costa-defie-par-etoile-montante-light-heavyweights-28-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-27T23:02:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
-   "summary": "MMA – Un futur superfight à venir ? En tout cas, Paulo Costa est défié par l’étoile montante…",
    "frame": true
   },
   {
