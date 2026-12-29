@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-29T07:31:24+00:00",
-  "ares": "2026-12-29T07:31:27+00:00",
-  "ksw": "2026-12-29T07:32:00+00:00",
-  "news": "2026-12-29T07:32:26+00:00"
+  "hexagone": "2026-12-29T13:08:58+00:00",
+  "ares": "2026-12-29T13:09:02+00:00",
+  "ksw": "2026-12-29T13:09:40+00:00",
+  "news": "2026-12-29T13:10:11+00:00"
  },
  "events": [
   {
@@ -4483,6 +4483,96 @@
  ],
  "news": [
   {
+   "title": "Paddy Pimblett annonce la date de son retour à l’UFC",
+   "link": "https://lasueur.com/paddy-pimblett-annonce-la-date-de-son-retour-a-lufc-29-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-29T12:00:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f5e3.png",
+   "summary": "MMA – Paddy Pimblett prévoit de retrouver l’octogone en mars 2027, mais l’identité de son prochain adversaire reste…",
+   "frame": true
+  },
+  {
+   "title": "Manon Fiorot se confie après avoir purgé sa peine pour dopage",
+   "link": "https://lasueur.com/manon-fiorot-se-confie-apres-avoir-purge-sa-peine-pour-dopage-29-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-29T11:38:00+00:00",
+   "img": "",
+   "summary": "MMA – À quelques semaines de son retour à l’UFC, Manon Fiorot revient sur sa suspension pour dopage.…",
+   "frame": true
+  },
+  {
+   "title": "RDX Aura Plus T-17 ou Phantom APEX Full Face : quel casque de MMA choisir en 2026 ?",
+   "link": "https://mma-official.com/rdx-aura-plus-t-17-ou-phantom-apex-full-face-quel-casque-de-mma-choisir-en-2026/",
+   "source": "MMA Official",
+   "date": "2026-12-29T11:00:21+00:00",
+   "img": "",
+   "summary": "Le RDX Aura Plus T-17 protège les joues en cuir, le Phantom APEX ferme le visage en PU végane. Prix et rembourrage comparés pour choisir un casque MMA 2026.",
+   "frame": true
+  },
+  {
+   "title": "Où faire du MMA à La Réunion : clubs de MMA, pancrace et grappling",
+   "link": "https://mma-official.com/ou-faire-du-mma-a-la-reunion-clubs-de-mma-pancrace-et-grappling/",
+   "source": "MMA Official",
+   "date": "2026-12-29T10:30:18+00:00",
+   "img": "",
+   "summary": "L’annuaire MMA Official recense 69 clubs MMA ou mixtes à La Réunion, dont 16 à Saint-Denis. Chaque club figure avec ses disciplines, sans classement.",
+   "frame": true
+  },
+  {
+   "title": "Islam Makhachev révèle une règle stricte imposée par Khabib à ses élèves",
+   "link": "https://lasueur.com/islam-makhachev-revele-une-regle-stricte-imposee-par-khabib-a-ses-eleves-29-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-29T10:14:40+00:00",
+   "img": "",
+   "summary": "MMA – Islam Makhachev raconte une anecdote sur les méthodes de Khabib Nurmagomedov. Khabib Nurmagomedov est une légende…",
+   "frame": true
+  },
+  {
+   "title": "Bail commercial pour une salle de MMA : ce qu’il faut vérifier avant de signer",
+   "link": "https://mma-official.com/bail-commercial-pour-une-salle-de-mma-ce-quil-faut-verifier-avant-de-signer/",
+   "source": "MMA Official",
+   "date": "2026-12-29T10:10:24+00:00",
+   "img": "",
+   "summary": "Un bail commercial engage une salle de MMA pour neuf ans au minimum. Plusieurs clauses ont déjà coûté cher à d'autres salles de sport devant les tribunaux.",
+   "frame": true
+  },
+  {
+   "title": "UFC Vegas 126 : Rafael Fiziev affronte Esteban Ribovics en combat principal le 27 février",
+   "link": "https://mma-official.com/ufc-vegas-126-rafael-fiziev-affronte-esteban-ribovics-en-combat-principal-le-27-fevrier/",
+   "source": "MMA Official",
+   "date": "2026-12-29T09:30:24+00:00",
+   "img": "",
+   "summary": "Rafael Fiziev affronte Esteban Ribovics en combat principal des poids légers de l'UFC Vegas 126, le 27 février 2027. Le duel se joue au Meta APEX à Las Vegas.",
+   "frame": true
+  },
+  {
+   "title": "Le prochain rival d’Ilia Topuria en danger selon une légende",
+   "link": "https://lasueur.com/le-prochain-rival-dilia-topuria-en-danger-selon-une-legende-29-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-29T09:23:02+00:00",
+   "img": "",
+   "summary": "MMA – Une légende met en garde le prochain adversaire d’Ilia Topuria. Ilia Topuria est un ancien double…",
+   "frame": true
+  },
+  {
+   "title": "Gane champion : Jon Jones évoque un retour à l’UFC",
+   "link": "https://lasueur.com/gane-champion-jon-jones-evoque-un-retour-a-lufc-29-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-29T08:52:58+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1eb-1f1f7.png",
+   "summary": "MMA – Jon Jones évoque un retour dans la cage. Jon Jones est considéré par beaucoup comme le…",
+   "frame": true
+  },
+  {
+   "title": "Remplissage sac de frappe : textile, sable, eau ou granulés pour un club de MMA",
+   "link": "https://mma-official.com/remplissage-sac-de-frappe-textile-sable-eau-ou-granules-pour-un-club-de-mma/",
+   "source": "MMA Official",
+   "date": "2026-12-29T08:40:15+00:00",
+   "img": "",
+   "summary": "Chutes de textile, sable en sachets, eau ou granulés donnent des duretés et des poids différents. Le tassement impose un contrôle régulier en usage de club.",
+   "frame": true
+  },
+  {
    "title": "Arman Tsarukyan en colère après la bagarre déclenchée par Shara Magomedov",
    "link": "https://lasueur.com/arman-tsarukyan-colere-apres-bagarre-shara-magomedov-29-12-2026",
    "source": "La Sueur",
@@ -4510,24 +4600,6 @@
    "frame": true
   },
   {
-   "title": "Francis Ngannou vs Jon Jones : la date du superfight annoncée",
-   "link": "https://lasueur.com/francis-ngannou-vs-jon-jones-la-date-superfight-annoncee-28-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-28T15:40:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
-   "summary": "MMA – La piste est sérieusement relancée. Plus que ça, le Francis Ngannou vs Jon Jones hérite d’une…",
-   "frame": true
-  },
-  {
-   "title": "Strickland vs Imavov 2 : le pronostic de Khamzat Chimaev",
-   "link": "https://lasueur.com/strickland-vs-imavov-2-le-pronostic-de-khamzat-chimaev-28-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-28T15:15:19+00:00",
-   "img": "",
-   "summary": "MMA – Khamzat Chimaev livre son pronostic avant le choc entre Sean Strickland et Nassourdine Imavov. Sean Strickland…",
-   "frame": true
-  },
-  {
    "title": "Salahdine Parnasse troisième meilleur débutant de l’année 2026 selon UFC.com",
    "link": "https://mma-official.com/salahdine-parnasse-troisieme-meilleur-debutant-de-lannee-2026-selon-ufc-com/",
    "source": "MMA Official",
@@ -4546,15 +4618,6 @@
    "frame": true
   },
   {
-   "title": "Salahdine Parnasse nommé pour un prestigieux titre à l’UFC",
-   "link": "https://lasueur.com/salahdine-parnasse-nomme-pour-un-prestigieux-titre-a-lufc-28-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-28T11:28:23+00:00",
-   "img": "",
-   "summary": "MMA – Salahdine Parnasse en lice pour une prestigieuse distinction à l’UFC. Salahdine Parnasse a fait ses débuts…",
-   "frame": true
-  },
-  {
    "title": "Comment choisir ses protège-tibias de MMA en 2026 : taille, rembourrage et fixation",
    "link": "https://mma-official.com/comment-choisir-ses-protege-tibias-de-mma-en-2026-taille-rembourrage-et-fixation/",
    "source": "MMA Official",
@@ -4564,48 +4627,12 @@
    "frame": true
   },
   {
-   "title": "Khabib Nurmagomedov dévoile le secret de sa réussite",
-   "link": "https://lasueur.com/khabib-nurmagomedov-devoile-le-secret-de-sa-reussite-28-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-28T10:50:13+00:00",
-   "img": "",
-   "summary": "MMA – Khabib Nurmagomedov révèle le secret de sa réussite en carrière. Khabib Nurmagomedov est considéré par beaucoup…",
-   "frame": true
-  },
-  {
    "title": "Paulo Costa accepte le défi de Navajo Stirling et réclame son contrat à l’UFC",
    "link": "https://mma-official.com/paulo-costa-accepte-le-defi-de-navajo-stirling-et-reclame-son-contrat-a-lufc/",
    "source": "MMA Official",
    "date": "2026-12-28T09:30:15+00:00",
    "img": "",
    "summary": "Paulo Costa répond à Navajo Stirling sur X et réclame son contrat à l'UFC pour un combat de mi-lourds. Stirling accepte et le prévient qu'il est « cuit ».",
-   "frame": true
-  },
-  {
-   "title": "Salahdine Parnasse : son clan annonce ses objectifs pour 2027",
-   "link": "https://lasueur.com/salahdine-parnasse-son-clan-annonce-ses-objectifs-pour-2027-28-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-28T08:51:00+00:00",
-   "img": "",
-   "summary": "MMA – Après des débuts fracassants à l’UFC, le manager de Salahdine Parnasse annonce de grandes ambitions pour…",
-   "frame": true
-  },
-  {
-   "title": "Défibrillateur salle de sport obligatoire : ce que la loi impose à une salle de MMA",
-   "link": "https://mma-official.com/defibrillateur-salle-de-sport-obligatoire-ce-que-la-loi-impose-a-une-salle-de-mma/",
-   "source": "MMA Official",
-   "date": "2026-12-28T08:40:16+00:00",
-   "img": "",
-   "summary": "Les établissements sportifs clos et couverts doivent avoir un défibrillateur depuis 2022. Emplacement, signalétique, maintenance et trousse de secours.",
-   "frame": true
-  },
-  {
-   "title": "UFC Vegas 125 : Curtis Blaydes affronte Tyrell Fortune chez les poids lourds le 23 janvier",
-   "link": "https://mma-official.com/ufc-vegas-125-curtis-blaydes-affronte-tyrell-fortune-chez-les-poids-lourds-le-23-janvier/",
-   "source": "MMA Official",
-   "date": "2026-12-27T18:30:15+00:00",
-   "img": "",
-   "summary": "Curtis Blaydes affronte Tyrell Fortune en poids lourds à l'UFC Vegas 125, le 23 janvier. Une victoire rapprocherait Fortune du top 10 de la division.",
    "frame": true
   },
   {
@@ -4633,24 +4660,6 @@
    "date": "2026-12-27T17:26:49+00:00",
    "img": "",
    "summary": "L’UFC a officialisé l’ajout de trois combats à la carte de l’UFC Fight Night 297, aussi appelé UFC Vegas 125, prévu le 23 janvier au Meta APEX de Las Vegas. La soirée, la première de l’année au siège de l’organisation, sera menée par le choc des poids welters entre Gabriel Bonfim et Sean Brady. Chez […] L’article UFC Vegas 125 : Curtis Blaydes vs Tyrell Fortune et deux autres combats officialisés pour la carte du 23 janvier est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "Tony Ferguson contre Tommy McMillen au RAF 17 : un combat de lutte le 23 janvier à Charlotte",
-   "link": "https://mma-official.com/tony-ferguson-contre-tommy-mcmillen-au-raf-17-un-combat-de-lutte-le-23-janvier-a-charlotte/",
-   "source": "MMA Official",
-   "date": "2026-12-27T12:40:14+00:00",
-   "img": "",
-   "summary": "Tony Ferguson affronte Tommy McMillen en lutte libre au RAF 17, le 23 janvier 2027 à Charlotte. Le poids plume invaincu de l'UFC y fait ses débuts.",
-   "frame": true
-  },
-  {
-   "title": "Bandes de boxe pour le MMA en 2026 : le top 5 selon votre usage",
-   "link": "https://mma-official.com/bandes-de-boxe-pour-le-mma-en-2026-le-top-5-selon-votre-usage/",
-   "source": "MMA Official",
-   "date": "2026-12-27T11:00:15+00:00",
-   "img": "",
-   "summary": "Les bandes de boxe protègent le poignet et séparent les phalanges à l'impact. Ce guide choisit un modèle par usage, du débutant à l'entraînement intensif.",
    "frame": true
   },
   {
