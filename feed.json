@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-29T13:08:58+00:00",
-  "ares": "2026-12-29T13:09:02+00:00",
-  "ksw": "2026-12-29T13:09:40+00:00",
-  "news": "2026-12-29T13:10:11+00:00"
+  "hexagone": "2026-12-29T19:03:25+00:00",
+  "ares": "2026-12-29T19:03:28+00:00",
+  "ksw": "2026-12-29T19:04:17+00:00",
+  "news": "2026-12-29T19:04:45+00:00"
  },
  "events": [
   {
@@ -2866,6 +2866,11 @@
  },
  "videos": [
   {
+   "id": "Hzjji1av_VY",
+   "title": "Anthony Morel vs Paul-Emmanuel Gnaze : TERRIBLE KO dans la CATÉGORIE ULTIME du MMA",
+   "date": "2026-12-29T17:00:32Z"
+  },
+  {
    "id": "NrreLwYogGk",
    "title": "NO ROOM FOR MERCY! | Bryan Battle v Boris Atangana | Full Fight | PFL Lyon",
    "date": "2026-12-28T17:00:00Z"
@@ -4483,6 +4488,51 @@
  ],
  "news": [
   {
+   "title": "Conor McGregor reprend l’entraînement et vise un retour à l’UFC en 2027",
+   "link": "https://mma-official.com/conor-mcgregor-reprend-lentrainement-et-vise-un-retour-a-lufc-en-2027/",
+   "source": "MMA Official",
+   "date": "2026-12-29T18:40:16+00:00",
+   "img": "",
+   "summary": "Conor McGregor s’entraîne à nouveau quatre mois après son opération du genou. Il attend un examen cette semaine avant de viser un retour en 2027.",
+   "frame": true
+  },
+  {
+   "title": "Rafael Fiziev affrontera Esteban Ribovics en main event de l’UFC Fight Night 300 à Las Vegas",
+   "link": "https://boxemag.ouest-france.fr/ufc/rafael-fiziev-vs-esteban-ribovics-ufc-fight-night-300/",
+   "source": "Boxemag",
+   "date": "2026-12-29T17:18:39+00:00",
+   "img": "",
+   "summary": "L’UFC a officialisé le main event de son prochain rendez-vous au Meta Apex. Rafael Fiziev affrontera Esteban Ribovics en tête d’affiche de l’UFC Fight Night: Vegas 126, également présenté comme l’UFC Fight Night 300, le samedi 27 février 2027 au Meta Apex de Las Vegas, aux États-Unis. Le choc Rafael Fiziev vs Esteban Ribovics est […] L’article Rafael Fiziev affrontera Esteban Ribovics en main event de l’UFC Fight Night 300 à Las Vegas est apparu en premier sur Boxemag .",
+   "frame": true
+  },
+  {
+   "title": "Arman Tsarukyan refuse d’affronter Usman Nurmagomedov pour une seule raison",
+   "link": "https://lasueur.com/arman-tsarukyan-refuse-daffronter-usman-nurmagomedov-pour-une-seule-raison-29-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-29T15:20:00+00:00",
+   "img": "",
+   "summary": "MMA – Arman Tsarukyan estime qu’Usman Nurmagomedov a encore beaucoup de chemin à parcourir avant de pouvoir l’affronter.…",
+   "frame": true
+  },
+  {
+   "title": "L’UFC annonce un gros changement pour les fans français en 2027",
+   "link": "https://lasueur.com/lufc-annonce-un-gros-changement-pour-les-fans-francais-en-2027-29-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-29T15:05:00+00:00",
+   "img": "",
+   "summary": "MMA – Dès janvier 2027, l’UFC avancera d’une heure le début de ses événements numérotés sur le continent…",
+   "frame": true
+  },
+  {
+   "title": "Jon Jones dit penser à un retour à l’UFC depuis que Ciryl Gane est champion des lourds",
+   "link": "https://mma-official.com/jon-jones-dit-penser-a-un-retour-a-lufc-depuis-que-ciryl-gane-est-champion-des-lourds/",
+   "source": "MMA Official",
+   "date": "2026-12-29T13:30:22+00:00",
+   "img": "",
+   "summary": "Jon Jones dit que le règne de Ciryl Gane chez les lourds le pousse à repenser à un retour à l'UFC, qu'il juge très improbable. Il ne nomme aucun adversaire.",
+   "frame": true
+  },
+  {
    "title": "Paddy Pimblett annonce la date de son retour à l’UFC",
    "link": "https://lasueur.com/paddy-pimblett-annonce-la-date-de-son-retour-a-lufc-29-12-2026",
    "source": "La Sueur",
@@ -4582,24 +4632,6 @@
    "frame": true
   },
   {
-   "title": "Bagarre générale : Shara Bullet couche Giga Chikadze",
-   "link": "https://lasueur.com/bagarre-generale-shara-bullet-couche-giga-chikadze-28-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-28T19:40:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f633.png",
-   "summary": "MMA – Tout s’est déroulé sous les yeux d’Arman Tsarukyan. Lors d’une grosse bagarre, Shara Bullet couche Giga…",
-   "frame": true
-  },
-  {
-   "title": "Usman Nurmagomedov provoque Arman Tsarukyan",
-   "link": "https://lasueur.com/usman-nurmagomedov-provoque-arman-tsarukyan-28-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-28T17:15:00+00:00",
-   "img": "",
-   "summary": "MMA – Un choc inévitable à venir prochainement à l’UFC ? En tout cas, Usman Nurmagomedov provoque Arman…",
-   "frame": true
-  },
-  {
    "title": "Salahdine Parnasse troisième meilleur débutant de l’année 2026 selon UFC.com",
    "link": "https://mma-official.com/salahdine-parnasse-troisieme-meilleur-debutant-de-lannee-2026-selon-ufc-com/",
    "source": "MMA Official",
@@ -4615,24 +4647,6 @@
    "date": "2026-12-28T13:12:19+00:00",
    "img": "",
    "summary": "Le superfight entre Jon Jones et Francis Ngannou est de nouveau sur la table. Selon Bloody Elbow, Nakisa Bidarian, cofondateur de Most Valuable Promotions et associé de Jake Paul, a affiché son ambition : faire de ce choc entre les deux anciens champions lourds de l’UFC la tête d’affiche de MVP Dubaï, le 24 décembre […] L’article Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "Comment choisir ses protège-tibias de MMA en 2026 : taille, rembourrage et fixation",
-   "link": "https://mma-official.com/comment-choisir-ses-protege-tibias-de-mma-en-2026-taille-rembourrage-et-fixation/",
-   "source": "MMA Official",
-   "date": "2026-12-28T11:02:23+00:00",
-   "img": "",
-   "summary": "Un protège-tibias trop grand glisse en sparring, un modèle serré gêne la garde. Ce guide détaille la taille, le rembourrage et la fixation avant un achat.",
-   "frame": true
-  },
-  {
-   "title": "Paulo Costa accepte le défi de Navajo Stirling et réclame son contrat à l’UFC",
-   "link": "https://mma-official.com/paulo-costa-accepte-le-defi-de-navajo-stirling-et-reclame-son-contrat-a-lufc/",
-   "source": "MMA Official",
-   "date": "2026-12-28T09:30:15+00:00",
-   "img": "",
-   "summary": "Paulo Costa répond à Navajo Stirling sur X et réclame son contrat à l'UFC pour un combat de mi-lourds. Stirling accepte et le prévient qu'il est « cuit ».",
    "frame": true
   },
   {
@@ -4669,15 +4683,6 @@
    "date": "2026-12-25T08:54:30+00:00",
    "img": "",
    "summary": "Jake Paul a été mis KO par Cédric Doumbé au round 6 (2:59), hier soir à la Coca-Cola Arena de Dubaï, en tête d’affiche de la soirée Jake Paul vs Cédric Doumbé. Une défaite qui n’a pas surpris Nakisa Bidarian, le PDG de Most Valuable Promotions (MVP) et associé de Jake Paul. En conférence de […] L’article « Je n’ai pas été surpris par le résultat » : Nakisa Bidarian, le patron de MVP, réagit au KO de Jake Paul contre Cédric Doumbé est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "Cédric Doumbé révèle qu’il s’était bien blessé avant son combat contre Jake Paul",
-   "link": "https://boxemag.ouest-france.fr/boxe/cedric-doumbe-revele-quil-setait-bien-blesse-avant-son-combat-contre-jake-paul/",
-   "source": "Boxemag",
-   "date": "2026-12-25T08:08:31+00:00",
-   "img": "",
-   "summary": "Cédric Doumbé a mis KO Jake Paul au round 6 (2:59), hier soir à la Coca-Cola Arena de Dubaï, en tête d’affiche de la soirée Jake Paul vs Cédric Doumbé. Mais l’exploit du Français est encore plus grand qu’il n’y paraît : en conférence de presse d’après-combat, dans des propos rapportés par MMA Mania, Cédric […] L’article Cédric Doumbé révèle qu’il s’était bien blessé avant son combat contre Jake Paul est apparu en premier sur Boxemag .",
    "frame": true
   },
   {
