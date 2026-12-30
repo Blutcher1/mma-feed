@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-30T19:07:14+00:00",
-  "ares": "2026-12-30T19:07:18+00:00",
-  "ksw": "2026-12-30T19:07:50+00:00",
-  "news": "2026-12-30T19:08:52+00:00"
+  "hexagone": "2026-12-30T20:56:35+00:00",
+  "ares": "2026-12-30T20:56:39+00:00",
+  "ksw": "2026-12-30T20:57:12+00:00",
+  "news": "2026-12-30T20:58:02+00:00"
  },
  "events": [
   {
@@ -4742,6 +4742,24 @@
  ],
  "news": [
   {
+   "title": "Islam Makhachev fera ses débuts au RAF 17 contre Jason Jackson",
+   "link": "https://boxemag.ouest-france.fr/mma/islam-makhachev-debuts-raf-17-jason-jackson/",
+   "source": "Boxemag",
+   "date": "2026-12-30T20:47:43+00:00",
+   "img": "",
+   "summary": "Islam Makhachev n’aura pas attendu longtemps avant de faire ses débuts sur les tapis du Real American Freestyle. Le champion des poids welters de l’UFC affrontera Jason Jackson, ancien champion du Bellator, en combat principal du RAF 17, le samedi 23 janvier 2027 au Bojangles Coliseum de Charlotte, en Caroline du Nord. La soirée sera […] L’article Islam Makhachev fera ses débuts au RAF 17 contre Jason Jackson est apparu en premier sur Boxemag .",
+   "frame": true
+  },
+  {
+   "title": "Le coach de Justin Gaethje dit stop",
+   "link": "https://lasueur.com/coach-de-justin-gaethje-dit-stop-30-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-30T20:20:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+   "summary": "MMA – Bientôt la fin pour le champion ? En tout cas, Trevor Wittman, le coach de Justin…",
+   "frame": true
+  },
+  {
    "title": "Dana White confirme un projet de simulcasts de l’UFC sur TNT et TBS dès 2027",
    "link": "https://mma-official.com/dana-white-confirme-un-projet-de-simulcasts-de-lufc-sur-tnt-et-tbs-des-2027/",
    "source": "MMA Official",
@@ -4847,15 +4865,6 @@
    "date": "2026-12-30T05:59:00+00:00",
    "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
    "summary": "MMA – Le changement était attendu pour 2027, le voilà déjà acté. En effet, le PFL vient officiellement…",
-   "frame": true
-  },
-  {
-   "title": "2026 s’achève avec six Français classés à l’UFC",
-   "link": "https://lasueur.com/2026-sacheve-avec-six-francais-classes-a-lufc",
-   "source": "La Sueur",
-   "date": "2026-12-29T22:05:00+00:00",
-   "img": "",
-   "summary": "MMA – Les tricolores ont le vent en poupe. Ainsi, 2026 s’achève avec six Français classés au sein…",
    "frame": true
   },
   {
