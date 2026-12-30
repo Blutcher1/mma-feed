@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-30T10:58:50+00:00",
-  "ares": "2026-12-30T10:58:54+00:00",
-  "ksw": "2026-12-30T10:59:27+00:00",
-  "news": "2026-12-30T11:00:19+00:00"
+  "hexagone": "2026-12-30T13:13:38+00:00",
+  "ares": "2026-12-30T13:13:41+00:00",
+  "ksw": "2026-12-30T13:14:19+00:00",
+  "news": "2026-12-30T13:15:12+00:00"
  },
  "events": [
   {
@@ -4730,6 +4730,33 @@
  ],
  "news": [
   {
+   "title": "Prates ou Morales : Le choix d’Islam Makhachev",
+   "link": "https://lasueur.com/prates-ou-morales-le-choix-dislam-makhachev-30-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-30T12:51:13+00:00",
+   "img": "",
+   "summary": "MMA – Islam Makhachev tranche et explique qui il préférerait affronter entre Carlos Prates et Michael Morales. Islam…",
+   "frame": true
+  },
+  {
+   "title": "Super RIZIN 6 – Trois ceintures, 18 combats et un monstre en 20-0 face à un prodige de 20 ans : quelle heure, quelle chaîne ?",
+   "link": "https://lasueur.com/super-rizin-6-trois-ceintures-18-combats-et-un-monstre-en-20-0-face-a-un-prodige-de-20-ans-quelle-heure-quelle-chaine-30-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-30T11:57:00+00:00",
+   "img": "",
+   "summary": "MMA – Le Super RIZIN 6 promet un véritable feu d’artifice pour terminer l’année 2026 en beauté. Vous…",
+   "frame": true
+  },
+  {
+   "title": "Dana White dévoile un nouveau gros changement pour l’UFC en 2027",
+   "link": "https://lasueur.com/dana-white-devoile-un-nouveau-gros-changement-pour-lufc-en-2027-30-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-30T11:02:00+00:00",
+   "img": "",
+   "summary": "MMA – Dana White annonce de nouveaux changements dans la diffusion de l’UFC et promet une année 2027…",
+   "frame": true
+  },
+  {
    "title": "Corde à sauter de MMA en 2026 : le top 5 selon votre usage",
    "link": "https://mma-official.com/corde-a-sauter-de-mma-en-2026-le-top-5-selon-votre-usage/",
    "source": "MMA Official",
@@ -4811,15 +4838,6 @@
    "frame": true
   },
   {
-   "title": "Usman Nurmagomedov tacle une nouvelle fois Arman Tsarukyan",
-   "link": "https://lasueur.com/usman-nurmagomedov-tacle-une-nouvelle-fois-arman-tsarukyan-29-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-29T21:05:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f525.png",
-   "summary": "MMA – La passe d’armes se poursuit entre les athlètes. Ainsi, Usman Nurmagomedov tacle une nouvelle fois Arman…",
-   "frame": true
-  },
-  {
    "title": "Conor McGregor reprend l’entraînement et vise un retour à l’UFC en 2027",
    "link": "https://mma-official.com/conor-mcgregor-reprend-lentrainement-et-vise-un-retour-a-lufc-en-2027/",
    "source": "MMA Official",
@@ -4835,24 +4853,6 @@
    "date": "2026-12-29T17:18:39+00:00",
    "img": "",
    "summary": "L’UFC a officialisé le main event de son prochain rendez-vous au Meta Apex. Rafael Fiziev affrontera Esteban Ribovics en tête d’affiche de l’UFC Fight Night: Vegas 126, également présenté comme l’UFC Fight Night 300, le samedi 27 février 2027 au Meta Apex de Las Vegas, aux États-Unis. Le choc Rafael Fiziev vs Esteban Ribovics est […] L’article Rafael Fiziev affrontera Esteban Ribovics en main event de l’UFC Fight Night 300 à Las Vegas est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "Arman Tsarukyan refuse d’affronter Usman Nurmagomedov pour une seule raison",
-   "link": "https://lasueur.com/arman-tsarukyan-refuse-daffronter-usman-nurmagomedov-pour-une-seule-raison-29-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-29T15:20:00+00:00",
-   "img": "",
-   "summary": "MMA – Arman Tsarukyan estime qu’Usman Nurmagomedov a encore beaucoup de chemin à parcourir avant de pouvoir l’affronter.…",
-   "frame": true
-  },
-  {
-   "title": "L’UFC annonce un gros changement pour les fans français en 2027",
-   "link": "https://lasueur.com/lufc-annonce-un-gros-changement-pour-les-fans-francais-en-2027-29-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-29T15:05:00+00:00",
-   "img": "",
-   "summary": "MMA – Dès janvier 2027, l’UFC avancera d’une heure le début de ses événements numérotés sur le continent…",
    "frame": true
   },
   {
