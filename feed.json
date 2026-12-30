@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-30T01:12:39+00:00",
-  "ares": "2026-12-30T01:12:43+00:00",
-  "ksw": "2026-12-30T01:13:27+00:00",
-  "news": "2026-12-30T01:13:58+00:00"
+  "hexagone": "2026-12-30T07:26:10+00:00",
+  "ares": "2026-12-30T07:26:13+00:00",
+  "ksw": "2026-12-30T07:26:48+00:00",
+  "news": "2026-12-30T07:29:18+00:00"
  },
  "events": [
   {
@@ -1316,6 +1316,28 @@
      "rounds": 5
     },
     {
+     "a": "Ugo Vidal",
+     "b": "Paulo Santos",
+     "cat": "Bantamweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Mani Grimaudo",
+     "b": "Harouna Keita",
+     "cat": "Featherweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
      "a": "Romain Debienne",
      "b": "Christopher Odena",
      "cat": "Welterweight",
@@ -1364,9 +1386,34 @@
      "ha": {},
      "hb": {},
      "rounds": 3
+    },
+    {
+     "a": "Thomas Dacher",
+     "b": "Seydou Keita",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
     }
    ],
-   "time": "2027-01-08T19:00:00+01:00"
+   "time": "2027-01-08T19:00:00+01:00",
+   "changes": [
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Ugo Vidal vs Paulo Santos"
+    },
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Mani Grimaudo vs Harouna Keita"
+    },
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Thomas Dacher vs Seydou Keita"
+    }
+   ]
   },
   {
    "promo": "ares",
@@ -1384,6 +1431,128 @@
      "ha": {},
      "hb": {},
      "rounds": 3
+    },
+    {
+     "a": "Akhmed Amaev",
+     "b": "Sami Yahia",
+     "cat": "Flyweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Melissa Nebbache",
+     "b": "Clara Ricignuolo",
+     "cat": "Flyweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Abdoulaye Dione",
+     "b": "Ulysse Obame Ndong",
+     "cat": "Featherweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Corentin Roux",
+     "b": "Ibrahima N'Diaye",
+     "cat": "Bantamweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Jimmy Vienot",
+     "b": "Phruethukorn Chaichongcharden",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Dylan Antoine",
+     "b": "Patryk Dubaczynski",
+     "cat": "Lightweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Vincent Yerly",
+     "b": "Daniele Dell'Otto",
+     "cat": "Middleweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Vincent Del Guerra",
+     "b": "Chequina Noso Pedro",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    }
+   ],
+   "changes": [
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Akhmed Amaev vs Sami Yahia"
+    },
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Melissa Nebbache vs Clara Ricignuolo"
+    },
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Abdoulaye Dione vs Ulysse Obame Ndong"
+    },
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Corentin Roux vs Ibrahima N'Diaye"
+    },
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Jimmy Vienot vs Phruethukorn Chaichongcharden"
+    },
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Dylan Antoine vs Patryk Dubaczynski"
+    },
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Vincent Yerly vs Daniele Dell'Otto"
+    },
+    {
+     "t": "2026-12-30T07:28:51+00:00",
+     "txt": "Ajouté : Vincent Del Guerra vs Chequina Noso Pedro"
     }
    ]
   },
@@ -1499,7 +1668,74 @@
    "promo": "hexagone",
    "date": "2027-02-06",
    "name": "HEXAGONE MMA 51",
-   "fights": [],
+   "fights": [
+    {
+     "a": "Clément Giordanengo",
+     "b": "Hugo Guillon",
+     "cat": "Middleweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Milfa Kuenda",
+     "b": "Magomed Umalov",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Élie Caille",
+     "b": "Axel Nobou",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Yassine Boughanem",
+     "b": "Mahamadou Soukouna",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Mohmad-Emin Abdulkhaziev",
+     "b": "Geoffray Eliot",
+     "cat": "Welterweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    },
+    {
+     "a": "Saber Cherifi",
+     "b": "Haïk Khodedanian",
+     "cat": "Lightweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3,
+     "src": "boxemag"
+    }
+   ],
    "time": "2027-02-06T19:00:00+01:00"
   },
   {
@@ -4488,6 +4724,24 @@
  ],
  "news": [
   {
+   "title": "Un prodige invaincu choisi MVP MMA plutôt que l’UFC et s’explique",
+   "link": "https://lasueur.com/prodige-invaincu-choisi-mvp-mma-plutot-que-ufc-sexplique-30-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-30T06:35:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
+   "summary": "MMA – Razhabali Shaydullaev ne rejoindra pas la grande ligue. Le prodige invaincu explique son choix de MVP…",
+   "frame": true
+  },
+  {
+   "title": "Le PFL vient officiellement de disparaître",
+   "link": "https://lasueur.com/pfl-vient-officiellement-disparaitre-30-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-30T05:59:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+   "summary": "MMA – Le changement était attendu pour 2027, le voilà déjà acté. En effet, le PFL vient officiellement…",
+   "frame": true
+  },
+  {
    "title": "2026 s’achève avec six Français classés à l’UFC",
    "link": "https://lasueur.com/2026-sacheve-avec-six-francais-classes-a-lufc",
    "source": "La Sueur",
@@ -4587,15 +4841,6 @@
    "frame": true
   },
   {
-   "title": "Islam Makhachev révèle une règle stricte imposée par Khabib à ses élèves",
-   "link": "https://lasueur.com/islam-makhachev-revele-une-regle-stricte-imposee-par-khabib-a-ses-eleves-29-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-29T10:14:40+00:00",
-   "img": "",
-   "summary": "MMA – Islam Makhachev raconte une anecdote sur les méthodes de Khabib Nurmagomedov. Khabib Nurmagomedov est une légende…",
-   "frame": true
-  },
-  {
    "title": "Bail commercial pour une salle de MMA : ce qu’il faut vérifier avant de signer",
    "link": "https://mma-official.com/bail-commercial-pour-une-salle-de-mma-ce-quil-faut-verifier-avant-de-signer/",
    "source": "MMA Official",
@@ -4614,21 +4859,21 @@
    "frame": true
   },
   {
-   "title": "Le prochain rival d’Ilia Topuria en danger selon une légende",
-   "link": "https://lasueur.com/le-prochain-rival-dilia-topuria-en-danger-selon-une-legende-29-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-29T09:23:02+00:00",
-   "img": "",
-   "summary": "MMA – Une légende met en garde le prochain adversaire d’Ilia Topuria. Ilia Topuria est un ancien double…",
-   "frame": true
-  },
-  {
    "title": "Remplissage sac de frappe : textile, sable, eau ou granulés pour un club de MMA",
    "link": "https://mma-official.com/remplissage-sac-de-frappe-textile-sable-eau-ou-granules-pour-un-club-de-mma/",
    "source": "MMA Official",
    "date": "2026-12-29T08:40:15+00:00",
    "img": "",
    "summary": "Chutes de textile, sable en sachets, eau ou granulés donnent des duretés et des poids différents. Le tassement impose un contrôle régulier en usage de club.",
+   "frame": true
+  },
+  {
+   "title": "UFC 336 Van vs Kape : heure française et carte complète",
+   "link": "https://combatsmma.fr/ufc-336-van-kape-carte-heure/",
+   "source": "Combats MMA",
+   "date": "2026-12-29T08:00:00+00:00",
+   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-336-deux-ceintures-3d.jpg",
+   "summary": "L'UFC 336 a lieu à Toronto le 30 janvier 2027. Joshua Van défend son titre contre Manel Kape. Horaires et carte.",
    "frame": true
   },
   {
@@ -4677,6 +4922,15 @@
    "frame": true
   },
   {
+   "title": "Calendrier UFC 2027 : dates, villes et combats annoncés",
+   "link": "https://combatsmma.fr/calendrier-ufc-2027/",
+   "source": "Combats MMA",
+   "date": "2026-12-27T09:00:00+00:00",
+   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/calendrier-ufc-2027-3d.jpg",
+   "summary": "Toutes les dates UFC annoncées pour 2027, avec les villes, les combats principaux et les horaires français.",
+   "frame": true
+  },
+  {
    "title": "« Je n’ai pas été surpris par le résultat » : Nakisa Bidarian, le patron de MVP, réagit au KO de Jake Paul contre Cédric Doumbé",
    "link": "https://boxemag.ouest-france.fr/boxe/je-nai-pas-ete-surpris-par-le-resultat-nakisa-bidarian-le-patron-de-mvp-reagit-au-ko-de-jake-paul-contre-cedric-doumbe/",
    "source": "Boxemag",
@@ -4684,27 +4938,142 @@
    "img": "",
    "summary": "Jake Paul a été mis KO par Cédric Doumbé au round 6 (2:59), hier soir à la Coca-Cola Arena de Dubaï, en tête d’affiche de la soirée Jake Paul vs Cédric Doumbé. Une défaite qui n’a pas surpris Nakisa Bidarian, le PDG de Most Valuable Promotions (MVP) et associé de Jake Paul. En conférence de […] L’article « Je n’ai pas été surpris par le résultat » : Nakisa Bidarian, le patron de MVP, réagit au KO de Jake Paul contre Cédric Doumbé est apparu en premier sur Boxemag .",
    "frame": true
-  },
-  {
-   "title": "Saint Denis vs Salkilld : date, heure et enjeu à Sydney",
-   "link": "https://combatsmma.fr/saint-denis-salkilld-ufc-sydney/",
-   "source": "Combats MMA",
-   "date": "2026-12-24T07:30:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-sydney-saint-denis-salkilld-3d.jpg",
-   "summary": "Benoît Saint Denis retrouve l'Australie pour affronter Quillan Salkilld en tête d'affiche de l'UFC Sydney.",
-   "frame": true
-  },
-  {
-   "title": "MVP MMA remplace le PFL : ce qui change au 1er janvier 2027",
-   "link": "https://combatsmma.fr/mvp-mma-remplace-pfl-2027/",
-   "source": "Combats MMA",
-   "date": "2026-12-23T16:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/pfl-devient-mvp-mma-2027-3d.jpg",
-   "summary": "Le PFL prend le nom de MVP MMA au 1er janvier 2027. Ce que cela change pour les champions, les Français et la diffusion.",
-   "frame": true
   }
  ],
  "logos": {
-  "rmc": "https://static.s-sfr.fr/media/rmcsport-logo.ico"
+  "rmc": "https://static.s-sfr.fr/media/rmcsport-logo.ico",
+  "canal": "https://www.canalplus.com/favicon.ico"
+ },
+ "bouts": {
+  "https://boxemag.ouest-france.fr/combat/nika-kobakhidze-vs-damien-lapilus/": [
+   "Nika Kobakhidze",
+   "Damien Lapilus",
+   "Featherweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/samba-sima-vs-batsukh-uuganbayar/": [
+   "Samba Sima",
+   "Batsukh Uuganbayar",
+   "Flyweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/ugo-vidal-vs-paulo-santos/": [
+   "Ugo Vidal",
+   "Paulo Santos",
+   "Bantamweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/mani-grimaudo-vs-harouna-keita/": [
+   "Mani Grimaudo",
+   "Harouna Keita",
+   "Featherweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/romain-debienne-vs-christopher-drouillard-odena/": [
+   "Romain Debienne",
+   "Christopher Drouillard-Odena",
+   "Welterweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/mouhamed-gueye-vs-danny-hartwell/": [
+   "Mouhamed Gueye",
+   "Danny Hartwell",
+   "Light heavyweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/william-sifran-vs-oliver-buendia/": [
+   "William Sifran",
+   "Oliver Buendia",
+   "Middleweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/abdul-hussainkhil-vs-jonathan-mavakala/": [
+   "Abdul Hussainkhil",
+   "Jonathan Mavakala",
+   "Bantamweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/thomas-dacher-vs-seydou-keita/": [
+   "Thomas Dacher",
+   "Seydou Keita",
+   "Welterweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/ihsan-guerard-vs-hordy-tandala/": [
+   "Ihsan Guerard",
+   "Hordy Tandala",
+   "Featherweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/ghiles-oudelha-vs-walid-masmoudi/": [
+   "Ghiles Oudel­ha",
+   "Walid Mas­mou­di",
+   "Lightweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/akhmed-amaev-vs-sami-yahia/": [
+   "Akhmed Amaev",
+   "Sami Yahia",
+   "Flyweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/melissa-nebbache-vs-clara-ricignuolo/": [
+   "Melissa Nebbache",
+   "Clara Ricignuolo",
+   "Flyweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/abdoulaye-dione-vs-ulysse-obame-ndong/": [
+   "Abdoulaye Dione",
+   "Ulysse Obame Ndong",
+   "Featherweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/corentin-roux-vs-ibrahima-ndiaye/": [
+   "Corentin Roux",
+   "Ibrahima N'Diaye",
+   "Bantamweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/jimmy-vienot-vs-phruethukorn-chaichongcharden/": [
+   "Jimmy Vienot",
+   "Phruethukorn Chaichongcharden",
+   "Welterweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/dylan-antoine-vs-patryk-dubaczynski/": [
+   "Dylan Antoine",
+   "Patryk Dubaczynski",
+   "Lightweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/vincent-yerly-vs-daniele-dellotto/": [
+   "Vincent Yerly",
+   "Daniele Dell'Otto",
+   "Middleweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/vincent-del-guerra-vs-chequina-noso-pedro/": [
+   "Vincent Del Guerra",
+   "Chequina Noso Pedro",
+   "Welterweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/josh-o-connor-vs-modibo-diakite/": [
+   "Josh O'Connor",
+   "Modibo Diakité",
+   "Featherweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/clement-giordanengo-vs-hugo-guillon/": [
+   "Clément Giordanengo",
+   "Hugo Guillon",
+   "Middleweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/milfa-kuenda-vs-magomed-umalov/": [
+   "Milfa Kuenda",
+   "Magomed Umalov",
+   "Welterweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/elie-caille-vs-axel-nobou/": [
+   "Élie Caille",
+   "Axel Nobou",
+   "Welterweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/yassine-boughanem-vs-mahamadou-soukouna/": [
+   "Yassine Boughanem",
+   "Mahamadou Soukouna",
+   "Welterweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/mohmad-emin-abdulkhaziev-vs-geoffray-eliot/": [
+   "Mohmad-Emin Abdulkhaziev",
+   "Geoffray Eliot",
+   "Welterweight"
+  ],
+  "https://boxemag.ouest-france.fr/combat/saber-cherifi-vs-haik-khodedanian/": [
+   "Saber Cherifi",
+   "Haïk Khodedanian",
+   "Lightweight"
+  ]
  }
 }
