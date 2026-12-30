@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-30T09:03:43+00:00",
-  "ares": "2026-12-30T09:03:47+00:00",
-  "ksw": "2026-12-30T09:04:22+00:00",
-  "news": "2026-12-30T09:05:22+00:00"
+  "hexagone": "2026-12-30T10:58:50+00:00",
+  "ares": "2026-12-30T10:58:54+00:00",
+  "ksw": "2026-12-30T10:59:27+00:00",
+  "news": "2026-12-30T11:00:19+00:00"
  },
  "events": [
   {
@@ -4730,6 +4730,51 @@
  ],
  "news": [
   {
+   "title": "Corde à sauter de MMA en 2026 : le top 5 selon votre usage",
+   "link": "https://mma-official.com/corde-a-sauter-de-mma-en-2026-le-top-5-selon-votre-usage/",
+   "source": "MMA Official",
+   "date": "2026-12-30T10:50:18+00:00",
+   "img": "",
+   "summary": "Une corde à sauter coûte peu, mais le modèle change selon le budget et l'objectif. Ce comparatif retient cinq cordes vérifiées sur les sites officiels.",
+   "frame": true
+  },
+  {
+   "title": "Arman Tsarukyan désigne son adversaire idéal en cas de retraite de Justin Gaethje",
+   "link": "https://lasueur.com/arman-tsarukyan-designe-son-adversaire-ideal-en-cas-de-retraite-de-justin-gaethje-30-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-30T10:46:00+00:00",
+   "img": "",
+   "summary": "MMA – Arman Tsarukyan aimerait affronter Diego Lopes pour la ceinture des lightweights si Justin Gaethje prenait sa…",
+   "frame": true
+  },
+  {
+   "title": "Whey ou caséine en MMA : laquelle choisir pour la récupération musculaire ?",
+   "link": "https://mma-official.com/whey-ou-caseine-en-mma-laquelle-choisir-pour-la-recuperation-musculaire/",
+   "source": "MMA Official",
+   "date": "2026-12-30T10:20:16+00:00",
+   "img": "",
+   "summary": "Whey et caséine visent toutes deux la récupération, mais leurs preuves diffèrent. Une méta-analyse de 2026 montre laquelle choisir, et quand la prendre.",
+   "frame": true
+  },
+  {
+   "title": "Paddy Pimblett relance les hostilités avec son plus grand rival",
+   "link": "https://lasueur.com/paddy-pimblett-relance-les-hostilites-avec-son-plus-grand-rival-30-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-30T10:18:24+00:00",
+   "img": "",
+   "summary": "MMA – Paddy Pimblett poursuit son trash-talk et s’attaque à son plus grand rival. Paddy Pimblett est l’un…",
+   "frame": true
+  },
+  {
+   "title": "Ki MMA fixe au 20 mai 2027 la première étape de son tournoi mondial à Tokyo",
+   "link": "https://mma-official.com/ki-mma-fixe-au-20-mai-2027-la-premiere-etape-de-son-tournoi-mondial-a-tokyo/",
+   "source": "MMA Official",
+   "date": "2026-12-30T09:20:17+00:00",
+   "img": "",
+   "summary": "Ki MMA a fixé au 20 mai 2027 la première étape de son tournoi mondial des poids plumes à Tokyo. Rich Chou l'a annoncé au K-1 World MAX de Yokohama.",
+   "frame": true
+  },
+  {
    "title": "Bouclier de frappe, paos thaï et pattes d’ours : quel matériel pour un club de MMA",
    "link": "https://mma-official.com/bouclier-de-frappe-paos-thai-et-pattes-dours-quel-materiel-pour-un-club-de-mma/",
    "source": "MMA Official",
@@ -4820,57 +4865,12 @@
    "frame": true
   },
   {
-   "title": "Paddy Pimblett annonce la date de son retour à l’UFC",
-   "link": "https://lasueur.com/paddy-pimblett-annonce-la-date-de-son-retour-a-lufc-29-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-29T12:00:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f5e3.png",
-   "summary": "MMA – Paddy Pimblett prévoit de retrouver l’octogone en mars 2027, mais l’identité de son prochain adversaire reste…",
-   "frame": true
-  },
-  {
-   "title": "Manon Fiorot se confie après avoir purgé sa peine pour dopage",
-   "link": "https://lasueur.com/manon-fiorot-se-confie-apres-avoir-purge-sa-peine-pour-dopage-29-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-29T11:38:00+00:00",
-   "img": "",
-   "summary": "MMA – À quelques semaines de son retour à l’UFC, Manon Fiorot revient sur sa suspension pour dopage.…",
-   "frame": true
-  },
-  {
    "title": "RDX Aura Plus T-17 ou Phantom APEX Full Face : quel casque de MMA choisir en 2026 ?",
    "link": "https://mma-official.com/rdx-aura-plus-t-17-ou-phantom-apex-full-face-quel-casque-de-mma-choisir-en-2026/",
    "source": "MMA Official",
    "date": "2026-12-29T11:00:21+00:00",
    "img": "",
    "summary": "Le RDX Aura Plus T-17 protège les joues en cuir, le Phantom APEX ferme le visage en PU végane. Prix et rembourrage comparés pour choisir un casque MMA 2026.",
-   "frame": true
-  },
-  {
-   "title": "Où faire du MMA à La Réunion : clubs de MMA, pancrace et grappling",
-   "link": "https://mma-official.com/ou-faire-du-mma-a-la-reunion-clubs-de-mma-pancrace-et-grappling/",
-   "source": "MMA Official",
-   "date": "2026-12-29T10:30:18+00:00",
-   "img": "",
-   "summary": "L’annuaire MMA Official recense 69 clubs MMA ou mixtes à La Réunion, dont 16 à Saint-Denis. Chaque club figure avec ses disciplines, sans classement.",
-   "frame": true
-  },
-  {
-   "title": "Bail commercial pour une salle de MMA : ce qu’il faut vérifier avant de signer",
-   "link": "https://mma-official.com/bail-commercial-pour-une-salle-de-mma-ce-quil-faut-verifier-avant-de-signer/",
-   "source": "MMA Official",
-   "date": "2026-12-29T10:10:24+00:00",
-   "img": "",
-   "summary": "Un bail commercial engage une salle de MMA pour neuf ans au minimum. Plusieurs clauses ont déjà coûté cher à d'autres salles de sport devant les tribunaux.",
-   "frame": true
-  },
-  {
-   "title": "UFC Vegas 126 : Rafael Fiziev affronte Esteban Ribovics en combat principal le 27 février",
-   "link": "https://mma-official.com/ufc-vegas-126-rafael-fiziev-affronte-esteban-ribovics-en-combat-principal-le-27-fevrier/",
-   "source": "MMA Official",
-   "date": "2026-12-29T09:30:24+00:00",
-   "img": "",
-   "summary": "Rafael Fiziev affronte Esteban Ribovics en combat principal des poids légers de l'UFC Vegas 126, le 27 février 2027. Le duel se joue au Meta APEX à Las Vegas.",
    "frame": true
   },
   {
