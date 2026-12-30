@@ -342,9 +342,9 @@ def logos(known):
         try:
             soup = BeautifulSoup(get(site), "html.parser")
             icon = soup.find("link", rel="apple-touch-icon") or soup.find("link", rel="icon")
-            if icon:
-                known[key] = urllib.parse.urljoin(site, icon["href"])
+            known[key] = urllib.parse.urljoin(site, icon["href"] if icon else "/favicon.ico")
         except Exception as err:
+            known.setdefault(key, urllib.parse.urljoin(site, "/favicon.ico"))
             print("logo introuvable", key, err)
     return known
 
@@ -409,6 +409,116 @@ def debug(name, lines):
     (ROOT / "debug").mkdir(exist_ok=True)
     (ROOT / "debug" / f"{name}.txt").write_text("\n".join(lines), encoding="utf-8")
 
+# ---------- cartes completes : deuxieme source (Boxemag) ----------
+BOXEMAG = "https://boxemag.ouest-france.fr"
+BOXEMAG_LISTS = [BOXEMAG + "/evenement/", BOXEMAG + "/evenement/?pays=france",
+                 BOXEMAG + "/organisation/hexagone-mma/"]
+KILOS = {"52": "Strawweight", "57": "Flyweight", "61": "Bantamweight", "66": "Featherweight", "70": "Lightweight",
+         "77": "Welterweight", "84": "Middleweight", "93": "Light heavyweight", "120": "Heavyweight"}
+SOON = 80  # jours
+
+def links_in(page, base, part):
+    out = []
+    for tag in BeautifulSoup(page, "html.parser").find_all("a", href=True):
+        url = urllib.parse.urljoin(base, tag["href"]).split("#")[0]
+        if url.startswith(BOXEMAG + part) and url != BOXEMAG + part and url not in out:
+            out.append(url)
+    return out
+
+def upcoming(ev):
+    days = (datetime.date.fromisoformat(ev["date"]) - datetime.date.today()).days
+    return 0 <= days <= SOON
+
+def number(ev):
+    m = re.match(r"(?i)^(hexagone mma|ares|ksw)\s*(\d+)", ev["name"])
+    return m[2] if m else ""
+
+def same_fighter(a, b):
+    """Meme personne ? (ordre des noms inverse, prenom compose...)"""
+    ta, tb = sorted(norm(x) for x in a.split()), sorted(norm(x) for x in b.split())
+    if ta == tb or norm(a) == norm(b):
+        return True
+    return norm(a.split()[-1]) == norm(b.split()[-1]) and (len(ta) == 1 or len(tb) == 1 or norm(a)[:1] == norm(b)[:1])
+
+def booked(fights, a, b):
+    return any(same_fighter(x, y) for f in fights for x in (f["a"], f["b"]) for y in (a, b))
+
+def parse_bout(page, ev):
+    """Page d'un combat : le titre donne les noms, le texte doit citer le bon gala."""
+    soup = BeautifulSoup(page, "html.parser")
+    title = soup.title.get_text().strip() if soup.title else ""
+    m = re.match(r"^\s*(.{3,40}?)\s+vs\.?\s+(.{3,40}?)\s+[-–|]", title, re.I)
+    text = " ".join(lines_of(page))
+    promo = {"hexagone": r"hexagone(\s+mma)?", "ares": r"ares(\s+fighting)?", "ksw": "ksw"}[ev["promo"]]
+    if not m or not re.search(r"(?i)\b%s\s*%s\b" % (promo, number(ev)), text):
+        return None
+    kg = re.search(r"-\s?(\d{2,3})\s?kg", text)
+    return [m[1].strip(), m[2].strip(), KILOS.get(kg[1], "") if kg else ""]
+
+def complete_cards(events, cache):
+    """Ajoute aux cartes officielles les combats que la deuxieme source connait en plus."""
+    wanted = [e for e in events if e["promo"] in ("hexagone", "ares", "ksw") and upcoming(e) and number(e)]
+    pages = []
+    for url in BOXEMAG_LISTS:
+        try:
+            pages += [u for u in links_in(get(url), url, "/evenement/") if "?" not in u and u not in pages]
+        except Exception as err:
+            print("boxemag liste", url, err)
+    for ev in wanted:
+        slug = {"hexagone": "hexagone(-mma)?", "ares": "ares(-fighting)?(-championship)?", "ksw": "ksw"}[ev["promo"]]
+        found = [u for u in pages if re.search(r"/evenement/%s-%s(\D|$)" % (slug, number(ev)), u)]
+        if not found:
+            print("boxemag : pas de page pour", ev["name"])
+            continue
+        try:
+            added, place = 0, -1  # place = position du combat precedent sur la carte
+            for url in links_in(get(found[0]), found[0], "/combat/")[:20]:
+                if url not in cache:
+                    bout = parse_bout(get(url), ev)
+                    if not bout:
+                        continue
+                    cache[url] = bout
+                a, b, cat = cache[url]
+                at = next((i for i, f in enumerate(ev["fights"]) if booked([f], a, b)), None)
+                if at is None:
+                    place += 1  # meme ordre que la deuxieme source, pas en fin de soiree
+                    ev["fights"].insert(place, dict(fight(a, b, cat), src="boxemag"))
+                    added += 1
+                else:
+                    place = at
+            print("boxemag", ev["name"], "+", added, "combats")
+        except Exception as err:
+            print("boxemag", ev["name"], err)
+
+def pair(f):
+    return tuple(sorted((norm(f["a"]), norm(f["b"]))))
+
+def track_changes(events, before):
+    """Note ce qui a change sur les cartes a venir (garde 14 jours)."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    for ev in events:
+        old = before.get((ev["promo"], ev["date"]))
+        log = [c for c in (old or {}).get("changes", []) if (now - datetime.datetime.fromisoformat(c["t"])).days < 14]
+        if old and old["fights"] and upcoming(ev):
+            was, is_ = {pair(f): f for f in old["fights"]}, {pair(f): f for f in ev["fights"]}
+            gone = [f for k, f in was.items() if k not in is_]
+            new = [f for k, f in is_.items() if k not in was]
+            if len(gone) <= max(2, len(was) // 2):  # au-dela, c'est plutot une page mal lue
+                for f in list(new):
+                    for g in list(gone):
+                        stays = [x for x in (f["a"], f["b"]) if norm(x) in pair(g)]
+                        if stays and g in gone and f in new:
+                            foe = f["b"] if stays[0] == f["a"] else f["a"]
+                            log.append({"t": now.isoformat(timespec="seconds"), "txt": f"Nouvel adversaire pour {stays[0]} : {foe}"})
+                            new.remove(f)
+                            gone.remove(g)
+                log += [{"t": now.isoformat(timespec="seconds"), "txt": f"Ajouté : {f['a']} vs {f['b']}"} for f in new]
+                log += [{"t": now.isoformat(timespec="seconds"), "txt": f"Retiré : {f['a']} vs {f['b']}"} for f in gone]
+        if log:
+            ev["changes"] = log[-12:]
+        else:
+            ev.pop("changes", None)
+
 def norm(name):
     plain = unicodedata.normalize("NFD", name).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "", plain.lower())
@@ -471,6 +581,8 @@ def main():
     old = data.get("events", []) if data.get("v") == 2 else []  # repart de zero : l'ancien flux avait des dates fausses
     read = data.get("sources", {})  # date de la derniere lecture reussie par source
     merged = {(e["promo"], e["date"]): e for e in old}
+    before = json.loads(json.dumps(old))  # copie pour reperer les changements
+    before = {(e["promo"], e["date"]): e for e in before}
     for source in (hexagone, ares, ksw):
         try:
             found = source()
@@ -494,11 +606,22 @@ def main():
     events = sorted(merged.values(), key=lambda e: e["date"])
     if not events:
         raise SystemExit("Aucun gala lu : feed.json non modifie")
+    cache = data.get("bouts", {})
+    try:
+        complete_cards(events, cache)
+        # Boxemag injoignable ? on garde les combats ajoutes la fois precedente
+        for ev in events:
+            prev = before.get((ev["promo"], ev["date"]))
+            if prev:  # reste vrai apres le gala, pour ne pas perdre les pronos
+                ev["fights"] += [f for f in prev["fights"] if f.get("src") and not booked(ev["fights"], f["a"], f["b"])]
+        track_changes(events, before)
+    except Exception as err:
+        print("cartes completes en echec :", err)
     headlines = news()
     if headlines:
         read["news"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     out = {"v": 2, "sources": read, "events": events, "fighters": fighters(data.get("fighters", {})),
-           "videos": videos(data.get("videos", [])), "news": headlines or data.get("news", []), "logos": logos(data.get("logos", {}))}
+           "videos": videos(data.get("videos", [])), "news": headlines or data.get("news", []), "logos": logos(data.get("logos", {})), "bouts": cache}
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 if __name__ == "__main__":
