@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-30T15:03:36+00:00",
-  "ares": "2026-12-30T15:03:39+00:00",
-  "ksw": "2026-12-30T15:04:13+00:00",
-  "news": "2026-12-30T15:05:10+00:00"
+  "hexagone": "2026-12-30T17:00:06+00:00",
+  "ares": "2026-12-30T17:00:10+00:00",
+  "ksw": "2026-12-30T17:00:45+00:00",
+  "news": "2026-12-30T17:01:50+00:00"
  },
  "events": [
   {
@@ -1564,16 +1564,6 @@
    "lieu": "Atm Studio, Warszawa",
    "fights": [
     {
-     "a": "Bartosz Leśko",
-     "b": "Maciej Różański",
-     "cat": "Light heavyweight",
-     "w": "",
-     "m": "",
-     "ha": {},
-     "hb": {},
-     "rounds": 3
-    },
-    {
      "a": "Sara Luzar-Smajić",
      "b": "Myllena Messias",
      "cat": "Women's bantamweight",
@@ -1584,8 +1574,18 @@
      "rounds": 3
     },
     {
-     "a": "Radosław Paczuski",
-     "b": "Bartosz Kurek",
+     "a": "Valeriu Mircea",
+     "b": "Igor Włodarczyk",
+     "cat": "Catchweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
+     "a": "Bartosz Kurek",
+     "b": "Muslim Tulshaev",
      "cat": "Middleweight",
      "w": "",
      "m": "",
@@ -1648,6 +1648,18 @@
     {
      "t": "2026-12-30T09:04:51+00:00",
      "txt": "Nouvel adversaire pour Jan Mašek : Bohdan Danylko"
+    },
+    {
+     "t": "2026-12-30T17:01:16+00:00",
+     "txt": "Nouvel adversaire pour Bartosz Kurek : Muslim Tulshaev"
+    },
+    {
+     "t": "2026-12-30T17:01:16+00:00",
+     "txt": "Ajouté : Valeriu Mircea vs Igor Włodarczyk"
+    },
+    {
+     "t": "2026-12-30T17:01:16+00:00",
+     "txt": "Retiré : Bartosz Leśko vs Maciej Różański"
     }
    ]
   },
