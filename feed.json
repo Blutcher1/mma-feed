@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-30T07:26:10+00:00",
-  "ares": "2026-12-30T07:26:13+00:00",
-  "ksw": "2026-12-30T07:26:48+00:00",
-  "news": "2026-12-30T07:29:18+00:00"
+  "hexagone": "2026-12-30T09:03:43+00:00",
+  "ares": "2026-12-30T09:03:47+00:00",
+  "ksw": "2026-12-30T09:04:22+00:00",
+  "news": "2026-12-30T09:05:22+00:00"
  },
  "events": [
   {
@@ -1635,13 +1635,19 @@
     },
     {
      "a": "Jan Mašek",
-     "b": "Slimen Hassaini",
+     "b": "Bohdan Danylko",
      "cat": "Featherweight",
      "w": "",
      "m": "",
      "ha": {},
      "hb": {},
      "rounds": 3
+    }
+   ],
+   "changes": [
+    {
+     "t": "2026-12-30T09:04:51+00:00",
+     "txt": "Nouvel adversaire pour Jan Mašek : Bohdan Danylko"
     }
    ]
   },
@@ -4724,6 +4730,15 @@
  ],
  "news": [
   {
+   "title": "Bouclier de frappe, paos thaï et pattes d’ours : quel matériel pour un club de MMA",
+   "link": "https://mma-official.com/bouclier-de-frappe-paos-thai-et-pattes-dours-quel-materiel-pour-un-club-de-mma/",
+   "source": "MMA Official",
+   "date": "2026-12-30T08:40:16+00:00",
+   "img": "",
+   "summary": "Bouclier droit ou courbé, paos thaï et pattes d'ours encaissent des coups différents. Formes, matériaux, dotation par binôme, entretien et usure en club.",
+   "frame": true
+  },
+  {
    "title": "Un prodige invaincu choisi MVP MMA plutôt que l’UFC et s’explique",
    "link": "https://lasueur.com/prodige-invaincu-choisi-mvp-mma-plutot-que-ufc-sexplique-30-12-2026",
    "source": "La Sueur",
@@ -4859,30 +4874,12 @@
    "frame": true
   },
   {
-   "title": "Remplissage sac de frappe : textile, sable, eau ou granulés pour un club de MMA",
-   "link": "https://mma-official.com/remplissage-sac-de-frappe-textile-sable-eau-ou-granules-pour-un-club-de-mma/",
-   "source": "MMA Official",
-   "date": "2026-12-29T08:40:15+00:00",
-   "img": "",
-   "summary": "Chutes de textile, sable en sachets, eau ou granulés donnent des duretés et des poids différents. Le tassement impose un contrôle régulier en usage de club.",
-   "frame": true
-  },
-  {
    "title": "UFC 336 Van vs Kape : heure française et carte complète",
    "link": "https://combatsmma.fr/ufc-336-van-kape-carte-heure/",
    "source": "Combats MMA",
    "date": "2026-12-29T08:00:00+00:00",
    "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-336-deux-ceintures-3d.jpg",
    "summary": "L'UFC 336 a lieu à Toronto le 30 janvier 2027. Joshua Van défend son titre contre Manel Kape. Horaires et carte.",
-   "frame": true
-  },
-  {
-   "title": "Salahdine Parnasse troisième meilleur débutant de l’année 2026 selon UFC.com",
-   "link": "https://mma-official.com/salahdine-parnasse-troisieme-meilleur-debutant-de-lannee-2026-selon-ufc-com/",
-   "source": "MMA Official",
-   "date": "2026-12-28T13:30:52+00:00",
-   "img": "",
-   "summary": "Salahdine Parnasse est troisième du classement UFC.com des meilleurs débutants de 2026. Son KO d'entrée contre Dan Hooker lui vaut cette place.",
    "frame": true
   },
   {
