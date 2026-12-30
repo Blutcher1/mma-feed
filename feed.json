@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-29T19:03:25+00:00",
-  "ares": "2026-12-29T19:03:28+00:00",
-  "ksw": "2026-12-29T19:04:17+00:00",
-  "news": "2026-12-29T19:04:45+00:00"
+  "hexagone": "2026-12-30T01:12:39+00:00",
+  "ares": "2026-12-30T01:12:43+00:00",
+  "ksw": "2026-12-30T01:13:27+00:00",
+  "news": "2026-12-30T01:13:58+00:00"
  },
  "events": [
   {
@@ -4488,6 +4488,24 @@
  ],
  "news": [
   {
+   "title": "2026 s’achève avec six Français classés à l’UFC",
+   "link": "https://lasueur.com/2026-sacheve-avec-six-francais-classes-a-lufc",
+   "source": "La Sueur",
+   "date": "2026-12-29T22:05:00+00:00",
+   "img": "",
+   "summary": "MMA – Les tricolores ont le vent en poupe. Ainsi, 2026 s’achève avec six Français classés au sein…",
+   "frame": true
+  },
+  {
+   "title": "Usman Nurmagomedov tacle une nouvelle fois Arman Tsarukyan",
+   "link": "https://lasueur.com/usman-nurmagomedov-tacle-une-nouvelle-fois-arman-tsarukyan-29-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-29T21:05:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f525.png",
+   "summary": "MMA – La passe d’armes se poursuit entre les athlètes. Ainsi, Usman Nurmagomedov tacle une nouvelle fois Arman…",
+   "frame": true
+  },
+  {
    "title": "Conor McGregor reprend l’entraînement et vise un retour à l’UFC en 2027",
    "link": "https://mma-official.com/conor-mcgregor-reprend-lentrainement-et-vise-un-retour-a-lufc-en-2027/",
    "source": "MMA Official",
@@ -4605,30 +4623,12 @@
    "frame": true
   },
   {
-   "title": "Gane champion : Jon Jones évoque un retour à l’UFC",
-   "link": "https://lasueur.com/gane-champion-jon-jones-evoque-un-retour-a-lufc-29-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-29T08:52:58+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1eb-1f1f7.png",
-   "summary": "MMA – Jon Jones évoque un retour dans la cage. Jon Jones est considéré par beaucoup comme le…",
-   "frame": true
-  },
-  {
    "title": "Remplissage sac de frappe : textile, sable, eau ou granulés pour un club de MMA",
    "link": "https://mma-official.com/remplissage-sac-de-frappe-textile-sable-eau-ou-granules-pour-un-club-de-mma/",
    "source": "MMA Official",
    "date": "2026-12-29T08:40:15+00:00",
    "img": "",
    "summary": "Chutes de textile, sable en sachets, eau ou granulés donnent des duretés et des poids différents. Le tassement impose un contrôle régulier en usage de club.",
-   "frame": true
-  },
-  {
-   "title": "Arman Tsarukyan en colère après la bagarre déclenchée par Shara Magomedov",
-   "link": "https://lasueur.com/arman-tsarukyan-colere-apres-bagarre-shara-magomedov-29-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-29T05:58:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f62c.png",
-   "summary": "MMA – Une scène en direct d’Arménie. Arman Tsarukyan est justement en colère après la bagarre déclenchée par…",
    "frame": true
   },
   {
