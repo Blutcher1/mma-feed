@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-30T13:13:38+00:00",
-  "ares": "2026-12-30T13:13:41+00:00",
-  "ksw": "2026-12-30T13:14:19+00:00",
-  "news": "2026-12-30T13:15:12+00:00"
+  "hexagone": "2026-12-30T15:03:36+00:00",
+  "ares": "2026-12-30T15:03:39+00:00",
+  "ksw": "2026-12-30T15:04:13+00:00",
+  "news": "2026-12-30T15:05:10+00:00"
  },
  "events": [
   {
@@ -4730,6 +4730,15 @@
  ],
  "news": [
   {
+   "title": "Dana White confirme un projet de simulcasts de l’UFC sur TNT et TBS dès 2027",
+   "link": "https://mma-official.com/dana-white-confirme-un-projet-de-simulcasts-de-lufc-sur-tnt-et-tbs-des-2027/",
+   "source": "MMA Official",
+   "date": "2026-12-30T13:30:20+00:00",
+   "img": "",
+   "summary": "Dana White évoque des simulcasts UFC sur TNT et TBS dès 2027, après une année jugée incroyable avec Paramount. Les cartes passent à 20 h dès janvier.",
+   "frame": true
+  },
+  {
    "title": "Prates ou Morales : Le choix d’Islam Makhachev",
    "link": "https://lasueur.com/prates-ou-morales-le-choix-dislam-makhachev-30-12-2026",
    "source": "La Sueur",
@@ -4925,15 +4934,6 @@
    "date": "2026-12-27T09:00:00+00:00",
    "img": "https://combatsmma.fr/wp-content/uploads/2026/12/calendrier-ufc-2027-3d.jpg",
    "summary": "Toutes les dates UFC annoncées pour 2027, avec les villes, les combats principaux et les horaires français.",
-   "frame": true
-  },
-  {
-   "title": "« Je n’ai pas été surpris par le résultat » : Nakisa Bidarian, le patron de MVP, réagit au KO de Jake Paul contre Cédric Doumbé",
-   "link": "https://boxemag.ouest-france.fr/boxe/je-nai-pas-ete-surpris-par-le-resultat-nakisa-bidarian-le-patron-de-mvp-reagit-au-ko-de-jake-paul-contre-cedric-doumbe/",
-   "source": "Boxemag",
-   "date": "2026-12-25T08:54:30+00:00",
-   "img": "",
-   "summary": "Jake Paul a été mis KO par Cédric Doumbé au round 6 (2:59), hier soir à la Coca-Cola Arena de Dubaï, en tête d’affiche de la soirée Jake Paul vs Cédric Doumbé. Une défaite qui n’a pas surpris Nakisa Bidarian, le PDG de Most Valuable Promotions (MVP) et associé de Jake Paul. En conférence de […] L’article « Je n’ai pas été surpris par le résultat » : Nakisa Bidarian, le patron de MVP, réagit au KO de Jake Paul contre Cédric Doumbé est apparu en premier sur Boxemag .",
    "frame": true
   }
  ],
