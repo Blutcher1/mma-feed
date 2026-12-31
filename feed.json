@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-31T07:29:39+00:00",
-  "ares": "2026-12-31T07:29:43+00:00",
-  "ksw": "2026-12-31T07:30:18+00:00",
-  "news": "2026-12-31T07:31:15+00:00"
+  "hexagone": "2026-12-31T09:01:25+00:00",
+  "ares": "2026-12-31T09:01:28+00:00",
+  "ksw": "2026-12-31T09:01:59+00:00",
+  "news": "2026-12-31T09:02:56+00:00"
  },
  "events": [
   {
@@ -4758,6 +4758,15 @@
  ],
  "news": [
   {
+   "title": "Matelas de chute lutte et crash pad : épaisseur, densité et format pour un club de MMA",
+   "link": "https://mma-official.com/matelas-de-chute-lutte-et-crash-pad-epaisseur-densite-et-format-pour-un-club-de-mma/",
+   "source": "MMA Official",
+   "date": "2026-12-31T08:40:16+00:00",
+   "img": "",
+   "summary": "Un crash pad de club mesure de 5 à 20 cm d'épaisseur selon les cinq modèles relevés. Mousse, densité RG 20, pliage et poids orientent le choix du matelas.",
+   "frame": true
+  },
+  {
    "title": "Conor McGregor dévoile la date de son retour à l’UFC",
    "link": "https://lasueur.com/conor-mcgregor-devoile-date-retour-ufc-31-12-2026",
    "source": "La Sueur",
@@ -4893,30 +4902,12 @@
    "frame": true
   },
   {
-   "title": "Conor McGregor reprend l’entraînement et vise un retour à l’UFC en 2027",
-   "link": "https://mma-official.com/conor-mcgregor-reprend-lentrainement-et-vise-un-retour-a-lufc-en-2027/",
-   "source": "MMA Official",
-   "date": "2026-12-29T18:40:16+00:00",
-   "img": "",
-   "summary": "Conor McGregor s’entraîne à nouveau quatre mois après son opération du genou. Il attend un examen cette semaine avant de viser un retour en 2027.",
-   "frame": true
-  },
-  {
    "title": "Rafael Fiziev affrontera Esteban Ribovics en main event de l’UFC Fight Night 300 à Las Vegas",
    "link": "https://boxemag.ouest-france.fr/ufc/rafael-fiziev-vs-esteban-ribovics-ufc-fight-night-300/",
    "source": "Boxemag",
    "date": "2026-12-29T17:18:39+00:00",
    "img": "",
    "summary": "L’UFC a officialisé le main event de son prochain rendez-vous au Meta Apex. Rafael Fiziev affrontera Esteban Ribovics en tête d’affiche de l’UFC Fight Night: Vegas 126, également présenté comme l’UFC Fight Night 300, le samedi 27 février 2027 au Meta Apex de Las Vegas, aux États-Unis. Le choc Rafael Fiziev vs Esteban Ribovics est […] L’article Rafael Fiziev affrontera Esteban Ribovics en main event de l’UFC Fight Night 300 à Las Vegas est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "Jon Jones dit penser à un retour à l’UFC depuis que Ciryl Gane est champion des lourds",
-   "link": "https://mma-official.com/jon-jones-dit-penser-a-un-retour-a-lufc-depuis-que-ciryl-gane-est-champion-des-lourds/",
-   "source": "MMA Official",
-   "date": "2026-12-29T13:30:22+00:00",
-   "img": "",
-   "summary": "Jon Jones dit que le règne de Ciryl Gane chez les lourds le pousse à repenser à un retour à l'UFC, qu'il juge très improbable. Il ne nomme aucun adversaire.",
    "frame": true
   },
   {
