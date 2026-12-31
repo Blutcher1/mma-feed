@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-31T10:59:43+00:00",
-  "ares": "2026-12-31T10:59:46+00:00",
-  "ksw": "2026-12-31T11:00:18+00:00",
-  "news": "2026-12-31T11:01:14+00:00"
+  "hexagone": "2026-12-31T13:11:53+00:00",
+  "ares": "2026-12-31T13:11:56+00:00",
+  "ksw": "2026-12-31T13:12:27+00:00",
+  "news": "2026-12-31T13:13:25+00:00"
  },
  "events": [
   {
@@ -4758,6 +4758,15 @@
  ],
  "news": [
   {
+   "title": "Teddy Riner : son ancien rival débarque à l’Hexagone MMA",
+   "link": "https://lasueur.com/teddy-riner-son-ancien-rival-debarque-a-lhexagone-mma-31-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-31T11:23:00+00:00",
+   "img": "",
+   "summary": "MMA – Un judoka français ayant affronté Teddy Riner rejoint la carte de l’Hexagone MMA 50 à Paris.…",
+   "frame": true
+  },
+  {
    "title": "Sanabul ou Venum : quelle marque choisir pour un protège-tibia de MMA en 2026 ?",
    "link": "https://mma-official.com/sanabul-ou-venum-quelle-marque-choisir-pour-un-protege-tibia-de-mma-en-2026/",
    "source": "MMA Official",
@@ -4890,15 +4899,6 @@
    "date": "2026-12-30T10:20:16+00:00",
    "img": "",
    "summary": "Whey et caséine visent toutes deux la récupération, mais leurs preuves diffèrent. Une méta-analyse de 2026 montre laquelle choisir, et quand la prendre.",
-   "frame": true
-  },
-  {
-   "title": "Paddy Pimblett relance les hostilités avec son plus grand rival",
-   "link": "https://lasueur.com/paddy-pimblett-relance-les-hostilites-avec-son-plus-grand-rival-30-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-30T10:18:24+00:00",
-   "img": "",
-   "summary": "MMA – Paddy Pimblett poursuit son trash-talk et s’attaque à son plus grand rival. Paddy Pimblett est l’un…",
    "frame": true
   },
   {
