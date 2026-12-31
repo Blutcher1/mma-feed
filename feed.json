@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-31T09:01:25+00:00",
-  "ares": "2026-12-31T09:01:28+00:00",
-  "ksw": "2026-12-31T09:01:59+00:00",
-  "news": "2026-12-31T09:02:56+00:00"
+  "hexagone": "2026-12-31T10:59:43+00:00",
+  "ares": "2026-12-31T10:59:46+00:00",
+  "ksw": "2026-12-31T11:00:18+00:00",
+  "news": "2026-12-31T11:01:14+00:00"
  },
  "events": [
   {
@@ -4758,6 +4758,33 @@
  ],
  "news": [
   {
+   "title": "Sanabul ou Venum : quelle marque choisir pour un protège-tibia de MMA en 2026 ?",
+   "link": "https://mma-official.com/sanabul-ou-venum-quelle-marque-choisir-pour-un-protege-tibia-de-mma-en-2026/",
+   "source": "MMA Official",
+   "date": "2026-12-31T11:00:16+00:00",
+   "img": "",
+   "summary": "Sanabul mise sur le cuir reconstitué et la mousse Durasoft, Venum sur une coque en coton à séchage rapide. Comparatif pour un protège-tibia de MMA en 2026.",
+   "frame": true
+  },
+  {
+   "title": "Entorse de la cheville en MMA et JJB : que faire, durée de guérison et radio",
+   "link": "https://mma-official.com/entorse-de-la-cheville-en-mma-et-jjb-que-faire-duree-de-guerison-et-radio/",
+   "source": "MMA Official",
+   "date": "2026-12-31T09:32:00+00:00",
+   "img": "",
+   "summary": "Selon le Manuel MSD, une entorse de la cheville guérit en quelques heures à 8 semaines selon son degré. En grappling, la cheville pèse 7,8 % des blessures.",
+   "frame": true
+  },
+  {
+   "title": "Paddy Pimblett vise un retour à l’UFC en mars, sans contrat signé face à Topuria ou Tsarukyan",
+   "link": "https://mma-official.com/paddy-pimblett-vise-un-retour-a-lufc-en-mars-sans-contrat-signe-face-a-topuria-ou-tsarukyan/",
+   "source": "MMA Official",
+   "date": "2026-12-31T09:30:31+00:00",
+   "img": "",
+   "summary": "Paddy Pimblett affirme viser un retour à l'UFC en mars : rien n'est signé à ce jour. Il verrait Ilia Topuria ou Arman Tsarukyan comme adversaire.",
+   "frame": true
+  },
+  {
    "title": "Matelas de chute lutte et crash pad : épaisseur, densité et format pour un club de MMA",
    "link": "https://mma-official.com/matelas-de-chute-lutte-et-crash-pad-epaisseur-densite-et-format-pour-un-club-de-mma/",
    "source": "MMA Official",
@@ -4881,15 +4908,6 @@
    "date": "2026-12-30T09:20:17+00:00",
    "img": "",
    "summary": "Ki MMA a fixé au 20 mai 2027 la première étape de son tournoi mondial des poids plumes à Tokyo. Rich Chou l'a annoncé au K-1 World MAX de Yokohama.",
-   "frame": true
-  },
-  {
-   "title": "Bouclier de frappe, paos thaï et pattes d’ours : quel matériel pour un club de MMA",
-   "link": "https://mma-official.com/bouclier-de-frappe-paos-thai-et-pattes-dours-quel-materiel-pour-un-club-de-mma/",
-   "source": "MMA Official",
-   "date": "2026-12-30T08:40:16+00:00",
-   "img": "",
-   "summary": "Bouclier droit ou courbé, paos thaï et pattes d'ours encaissent des coups différents. Formes, matériaux, dotation par binôme, entretien et usure en club.",
    "frame": true
   },
   {
