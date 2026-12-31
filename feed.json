@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-31T03:03:59+00:00",
-  "ares": "2026-12-31T03:04:03+00:00",
-  "ksw": "2026-12-31T03:04:37+00:00",
-  "news": "2026-12-31T03:05:35+00:00"
+  "hexagone": "2026-12-31T05:10:41+00:00",
+  "ares": "2026-12-31T05:10:45+00:00",
+  "ksw": "2026-12-31T05:11:18+00:00",
+  "news": "2026-12-31T05:12:14+00:00"
  },
  "events": [
   {
@@ -4850,6 +4850,15 @@
    "frame": true
   },
   {
+   "title": "UFC Dallas : Rodriguez vs Garcia, heure et carte",
+   "link": "https://combatsmma.fr/ufc-dallas-rodriguez-garcia-heure/",
+   "source": "Combats MMA",
+   "date": "2026-12-30T08:00:00+00:00",
+   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-dallas-etoile-octogone-3d.jpg",
+   "summary": "L'UFC reprend à Dallas le 16 janvier 2027 avec Yair Rodriguez contre Steve Garcia. Heure française et carte.",
+   "frame": true
+  },
+  {
    "title": "Un prodige invaincu choisi MVP MMA plutôt que l’UFC et s’explique",
    "link": "https://lasueur.com/prodige-invaincu-choisi-mvp-mma-plutot-que-ufc-sexplique-30-12-2026",
    "source": "La Sueur",
@@ -4928,15 +4937,6 @@
    "date": "2026-12-27T17:29:08+00:00",
    "img": "",
    "summary": "Michael Morales le reconnaît lui-même : ses jours chez les poids welters sont comptés. L’Équatorien invaincu (19–0) affronte Carlos Prates pour le titre intérimaire de la catégorie en co-main event de l’UFC 336, le 30 janvier à la Scotiabank Arena de Toronto, et il s’est confié sur son rapport au poids à l’émission UFC on […] L’article « Je ne sais vraiment pas comment j’arrive à faire le poids » : Michael Morales admet qu’il ne lui reste que peu de combats chez les poids welters est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "UFC Vegas 125 : Curtis Blaydes vs Tyrell Fortune et deux autres combats officialisés pour la carte du 23 janvier",
-   "link": "https://boxemag.ouest-france.fr/ufc/ufc-vegas-125-curtis-blaydes-vs-tyrell-fortune-et-deux-autres-combats-officialises-pour-la-carte-du-23-janvier/",
-   "source": "Boxemag",
-   "date": "2026-12-27T17:26:49+00:00",
-   "img": "",
-   "summary": "L’UFC a officialisé l’ajout de trois combats à la carte de l’UFC Fight Night 297, aussi appelé UFC Vegas 125, prévu le 23 janvier au Meta APEX de Las Vegas. La soirée, la première de l’année au siège de l’organisation, sera menée par le choc des poids welters entre Gabriel Bonfim et Sean Brady. Chez […] L’article UFC Vegas 125 : Curtis Blaydes vs Tyrell Fortune et deux autres combats officialisés pour la carte du 23 janvier est apparu en premier sur Boxemag .",
    "frame": true
   },
   {
