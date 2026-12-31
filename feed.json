@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-31T15:03:50+00:00",
-  "ares": "2026-12-31T15:03:54+00:00",
-  "ksw": "2026-12-31T15:04:25+00:00",
-  "news": "2026-12-31T15:05:17+00:00"
+  "hexagone": "2026-12-31T17:02:19+00:00",
+  "ares": "2026-12-31T17:02:23+00:00",
+  "ksw": "2026-12-31T17:02:59+00:00",
+  "news": "2026-12-31T17:04:15+00:00"
  },
  "events": [
   {
@@ -3136,6 +3136,11 @@
  },
  "videos": [
   {
+   "id": "67STK-0eOcc",
+   "title": "Greg MMA vs Claudio Rocha : L'ULTIME combat d'une LÉGENDE du MMA français ?",
+   "date": "2026-12-31T17:00:13Z"
+  },
+  {
    "id": "Hzjji1av_VY",
    "title": "Anthony Morel vs Paul-Emmanuel Gnaze : TERRIBLE KO dans la CATÉGORIE ULTIME du MMA",
    "date": "2026-12-29T17:00:32Z"
@@ -4758,6 +4763,15 @@
  ],
  "news": [
   {
+   "title": "Razhabali Shaydullaev passe à 21-0 après une démonstration au Rizin",
+   "link": "https://lasueur.com/razhabali-shaydullaev-21-0-apres-demonstration-au-rizin-31-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-31T16:06:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+   "summary": "MMA – Le phénomène demeure invaincu. Ainsi, Razhabali Shaydullaev passe à 21-0 après une démonstration au Rizin. On…",
+   "frame": true
+  },
+  {
    "title": "Justin Gaethje dévoile sa nouvelle carrière sportive après sa retraite en MMA",
    "link": "https://lasueur.com/justin-gaethje-devoile-sa-nouvelle-carriere-sportive-apres-sa-retraite-en-mma-31-12-2026",
    "source": "La Sueur",
@@ -4875,15 +4889,6 @@
    "frame": true
   },
   {
-   "title": "Dana White dévoile un nouveau gros changement pour l’UFC en 2027",
-   "link": "https://lasueur.com/dana-white-devoile-un-nouveau-gros-changement-pour-lufc-en-2027-30-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-30T11:02:00+00:00",
-   "img": "",
-   "summary": "MMA – Dana White annonce de nouveaux changements dans la diffusion de l’UFC et promet une année 2027…",
-   "frame": true
-  },
-  {
    "title": "Corde à sauter de MMA en 2026 : le top 5 selon votre usage",
    "link": "https://mma-official.com/corde-a-sauter-de-mma-en-2026-le-top-5-selon-votre-usage/",
    "source": "MMA Official",
@@ -4893,39 +4898,12 @@
    "frame": true
   },
   {
-   "title": "Whey ou caséine en MMA : laquelle choisir pour la récupération musculaire ?",
-   "link": "https://mma-official.com/whey-ou-caseine-en-mma-laquelle-choisir-pour-la-recuperation-musculaire/",
-   "source": "MMA Official",
-   "date": "2026-12-30T10:20:16+00:00",
-   "img": "",
-   "summary": "Whey et caséine visent toutes deux la récupération, mais leurs preuves diffèrent. Une méta-analyse de 2026 montre laquelle choisir, et quand la prendre.",
-   "frame": true
-  },
-  {
-   "title": "UFC Dallas : Rodriguez vs Garcia, heure et carte",
-   "link": "https://combatsmma.fr/ufc-dallas-rodriguez-garcia-heure/",
-   "source": "Combats MMA",
-   "date": "2026-12-30T08:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-dallas-etoile-octogone-3d.jpg",
-   "summary": "L'UFC reprend à Dallas le 16 janvier 2027 avec Yair Rodriguez contre Steve Garcia. Heure française et carte.",
-   "frame": true
-  },
-  {
    "title": "Rafael Fiziev affrontera Esteban Ribovics en main event de l’UFC Fight Night 300 à Las Vegas",
    "link": "https://boxemag.ouest-france.fr/ufc/rafael-fiziev-vs-esteban-ribovics-ufc-fight-night-300/",
    "source": "Boxemag",
    "date": "2026-12-29T17:18:39+00:00",
    "img": "",
    "summary": "L’UFC a officialisé le main event de son prochain rendez-vous au Meta Apex. Rafael Fiziev affrontera Esteban Ribovics en tête d’affiche de l’UFC Fight Night: Vegas 126, également présenté comme l’UFC Fight Night 300, le samedi 27 février 2027 au Meta Apex de Las Vegas, aux États-Unis. Le choc Rafael Fiziev vs Esteban Ribovics est […] L’article Rafael Fiziev affrontera Esteban Ribovics en main event de l’UFC Fight Night 300 à Las Vegas est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "UFC 336 Van vs Kape : heure française et carte complète",
-   "link": "https://combatsmma.fr/ufc-336-van-kape-carte-heure/",
-   "source": "Combats MMA",
-   "date": "2026-12-29T08:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-336-deux-ceintures-3d.jpg",
-   "summary": "L'UFC 336 a lieu à Toronto le 30 janvier 2027. Joshua Van défend son titre contre Manel Kape. Horaires et carte.",
    "frame": true
   },
   {
@@ -4944,15 +4922,6 @@
    "date": "2026-12-27T17:41:17+00:00",
    "img": "",
    "summary": "Carlos Prates ne cache pas son respect pour Michael Morales, mais il est formel : le titre intérimaire des poids welters ne changera pas de mains le 30 janvier. Les deux hommes s’affrontent en co-main event de l’UFC 336, à la Scotiabank Arena de Toronto, et le Brésilien s’est confié à l’émission UFC on Paramount+, […] L’article « Il deviendra champion un jour, mais pas le 30 janvier » : Carlos Prates prévient Michael Morales avant l’UFC 336 est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "Calendrier UFC 2027 : dates, villes et combats annoncés",
-   "link": "https://combatsmma.fr/calendrier-ufc-2027/",
-   "source": "Combats MMA",
-   "date": "2026-12-27T09:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/calendrier-ufc-2027-3d.jpg",
-   "summary": "Toutes les dates UFC annoncées pour 2027, avec les villes, les combats principaux et les horaires français.",
    "frame": true
   }
  ],
