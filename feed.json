@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2026-12-31T05:10:41+00:00",
-  "ares": "2026-12-31T05:10:45+00:00",
-  "ksw": "2026-12-31T05:11:18+00:00",
-  "news": "2026-12-31T05:12:14+00:00"
+  "hexagone": "2026-12-31T07:29:39+00:00",
+  "ares": "2026-12-31T07:29:43+00:00",
+  "ksw": "2026-12-31T07:30:18+00:00",
+  "news": "2026-12-31T07:31:15+00:00"
  },
  "events": [
   {
@@ -1784,6 +1784,16 @@
      "rounds": 3
     },
     {
+     "a": "Damian Janikowski",
+     "b": "TBA",
+     "cat": "Middleweight",
+     "w": "",
+     "m": "",
+     "ha": {},
+     "hb": {},
+     "rounds": 3
+    },
+    {
      "a": "Łukasz Charzewski",
      "b": "TBA",
      "cat": "Featherweight",
@@ -1792,6 +1802,12 @@
      "ha": {},
      "hb": {},
      "rounds": 3
+    }
+   ],
+   "changes": [
+    {
+     "t": "2026-12-31T07:30:44+00:00",
+     "txt": "Ajouté : Damian Janikowski vs TBA"
     }
    ]
   },
@@ -4742,6 +4758,24 @@
  ],
  "news": [
   {
+   "title": "Conor McGregor dévoile la date de son retour à l’UFC",
+   "link": "https://lasueur.com/conor-mcgregor-devoile-date-retour-ufc-31-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-31T06:40:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+   "summary": "MMA – Dernière danse pour la superstar ? En tout cas, Conor McGregor dévoile la date de son…",
+   "frame": true
+  },
+  {
+   "title": "Arman Tsarukyan abandonne un combat à cause de l’UFC",
+   "link": "https://lasueur.com/arman-tsarukyan-abandonne-combat-a-cause-de-lufc-31-12-2026",
+   "source": "La Sueur",
+   "date": "2026-12-31T05:59:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+   "summary": "MMA – ça commence à sentir bon pour le prétendant au titre. D’ailleurs, Arman Tsarukyan abandonne un combat…",
+   "frame": true
+  },
+  {
    "title": "Islam Makhachev fera ses débuts au RAF 17 contre Jason Jackson",
    "link": "https://boxemag.ouest-france.fr/mma/islam-makhachev-debuts-raf-17-jason-jackson/",
    "source": "Boxemag",
@@ -4856,24 +4890,6 @@
    "date": "2026-12-30T08:00:00+00:00",
    "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-dallas-etoile-octogone-3d.jpg",
    "summary": "L'UFC reprend à Dallas le 16 janvier 2027 avec Yair Rodriguez contre Steve Garcia. Heure française et carte.",
-   "frame": true
-  },
-  {
-   "title": "Un prodige invaincu choisi MVP MMA plutôt que l’UFC et s’explique",
-   "link": "https://lasueur.com/prodige-invaincu-choisi-mvp-mma-plutot-que-ufc-sexplique-30-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-30T06:35:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
-   "summary": "MMA – Razhabali Shaydullaev ne rejoindra pas la grande ligue. Le prodige invaincu explique son choix de MVP…",
-   "frame": true
-  },
-  {
-   "title": "Le PFL vient officiellement de disparaître",
-   "link": "https://lasueur.com/pfl-vient-officiellement-disparaitre-30-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-30T05:59:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
-   "summary": "MMA – Le changement était attendu pour 2027, le voilà déjà acté. En effet, le PFL vient officiellement…",
    "frame": true
   },
   {
