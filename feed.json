@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-01T13:11:14+00:00",
-  "ares": "2027-01-01T13:11:17+00:00",
-  "ksw": "2027-01-01T13:11:47+00:00",
-  "news": "2027-01-01T13:12:37+00:00"
+  "hexagone": "2027-01-01T15:01:28+00:00",
+  "ares": "2027-01-01T15:01:32+00:00",
+  "ksw": "2027-01-01T15:02:06+00:00",
+  "news": "2027-01-01T15:03:02+00:00"
  },
  "events": [
   {
@@ -4768,6 +4768,15 @@
  ],
  "news": [
   {
+   "title": "Arman Tsarukyan nomme son adversaire de rêve",
+   "link": "https://lasueur.com/arman-tsarukyan-nomme-son-adversaire-de-reve-01-01-2027",
+   "source": "La Sueur",
+   "date": "2027-01-01T13:57:57+00:00",
+   "img": "",
+   "summary": "MMA – Arman Tsarukyan nomme le combattant qu’il aimerait affronter à son prime. Arman Tsarukyan est l’un des…",
+   "frame": true
+  },
+  {
    "title": "Une star du PFL interpelle Dana White",
    "link": "https://lasueur.com/une-star-du-pfl-interpelle-dana-white-01-01-2026",
    "source": "La Sueur",
@@ -4882,24 +4891,6 @@
    "date": "2026-12-31T11:00:16+00:00",
    "img": "",
    "summary": "Sanabul mise sur le cuir reconstitué et la mousse Durasoft, Venum sur une coque en coton à séchage rapide. Comparatif pour un protège-tibia de MMA en 2026.",
-   "frame": true
-  },
-  {
-   "title": "Entorse de la cheville en MMA et JJB : que faire, durée de guérison et radio",
-   "link": "https://mma-official.com/entorse-de-la-cheville-en-mma-et-jjb-que-faire-duree-de-guerison-et-radio/",
-   "source": "MMA Official",
-   "date": "2026-12-31T09:32:00+00:00",
-   "img": "",
-   "summary": "Selon le Manuel MSD, une entorse de la cheville guérit en quelques heures à 8 semaines selon son degré. En grappling, la cheville pèse 7,8 % des blessures.",
-   "frame": true
-  },
-  {
-   "title": "Conor McGregor dévoile la date de son retour à l’UFC",
-   "link": "https://lasueur.com/conor-mcgregor-devoile-date-retour-ufc-31-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-31T06:40:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
-   "summary": "MMA – Dernière danse pour la superstar ? En tout cas, Conor McGregor dévoile la date de son…",
    "frame": true
   },
   {
