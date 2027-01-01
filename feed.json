@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-01T20:54:23+00:00",
-  "ares": "2027-01-01T20:54:27+00:00",
-  "ksw": "2027-01-01T20:55:01+00:00",
-  "news": "2027-01-01T20:56:05+00:00"
+  "hexagone": "2027-01-01T22:50:59+00:00",
+  "ares": "2027-01-01T22:51:02+00:00",
+  "ksw": "2027-01-01T22:51:36+00:00",
+  "news": "2027-01-01T22:52:49+00:00"
  },
  "events": [
   {
@@ -4768,6 +4768,15 @@
  ],
  "news": [
   {
+   "title": "MVP MMA se justifie après avoir viré des centaines d’athlètes",
+   "link": "https://lasueur.com/mvp-mma-justifie-apres-avoir-vire-centaines-athletes-1-1-2027",
+   "source": "La Sueur",
+   "date": "2027-01-01T21:49:00+00:00",
+   "img": "",
+   "summary": "Le PFL est pointé du doigt sur sa gestion de l’argent. Ainsi, MVP MMA se justifie après avoir…",
+   "frame": true
+  },
+  {
    "title": "PFL : Nakisa Bidarian justifie les libérations de combattants et dément le chiffre de 350 départs",
    "link": "https://boxemag.ouest-france.fr/mma/nakisa-bidarian-justifie-liberations-combattants-pfl/",
    "source": "Boxemag",
@@ -4903,30 +4912,12 @@
    "frame": true
   },
   {
-   "title": "Nassourdine Imavov annonce la couleur à Sean Strickland avant l’UFC 337",
-   "link": "https://lasueur.com/nassourdine-imavov-annonce-couleur-sean-strickland-ufc-337-31-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-31T18:05:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
-   "summary": "MMA – Le champion s’attend à un duel bien particulier. Toutefois, Nassourdine Imavov annonce la couleur à Sean…",
-   "frame": true
-  },
-  {
    "title": "Islam Makhachev fera ses débuts au RAF 17 contre Jason Jackson",
    "link": "https://boxemag.ouest-france.fr/mma/islam-makhachev-debuts-raf-17-jason-jackson/",
    "source": "Boxemag",
    "date": "2026-12-30T20:47:43+00:00",
    "img": "",
    "summary": "Islam Makhachev n’aura pas attendu longtemps avant de faire ses débuts sur les tapis du Real American Freestyle. Le champion des poids welters de l’UFC affrontera Jason Jackson, ancien champion du Bellator, en combat principal du RAF 17, le samedi 23 janvier 2027 au Bojangles Coliseum de Charlotte, en Caroline du Nord. La soirée sera […] L’article Islam Makhachev fera ses débuts au RAF 17 contre Jason Jackson est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "UFC Dallas : Rodriguez vs Garcia, heure et carte",
-   "link": "https://combatsmma.fr/ufc-dallas-rodriguez-garcia-heure/",
-   "source": "Combats MMA",
-   "date": "2026-12-30T08:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-dallas-etoile-octogone-3d.jpg",
-   "summary": "L'UFC reprend à Dallas le 16 janvier 2027 avec Yair Rodriguez contre Steve Garcia. Heure française et carte.",
    "frame": true
   },
   {
@@ -4939,30 +4930,12 @@
    "frame": true
   },
   {
-   "title": "UFC 336 Van vs Kape : heure française et carte complète",
-   "link": "https://combatsmma.fr/ufc-336-van-kape-carte-heure/",
-   "source": "Combats MMA",
-   "date": "2026-12-29T08:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-336-deux-ceintures-3d.jpg",
-   "summary": "L'UFC 336 a lieu à Toronto le 30 janvier 2027. Joshua Van défend son titre contre Manel Kape. Horaires et carte.",
-   "frame": true
-  },
-  {
    "title": "Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï",
    "link": "https://boxemag.ouest-france.fr/mma/jon-jones-francis-ngannou-mvp-dubai-noel-2027/",
    "source": "Boxemag",
    "date": "2026-12-28T13:12:19+00:00",
    "img": "",
    "summary": "Le superfight entre Jon Jones et Francis Ngannou est de nouveau sur la table. Selon Bloody Elbow, Nakisa Bidarian, cofondateur de Most Valuable Promotions et associé de Jake Paul, a affiché son ambition : faire de ce choc entre les deux anciens champions lourds de l’UFC la tête d’affiche de MVP Dubaï, le 24 décembre […] L’article Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "Calendrier UFC 2027 : dates, villes et combats annoncés",
-   "link": "https://combatsmma.fr/calendrier-ufc-2027/",
-   "source": "Combats MMA",
-   "date": "2026-12-27T09:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/calendrier-ufc-2027-3d.jpg",
-   "summary": "Toutes les dates UFC annoncées pour 2027, avec les villes, les combats principaux et les horaires français.",
    "frame": true
   }
  ],
