@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-01T15:01:28+00:00",
-  "ares": "2027-01-01T15:01:32+00:00",
-  "ksw": "2027-01-01T15:02:06+00:00",
-  "news": "2027-01-01T15:03:02+00:00"
+  "hexagone": "2027-01-01T16:58:32+00:00",
+  "ares": "2027-01-01T16:58:35+00:00",
+  "ksw": "2027-01-01T16:59:07+00:00",
+  "news": "2027-01-01T16:59:57+00:00"
  },
  "events": [
   {
@@ -4768,6 +4768,42 @@
  ],
  "news": [
   {
+   "title": "Max Holloway annonce son ultime objectif pour 2027",
+   "link": "https://lasueur.com/max-holloway-annonce-ultime-objectif-2027-1-1-2027",
+   "source": "La Sueur",
+   "date": "2027-01-01T16:50:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
+   "summary": "MMA – Superfight en perspective pour la légende de l’UFC. Ainsi, Max Holloway annonce son ultime objectif pour…",
+   "frame": true
+  },
+  {
+   "title": "Alexander Volkanovski : changement de carrière choc en 2027",
+   "link": "https://lasueur.com/alexander-volkanovski-changement-carriere-choc-2027-1-1-2027",
+   "source": "La Sueur",
+   "date": "2027-01-01T16:30:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+   "summary": "MMA – Gros bouleversement en perspective pour l’Australien. En effet, Alexander Volkanovski va connaître un gros changement en…",
+   "frame": true
+  },
+  {
+   "title": "Viré par MVP MMA, une des plus grosses stars du PFL vise déjà l’UFC",
+   "link": "https://lasueur.com/vire-mvp-mma-une-des-plus-grosses-stars-du-pfl-vise-deja-lufc-1-1-2027",
+   "source": "La Sueur",
+   "date": "2027-01-01T15:55:00+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png",
+   "summary": "MMA – AJ McKee a été évincé sans ménagement. Mais la star du PFL semble filer tout droit…",
+   "frame": true
+  },
+  {
+   "title": "Prochain combat de Robert Valentin : adversaire, date et heure en France",
+   "link": "https://mma-official.com/prochain-combat-de-robert-valentin-adversaire-date-et-heure-en-france/",
+   "source": "MMA Official",
+   "date": "2027-01-01T15:40:16+00:00",
+   "img": "",
+   "summary": "Le Suisse Robert Valentin affronte Andre Petroski le 16 janvier 2027 à l'UFC Dallas. Il remplace Gilbert Urbina, forfait pour blessure à l'épaule et au coude.",
+   "frame": true
+  },
+  {
    "title": "Arman Tsarukyan nomme son adversaire de rêve",
    "link": "https://lasueur.com/arman-tsarukyan-nomme-son-adversaire-de-reve-01-01-2027",
    "source": "La Sueur",
@@ -4855,42 +4891,6 @@
    "date": "2026-12-31T18:05:00+00:00",
    "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
    "summary": "MMA – Le champion s’attend à un duel bien particulier. Toutefois, Nassourdine Imavov annonce la couleur à Sean…",
-   "frame": true
-  },
-  {
-   "title": "Razhabali Shaydullaev passe à 21-0 après une démonstration au Rizin",
-   "link": "https://lasueur.com/razhabali-shaydullaev-21-0-apres-demonstration-au-rizin-31-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-31T16:06:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
-   "summary": "MMA – Le phénomène demeure invaincu. Ainsi, Razhabali Shaydullaev passe à 21-0 après une démonstration au Rizin. On…",
-   "frame": true
-  },
-  {
-   "title": "Justin Gaethje dévoile sa nouvelle carrière sportive après sa retraite en MMA",
-   "link": "https://lasueur.com/justin-gaethje-devoile-sa-nouvelle-carriere-sportive-apres-sa-retraite-en-mma-31-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-31T13:58:00+00:00",
-   "img": "",
-   "summary": "MMA – Justin Gaethje ambitionne de devenir golfeur professionnel une fois sa carrière dans les sports de combat…",
-   "frame": true
-  },
-  {
-   "title": "Teddy Riner : son ancien rival débarque à l’Hexagone MMA",
-   "link": "https://lasueur.com/teddy-riner-son-ancien-rival-debarque-a-lhexagone-mma-31-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-31T11:23:00+00:00",
-   "img": "",
-   "summary": "MMA – Un judoka français ayant affronté Teddy Riner rejoint la carte de l’Hexagone MMA 50 à Paris.…",
-   "frame": true
-  },
-  {
-   "title": "Sanabul ou Venum : quelle marque choisir pour un protège-tibia de MMA en 2026 ?",
-   "link": "https://mma-official.com/sanabul-ou-venum-quelle-marque-choisir-pour-un-protege-tibia-de-mma-en-2026/",
-   "source": "MMA Official",
-   "date": "2026-12-31T11:00:16+00:00",
-   "img": "",
-   "summary": "Sanabul mise sur le cuir reconstitué et la mousse Durasoft, Venum sur une coque en coton à séchage rapide. Comparatif pour un protège-tibia de MMA en 2026.",
    "frame": true
   },
   {
