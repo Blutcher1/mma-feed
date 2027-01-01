@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-01T19:01:30+00:00",
-  "ares": "2027-01-01T19:01:34+00:00",
-  "ksw": "2027-01-01T19:02:09+00:00",
-  "news": "2027-01-01T19:03:05+00:00"
+  "hexagone": "2027-01-01T20:54:23+00:00",
+  "ares": "2027-01-01T20:54:27+00:00",
+  "ksw": "2027-01-01T20:55:01+00:00",
+  "news": "2027-01-01T20:56:05+00:00"
  },
  "events": [
   {
@@ -4768,6 +4768,15 @@
  ],
  "news": [
   {
+   "title": "PFL : Nakisa Bidarian justifie les libérations de combattants et dément le chiffre de 350 départs",
+   "link": "https://boxemag.ouest-france.fr/mma/nakisa-bidarian-justifie-liberations-combattants-pfl/",
+   "source": "Boxemag",
+   "date": "2027-01-01T20:44:39+00:00",
+   "img": "",
+   "summary": "Coup de tonnerre dans le MMA américain : plusieurs noms notables de la PFL ont été libérés de leur contrat, dont le champion des poids lourds Sergei Bilostennyi (16 victoires pour 4 défaites), les anciens champions du Bellator A.J. McKee et Sergio Pettis, ainsi que Jesus Pinedo, ancien champion poids plume de la PFL. Face […] L’article PFL : Nakisa Bidarian justifie les libérations de combattants et dément le chiffre de 350 départs est apparu en premier sur Boxemag .",
+   "frame": true
+  },
+  {
    "title": "Avant l’UFC Sydney, Benoît Saint Denis affiche ses ambitions pour 2027",
    "link": "https://mma-official.com/avant-lufc-sydney-benoit-saint-denis-affiche-ses-ambitions-pour-2027/",
    "source": "MMA Official",
@@ -4945,15 +4954,6 @@
    "date": "2026-12-28T13:12:19+00:00",
    "img": "",
    "summary": "Le superfight entre Jon Jones et Francis Ngannou est de nouveau sur la table. Selon Bloody Elbow, Nakisa Bidarian, cofondateur de Most Valuable Promotions et associé de Jake Paul, a affiché son ambition : faire de ce choc entre les deux anciens champions lourds de l’UFC la tête d’affiche de MVP Dubaï, le 24 décembre […] L’article Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "« Il deviendra champion un jour, mais pas le 30 janvier » : Carlos Prates prévient Michael Morales avant l’UFC 336",
-   "link": "https://boxemag.ouest-france.fr/ufc/il-deviendra-champion-un-jour-mais-pas-le-30-janvier-carlos-prates-previent-michael-morales-avant-lufc-336/",
-   "source": "Boxemag",
-   "date": "2026-12-27T17:41:17+00:00",
-   "img": "",
-   "summary": "Carlos Prates ne cache pas son respect pour Michael Morales, mais il est formel : le titre intérimaire des poids welters ne changera pas de mains le 30 janvier. Les deux hommes s’affrontent en co-main event de l’UFC 336, à la Scotiabank Arena de Toronto, et le Brésilien s’est confié à l’émission UFC on Paramount+, […] L’article « Il deviendra champion un jour, mais pas le 30 janvier » : Carlos Prates prévient Michael Morales avant l’UFC 336 est apparu en premier sur Boxemag .",
    "frame": true
   },
   {
