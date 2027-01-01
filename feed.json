@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-01T16:58:32+00:00",
-  "ares": "2027-01-01T16:58:35+00:00",
-  "ksw": "2027-01-01T16:59:07+00:00",
-  "news": "2027-01-01T16:59:57+00:00"
+  "hexagone": "2027-01-01T19:01:30+00:00",
+  "ares": "2027-01-01T19:01:34+00:00",
+  "ksw": "2027-01-01T19:02:09+00:00",
+  "news": "2027-01-01T19:03:05+00:00"
  },
  "events": [
   {
@@ -4767,6 +4767,15 @@
   }
  ],
  "news": [
+  {
+   "title": "Avant l’UFC Sydney, Benoît Saint Denis affiche ses ambitions pour 2027",
+   "link": "https://mma-official.com/avant-lufc-sydney-benoit-saint-denis-affiche-ses-ambitions-pour-2027/",
+   "source": "MMA Official",
+   "date": "2027-01-01T18:40:15+00:00",
+   "img": "",
+   "summary": "Benoît Saint Denis vise un retour dans le top 5 des légers en 2027. Le Français affronte Quillan Salkilld en tête d'affiche de l'UFC Sydney, le 7 février.",
+   "frame": true
+  },
   {
    "title": "Max Holloway annonce son ultime objectif pour 2027",
    "link": "https://lasueur.com/max-holloway-annonce-ultime-objectif-2027-1-1-2027",
