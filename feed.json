@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-01T07:30:36+00:00",
-  "ares": "2027-01-01T07:30:39+00:00",
-  "ksw": "2027-01-01T07:31:13+00:00",
-  "news": "2027-01-01T07:32:08+00:00"
+  "hexagone": "2027-01-01T09:02:06+00:00",
+  "ares": "2027-01-01T09:02:09+00:00",
+  "ksw": "2027-01-01T09:02:40+00:00",
+  "news": "2027-01-01T09:04:02+00:00"
  },
  "events": [
   {
@@ -4763,6 +4763,24 @@
  ],
  "news": [
   {
+   "title": "MVP MMA libère A.J. McKee et remodèle l’effectif hérité du PFL",
+   "link": "https://mma-official.com/mvp-mma-libere-a-j-mckee-et-remodele-leffectif-herite-du-pfl/",
+   "source": "MMA Official",
+   "date": "2027-01-01T08:41:36+00:00",
+   "img": "",
+   "summary": "MVP MMA a libéré le 31 décembre une partie des combattants du PFL, dont A.J. McKee. L'organisation remodèle son effectif autour des catégories de poids.",
+   "frame": true
+  },
+  {
+   "title": "Sac de ground and pound : forme, poids et remplissage pour un club de MMA",
+   "link": "https://mma-official.com/sac-de-ground-and-pound-forme-poids-et-remplissage-pour-un-club-de-mma/",
+   "source": "MMA Official",
+   "date": "2027-01-01T08:40:16+00:00",
+   "img": "",
+   "summary": "Le sac de ground and pound se frappe au sol, en silhouette de 102 cm ou en sac long de 150 cm. Poids, remplissage et enveloppe varient selon les modèles.",
+   "frame": true
+  },
+  {
    "title": "Six Français classés à l’UFC pour finir 2026, Ciryl Gane toujours champion des lourds",
    "link": "https://mma-official.com/six-francais-classes-a-lufc-pour-finir-2026-ciryl-gane-toujours-champion-des-lourds/",
    "source": "MMA Official",
@@ -4877,15 +4895,6 @@
    "date": "2026-12-30T20:20:00+00:00",
    "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
    "summary": "MMA – Bientôt la fin pour le champion ? En tout cas, Trevor Wittman, le coach de Justin…",
-   "frame": true
-  },
-  {
-   "title": "Dana White confirme un projet de simulcasts de l’UFC sur TNT et TBS dès 2027",
-   "link": "https://mma-official.com/dana-white-confirme-un-projet-de-simulcasts-de-lufc-sur-tnt-et-tbs-des-2027/",
-   "source": "MMA Official",
-   "date": "2026-12-30T13:30:20+00:00",
-   "img": "",
-   "summary": "Dana White évoque des simulcasts UFC sur TNT et TBS dès 2027, après une année jugée incroyable avec Paramount. Les cartes passent à 20 h dès janvier.",
    "frame": true
   },
   {
