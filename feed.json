@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-01T10:59:08+00:00",
-  "ares": "2027-01-01T10:59:12+00:00",
-  "ksw": "2027-01-01T10:59:45+00:00",
-  "news": "2027-01-01T11:00:44+00:00"
+  "hexagone": "2027-01-01T13:11:14+00:00",
+  "ares": "2027-01-01T13:11:17+00:00",
+  "ksw": "2027-01-01T13:11:47+00:00",
+  "news": "2027-01-01T13:12:37+00:00"
  },
  "events": [
   {
@@ -3136,6 +3136,11 @@
  },
  "videos": [
   {
+   "id": "NGY-U4az_XE",
+   "title": "Jorge Masvidal vs Darren Till | FULL FIGHT",
+   "date": "2027-01-01T12:45:31Z"
+  },
+  {
    "id": "67STK-0eOcc",
    "title": "Greg MMA vs Claudio Rocha : L'ULTIME combat d'une LÉGENDE du MMA français ?",
    "date": "2026-12-31T17:00:13Z"
@@ -4763,6 +4768,15 @@
  ],
  "news": [
   {
+   "title": "Une star du PFL interpelle Dana White",
+   "link": "https://lasueur.com/une-star-du-pfl-interpelle-dana-white-01-01-2026",
+   "source": "La Sueur",
+   "date": "2027-01-01T12:07:16+00:00",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png",
+   "summary": "MMA – Une star du PFL envoie un message au président de l’UFC. MVP vient de faire une…",
+   "frame": true
+  },
+  {
    "title": "Venum Tactical XT ou Hayabusa Icon : quel short de MMA choisir en 2026 ?",
    "link": "https://mma-official.com/venum-tactical-xt-ou-hayabusa-icon-quel-short-de-mma-choisir-en-2026/",
    "source": "MMA Official",
@@ -4886,15 +4900,6 @@
    "date": "2026-12-31T06:40:00+00:00",
    "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
    "summary": "MMA – Dernière danse pour la superstar ? En tout cas, Conor McGregor dévoile la date de son…",
-   "frame": true
-  },
-  {
-   "title": "Arman Tsarukyan abandonne un combat à cause de l’UFC",
-   "link": "https://lasueur.com/arman-tsarukyan-abandonne-combat-a-cause-de-lufc-31-12-2026",
-   "source": "La Sueur",
-   "date": "2026-12-31T05:59:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
-   "summary": "MMA – ça commence à sentir bon pour le prétendant au titre. D’ailleurs, Arman Tsarukyan abandonne un combat…",
    "frame": true
   },
   {
