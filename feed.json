@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-02T07:14:06+00:00",
-  "ares": "2027-01-02T07:14:09+00:00",
-  "ksw": "2027-01-02T07:14:44+00:00",
-  "news": "2027-01-02T07:15:39+00:00"
+  "hexagone": "2027-01-02T08:57:02+00:00",
+  "ares": "2027-01-02T08:57:05+00:00",
+  "ksw": "2027-01-02T08:57:40+00:00",
+  "news": "2027-01-02T08:58:34+00:00"
  },
  "events": [
   {
@@ -4767,6 +4767,15 @@
   }
  ],
  "news": [
+  {
+   "title": "Histoire du tatami : de la paille et de l’igusa japonaises aux tatamis en mousse du judo et du MMA",
+   "link": "https://mma-official.com/histoire-du-tatami-de-la-paille-et-de-ligusa-japonaises-aux-tatamis-en-mousse-du-judo-et-du-mma/",
+   "source": "MMA Official",
+   "date": "2027-01-02T08:40:18+00:00",
+   "img": "",
+   "summary": "Le tatami japonais associe un cœur de paille comprimée et une face en igusa. Le judo l'adopte dès 1882, et ses tapis actuels sont en mousse à motif tatami.",
+   "frame": true
+  },
   {
    "title": "MVP MMA se justifie après avoir viré des centaines d’athlètes",
    "link": "https://lasueur.com/mvp-mma-justifie-apres-avoir-vire-centaines-athletes-1-1-2027",
