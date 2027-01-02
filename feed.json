@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-01T22:50:59+00:00",
-  "ares": "2027-01-01T22:51:02+00:00",
-  "ksw": "2027-01-01T22:51:36+00:00",
-  "news": "2027-01-01T22:52:49+00:00"
+  "hexagone": "2027-01-02T01:16:58+00:00",
+  "ares": "2027-01-02T01:17:02+00:00",
+  "ksw": "2027-01-02T01:17:36+00:00",
+  "news": "2027-01-02T01:18:29+00:00"
  },
  "events": [
   {
@@ -1934,7 +1934,7 @@
    "heightCm": 180,
    "age": 31,
    "record": "8-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "damienlapilus": {
    "name": "Damien Lapilus",
@@ -1945,7 +1945,7 @@
    "heightCm": 173,
    "age": 37,
    "record": "22-15-3",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "sambasima": {
    "name": "Samba Sima",
@@ -1956,13 +1956,13 @@
    "heightCm": 174,
    "age": 23,
    "record": "4-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "uuganbayarbatsukh": {
    "name": "Uuganbayar Batsukh",
    "url": "https://hexagonemma.fr/en/combattant/uuganbayar-batsukh-2/",
    "record": "5-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "romaindebienne": {
    "name": "Romain Debienne",
@@ -1973,7 +1973,7 @@
    "heightCm": 177,
    "age": 30,
    "record": "12-8-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "christopherodena": {
    "name": "Christopher Odena",
@@ -1983,7 +1983,7 @@
    "country": "France",
    "heightCm": 186,
    "record": "4-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mouhamedgueye": {
    "name": "Mouhamed Gueye",
@@ -1993,13 +1993,13 @@
    "country": "Senegal",
    "age": 23,
    "record": "3-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "dannyhartwell": {
    "name": "Danny Hartwell",
    "url": "https://hexagonemma.fr/en/combattant/danny-hartwell-2/",
    "record": "5-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "williamsifran": {
    "name": "William Sifran",
@@ -2008,25 +2008,25 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "3-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "oliverbuendia": {
    "name": "Oliver Buendia",
    "url": "https://hexagonemma.fr/en/combattant/oliver-buendia-2/",
    "record": "0-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "ihsanguerard": {
    "name": "Ihsan Guerard",
    "url": "https://hexagonemma.fr/en/combattant/ihsan-guerard-2/",
    "record": "0-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "hordytandala": {
    "name": "Hordy Tandala",
    "url": "https://hexagonemma.fr/en/combattant/hordy-tandala-2/",
    "record": "0-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "abdulhussainkhil": {
    "name": "Abdul Hussainkhil",
@@ -2035,13 +2035,13 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "1-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "jonathanmavakala": {
    "name": "Jonathan Mavakala",
    "url": "https://hexagonemma.fr/en/combattant/jonathan-mavakala-2/",
    "record": "1-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "davygallon": {
    "name": "Davy Gallon",
@@ -2052,7 +2052,7 @@
    "heightCm": 173,
    "age": 37,
    "record": "25-10-2",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "theoulrich": {
    "name": "Théo Ulrich",
@@ -2063,7 +2063,7 @@
    "heightCm": 185,
    "age": 25,
    "record": "8-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "tamerlanalbiekov": {
    "name": "Tamerlan Albiekov",
@@ -2074,7 +2074,7 @@
    "heightCm": 180,
    "age": 26,
    "record": "6-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "anthonymorel": {
    "name": "Anthony Morel",
@@ -2084,7 +2084,7 @@
    "country": "France",
    "heightCm": 184,
    "record": "7-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "anterodossantos": {
    "name": "Antero dos Santos",
@@ -2095,14 +2095,14 @@
    "heightCm": 165,
    "age": 29,
    "record": "8-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "georgesngoma": {
    "name": "Georges N’Goma",
    "url": "https://hexagonemma.fr/en/combattant/georges-ngoma-2/",
    "heightCm": 173,
    "record": "5-6-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "allanlandouzy": {
    "name": "Allan Landouzy",
@@ -2112,7 +2112,7 @@
    "country": "France",
    "heightCm": 171,
    "record": "3-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "benjaminmolnar": {
    "name": "Benjamin Molnar",
@@ -2123,7 +2123,7 @@
    "heightCm": 167,
    "age": 37,
    "record": "14-13-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "vaclavzemla": {
    "name": "Vaclav Zemla",
@@ -2134,7 +2134,7 @@
    "heightCm": 186,
    "age": 28,
    "record": "5-0-1",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "louisbokola": {
    "name": "Louis Bokola",
@@ -2143,7 +2143,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "1-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "oceanesamson": {
    "name": "Océane Samson",
@@ -2154,7 +2154,7 @@
    "heightCm": 161,
    "age": 29,
    "record": "4-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "laetitiagallardo": {
    "name": "Laetitia Gallardo",
@@ -2163,7 +2163,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "4-7-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "kalimmastouri": {
    "name": "Kalim Mastouri",
@@ -2173,7 +2173,7 @@
    "country": "France",
    "age": 27,
    "record": "1-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mathieuabbe": {
    "name": "Mathieu Abbé",
@@ -2182,7 +2182,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "1-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mathieuszymborski": {
    "name": "Mathieu Szymborski",
@@ -2191,7 +2191,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "3-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "olivierfleurmon": {
    "name": "Olivier Fleurmon",
@@ -2200,7 +2200,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "1-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "leopoldgoi": {
    "name": "Leopold Goi",
@@ -2211,7 +2211,7 @@
    "heightCm": 173,
    "age": 29,
    "record": "9-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "pauldenisnavero": {
    "name": "Paul Denis Navero",
@@ -2222,7 +2222,7 @@
    "heightCm": 173,
    "age": 24,
    "record": "4-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "bilallabid": {
    "name": "Bilal Labid",
@@ -2232,7 +2232,7 @@
    "country": "Morocco",
    "heightCm": 173,
    "record": "3-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "arnaudprigent": {
    "name": "Arnaud Prigent",
@@ -2243,7 +2243,7 @@
    "heightCm": 175,
    "age": 27,
    "record": "5-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "ibrahimdiallo": {
    "name": "Ibrahim Diallo",
@@ -2253,7 +2253,7 @@
    "country": "France",
    "age": 38,
    "record": "4-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "alexhue": {
    "name": "Alex Hue",
@@ -2262,7 +2262,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "2-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "pierremanzo": {
    "name": "Pierre Manzo",
@@ -2272,7 +2272,7 @@
    "country": "France",
    "heightCm": 180,
    "record": "2-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "rayanbalbali": {
    "name": "Rayan Balbali",
@@ -2282,7 +2282,7 @@
    "country": "France",
    "heightCm": 173,
    "record": "2-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "youssoufouattara": {
    "name": "Youssouf Ouattara",
@@ -2293,7 +2293,7 @@
    "heightCm": 174,
    "age": 30,
    "record": "4-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "sabercherifi": {
    "name": "Saber Cherifi",
@@ -2302,7 +2302,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "1-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "axeljeanalphonse": {
    "name": "Axel Jean Alphonse",
@@ -2311,7 +2311,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "1-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mahamadedembasamba": {
    "name": "Mahamade Demba Samba",
@@ -2320,7 +2320,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "1-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "danygbeassor": {
    "name": "Dany Gbeassor",
@@ -2329,7 +2329,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "0-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "nicolaebivol": {
    "name": "Nicolae Bivol",
@@ -2340,7 +2340,7 @@
    "heightCm": 178,
    "age": 30,
    "record": "8-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "davidsipra": {
    "name": "David Sipra",
@@ -2351,7 +2351,7 @@
    "heightCm": 179,
    "age": 34,
    "record": "5-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "eliecaille": {
    "name": "Elie Caille",
@@ -2362,7 +2362,7 @@
    "heightCm": 183,
    "age": 26,
    "record": "8-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mahamadousoukouna": {
    "name": "Mahamadou Soukouna",
@@ -2373,7 +2373,7 @@
    "heightCm": 180,
    "age": 25,
    "record": "5-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "tomasgalko": {
    "name": "Tomáš Galko",
@@ -2383,7 +2383,7 @@
    "country": "Slovakia",
    "heightCm": 173,
    "record": "2-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "axelalfandari": {
    "name": "Axel Alfandari",
@@ -2394,7 +2394,7 @@
    "heightCm": 178,
    "age": 25,
    "record": "2-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "nessimkhettou": {
    "name": "NESSIM KHETTOU",
@@ -2405,7 +2405,7 @@
    "heightCm": 175,
    "age": 28,
    "record": "3-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mohammedaminemoufrij": {
    "name": "Mohammed Amine Moufrij",
@@ -2416,7 +2416,7 @@
    "heightCm": 179,
    "age": 25,
    "record": "1-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "ugovidal": {
    "name": "Ugo Vidal",
@@ -2426,7 +2426,7 @@
    "country": "France",
    "heightCm": 170,
    "record": "1-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "morganthong": {
    "name": "Morgan Thong",
@@ -2435,7 +2435,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "0-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "morganedehaye": {
    "name": "Morgane Dehaye",
@@ -2446,7 +2446,7 @@
    "heightCm": 162,
    "age": 29,
    "record": "5-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "alisoncanot": {
    "name": "Alison Canot",
@@ -2456,7 +2456,7 @@
    "country": "France",
    "heightCm": 163,
    "record": "0-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "quentinarola": {
    "name": "Quentin Arola",
@@ -2466,7 +2466,7 @@
    "country": "France",
    "heightCm": 176,
    "record": "7-7-1",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "azevedojunior": {
    "name": "Azevedo Junior",
@@ -2476,7 +2476,7 @@
    "country": "Portugal",
    "heightCm": 168,
    "record": "5-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "anzorbaybatyrov": {
    "name": "Anzor Baybatyrov",
@@ -2486,7 +2486,7 @@
    "country": "France",
    "age": 24,
    "record": "8-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "bozidartrivunovic": {
    "name": "Božidar Trivunović",
@@ -2496,7 +2496,7 @@
    "country": "Serbia",
    "heightCm": 186,
    "record": "7-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "alanbaudot": {
    "name": "Alan Baudot",
@@ -2507,7 +2507,7 @@
    "heightCm": 191,
    "age": 38,
    "record": "8-5-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "laminesene": {
    "name": "Lamine Sene",
@@ -2518,7 +2518,7 @@
    "heightCm": 188,
    "age": 38,
    "record": "7-10-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "veronikazajicova": {
    "name": "Veronika Zajícová",
@@ -2529,7 +2529,7 @@
    "heightCm": 163,
    "age": 23,
    "record": "6-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "souhilarezki": {
    "name": "Souhil Arezki",
@@ -2540,7 +2540,7 @@
    "heightCm": 170,
    "age": 23,
    "record": "4-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "zelimkhanumarov": {
    "name": "Zelimkhan Umarov",
@@ -2551,7 +2551,7 @@
    "heightCm": 173,
    "age": 26,
    "record": "2-4-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "jozefjaloviar": {
    "name": "Jozef Jaloviar",
@@ -2562,7 +2562,7 @@
    "heightCm": 185,
    "age": 36,
    "record": "5-6-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "jonathangarcia": {
    "name": "Jonathan Garcia",
@@ -2572,7 +2572,7 @@
    "country": "Spain",
    "heightCm": 173,
    "record": "6-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "alancordeiro": {
    "name": "Alan Cordeiro",
@@ -2583,7 +2583,7 @@
    "heightCm": 172,
    "age": 33,
    "record": "5-4-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "hugoboigeolbaggioni": {
    "name": "Hugo Boigeol Baggioni",
@@ -2594,7 +2594,7 @@
    "heightCm": 183,
    "age": 24,
    "record": "3-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "haikkhodedanian": {
    "name": "Haik Khodedanian",
@@ -2604,7 +2604,7 @@
    "country": "France",
    "heightCm": 180,
    "record": "1-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "leonardodeoliveira": {
    "name": "Leonardo de Oliveira",
@@ -2615,7 +2615,7 @@
    "heightCm": 163,
    "age": 35,
    "record": "11-8-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "ryanerenagbo": {
    "name": "Ryan Eren Agbo",
@@ -2625,7 +2625,7 @@
    "country": "France",
    "heightCm": 188,
    "record": "5-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "anasazizoun": {
    "name": "Anas Azizoun",
@@ -2636,7 +2636,7 @@
    "heightCm": 183,
    "age": 28,
    "record": "6-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "muhammedfatihozturk": {
    "name": "Muhammed-Fatih Ozturk",
@@ -2645,7 +2645,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2025/09/turkey.png",
    "country": "Turkey",
    "record": "4-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "nezarbahaji": {
    "name": "Nezar Bahaji",
@@ -2655,7 +2655,7 @@
    "country": "France",
    "heightCm": 173,
    "record": "4-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "malikbendaho": {
    "name": "Malik Bendaho",
@@ -2665,7 +2665,7 @@
    "country": "Algeria",
    "age": 23,
    "record": "5-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "guillaumedelattre": {
    "name": "Guillaume Delattre",
@@ -2676,7 +2676,7 @@
    "heightCm": 175,
    "age": 28,
    "record": "4-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mazriammar": {
    "name": "Mazri Ammar",
@@ -2685,7 +2685,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "3-2-1",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "samuelediguardo": {
    "name": "Samuele Di Guardo",
@@ -2695,7 +2695,7 @@
    "country": "Italy",
    "heightCm": 185,
    "record": "4-4-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "oualytandia": {
    "name": "Oualy Tandia",
@@ -2706,7 +2706,7 @@
    "heightCm": 190,
    "age": 24,
    "record": "5-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "wilsonvarela": {
    "name": "WILSON VARELA",
@@ -2717,7 +2717,7 @@
    "heightCm": 184,
    "age": 31,
    "record": "13-8-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "magomedabdulaev": {
    "name": "Magomed Abdulaev",
@@ -2728,7 +2728,7 @@
    "heightCm": 178,
    "age": 28,
    "record": "4-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mariarodriguez": {
    "name": "María Rodríguez",
@@ -2739,7 +2739,7 @@
    "heightCm": 164,
    "age": 30,
    "record": "1-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "magomedumalov": {
    "name": "Magomed Umalov",
@@ -2749,7 +2749,7 @@
    "country": "France",
    "heightCm": 185,
    "record": "2-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "ibrahimadosso": {
    "name": "Ibrahima Dosso",
@@ -2758,7 +2758,7 @@
    "heightCm": 186,
    "age": 26,
    "record": "2-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "adamjankowski": {
    "name": "Adam Jankowski",
@@ -2766,7 +2766,7 @@
    "heightCm": 180,
    "age": 40,
    "record": "6-4-1",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "alexandratekenah": {
    "name": "Alexandra Tekenah",
@@ -2777,7 +2777,7 @@
    "heightCm": 175,
    "age": 33,
    "record": "7-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "jenethzarethmcturk": {
    "name": "Jenethzareth McTurk",
@@ -2785,14 +2785,14 @@
    "heightCm": 163,
    "age": 26,
    "record": "3-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mathysduragrin": {
    "name": "Mathys Duragrin",
    "url": "https://hexagonemma.fr/en/combattant/mathys-duragrin-2/",
    "heightCm": 173,
    "record": "5-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "heimogregorio": {
    "name": "Heimo Gregório",
@@ -2800,7 +2800,7 @@
    "heightCm": 165,
    "age": 32,
    "record": "4-5-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "samuelakesse": {
    "name": "Samuel Akesse",
@@ -2810,13 +2810,13 @@
    "country": "France",
    "heightCm": 188,
    "record": "0-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "shirzaytoraby": {
    "name": "Shirzay Toraby",
    "url": "https://hexagonemma.fr/en/combattant/shirzay-toraby-2/",
    "record": "2-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "sabirtalmoust": {
    "name": "Sabir Talmoust",
@@ -2827,7 +2827,7 @@
    "heightCm": 165,
    "age": 29,
    "record": "1-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "matthieulethoduclos": {
    "name": "MATTHIEU LETHO DUCLOS",
@@ -2838,7 +2838,7 @@
    "heightCm": 191,
    "age": 31,
    "record": "11-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "ilianbouafia": {
    "name": "Ilian Bouafia",
@@ -2849,7 +2849,7 @@
    "heightCm": 196,
    "age": 30,
    "record": "8-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "bafodegassama": {
    "name": "Bafodé Gassama",
@@ -2860,7 +2860,7 @@
    "heightCm": 187,
    "age": 32,
    "record": "4-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "lajospapp": {
    "name": "Lajos Papp",
@@ -2871,7 +2871,7 @@
    "heightCm": 187,
    "age": 29,
    "record": "7-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "maximilienvallot": {
    "name": "Maximilien Vallot",
@@ -2882,7 +2882,7 @@
    "heightCm": 168,
    "age": 33,
    "record": "7-6-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "alixjeanguillaume": {
    "name": "ALIX JEANGUILLAUME",
@@ -2893,7 +2893,7 @@
    "heightCm": 183,
    "age": 39,
    "record": "9-10-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "michaljelinek": {
    "name": "Michal Jelínek",
@@ -2901,14 +2901,14 @@
    "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Jelinek.png",
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/czech-republic.png",
    "country": "Czech republic",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "alannkeletela": {
    "name": "Alan Nkeletela",
    "url": "https://hexagonemma.fr/en/combattant/alan-nkeletela-2/",
    "photo": "https://hexagonemma.fr/wp-content/uploads/2025/03/Nkeletela.png",
    "record": "0-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "kevindel": {
    "name": "Kevin Del",
@@ -2918,14 +2918,14 @@
    "country": "France",
    "heightCm": 188,
    "record": "7-8-1",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "bastienpetit": {
    "name": "Bastien Petit",
    "url": "https://hexagonemma.fr/en/combattant/bastien-petit-2/",
    "age": 29,
    "record": "2-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "raphaelmebenga": {
    "name": "Raphael Mebenga",
@@ -2936,7 +2936,7 @@
    "heightCm": 190,
    "age": 40,
    "record": "1-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "lauranemaamar": {
    "name": "Laurane Maamar",
@@ -2947,7 +2947,7 @@
    "heightCm": 152,
    "age": 23,
    "record": "2-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "norbertnovenyijr": {
    "name": "Norbert Novenyi Jr",
@@ -2958,7 +2958,7 @@
    "heightCm": 180,
    "age": 27,
    "record": "10-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "clementgiordanengo": {
    "name": "Clement Giordanengo",
@@ -2969,7 +2969,7 @@
    "heightCm": 185,
    "age": 29,
    "record": "7-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "madalinpirvulescu": {
    "name": "Mădălin Pîrvulescu",
@@ -2980,7 +2980,7 @@
    "heightCm": 180,
    "age": 31,
    "record": "8-4-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "stephanecoignon": {
    "name": "Stéphane Coignon",
@@ -2991,7 +2991,7 @@
    "heightCm": 192,
    "age": 34,
    "record": "4-5-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "adelainzerga": {
    "name": "Adel Ain Zerga",
@@ -3002,7 +3002,7 @@
    "heightCm": 170,
    "age": 27,
    "record": "2-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "tombelmont": {
    "name": "Tom Belmont",
@@ -3011,7 +3011,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "1-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "kenzikhouadra": {
    "name": "Kenzi Khouadra",
@@ -3020,7 +3020,7 @@
    "flag": "https://hexagonemma.fr/wp-content/uploads/2022/11/france-1.png",
    "country": "France",
    "record": "0-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "paulemmanuelgnaze": {
    "name": "Paul Emmanuel Gnaze",
@@ -3031,7 +3031,7 @@
    "heightCm": 193,
    "age": 33,
    "record": "8-7-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "anassmehraz": {
    "name": "Anass Mehraz",
@@ -3041,7 +3041,7 @@
    "country": "France",
    "heightCm": 170,
    "record": "3-5-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "kassoumkone": {
    "name": "Kassoum Kone",
@@ -3050,7 +3050,7 @@
    "heightCm": 192,
    "age": 39,
    "record": "4-2-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "radenovakovic": {
    "name": "Rade Novaković",
@@ -3060,7 +3060,7 @@
    "country": "Serbia",
    "heightCm": 191,
    "record": "4-4-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "agithamadyan": {
    "name": "Agit Hamadyan",
@@ -3070,7 +3070,7 @@
    "country": "France",
    "age": 26,
    "record": "2-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "stefanzuparic": {
    "name": "Stefan Župarić",
@@ -3080,7 +3080,7 @@
    "country": "Serbia",
    "heightCm": 181,
    "record": "3-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "mathildeaschenbrenner": {
    "name": "Mathilde Aschenbrenner",
@@ -3091,7 +3091,7 @@
    "heightCm": 164,
    "age": 29,
    "record": "3-0-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "dianamuzychenko": {
    "name": "Diana Muzychenko",
@@ -3102,7 +3102,7 @@
    "heightCm": 163,
    "age": 27,
    "record": "1-3-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "salvatoreprahin": {
    "name": "Salvatore Prahin",
@@ -3113,7 +3113,7 @@
    "heightCm": 180,
    "age": 23,
    "record": "2-1-0",
-   "checked": "2026-12-26"
+   "checked": "2027-01-02"
   },
   "arnaldomoska": {
    "name": "Arnaldo Moska",
@@ -4921,6 +4921,15 @@
    "frame": true
   },
   {
+   "title": "UFC Dallas : Rodriguez vs Garcia, heure et carte",
+   "link": "https://combatsmma.fr/ufc-dallas-rodriguez-garcia-heure/",
+   "source": "Combats MMA",
+   "date": "2026-12-30T08:00:00+00:00",
+   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-dallas-etoile-octogone-3d.jpg",
+   "summary": "L'UFC reprend à Dallas le 16 janvier 2027 avec Yair Rodriguez contre Steve Garcia. Heure française et carte.",
+   "frame": true
+  },
+  {
    "title": "Rafael Fiziev affrontera Esteban Ribovics en main event de l’UFC Fight Night 300 à Las Vegas",
    "link": "https://boxemag.ouest-france.fr/ufc/rafael-fiziev-vs-esteban-ribovics-ufc-fight-night-300/",
    "source": "Boxemag",
@@ -4930,12 +4939,30 @@
    "frame": true
   },
   {
+   "title": "UFC 336 Van vs Kape : heure française et carte complète",
+   "link": "https://combatsmma.fr/ufc-336-van-kape-carte-heure/",
+   "source": "Combats MMA",
+   "date": "2026-12-29T08:00:00+00:00",
+   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-336-deux-ceintures-3d.jpg",
+   "summary": "L'UFC 336 a lieu à Toronto le 30 janvier 2027. Joshua Van défend son titre contre Manel Kape. Horaires et carte.",
+   "frame": true
+  },
+  {
    "title": "Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï",
    "link": "https://boxemag.ouest-france.fr/mma/jon-jones-francis-ngannou-mvp-dubai-noel-2027/",
    "source": "Boxemag",
    "date": "2026-12-28T13:12:19+00:00",
    "img": "",
    "summary": "Le superfight entre Jon Jones et Francis Ngannou est de nouveau sur la table. Selon Bloody Elbow, Nakisa Bidarian, cofondateur de Most Valuable Promotions et associé de Jake Paul, a affiché son ambition : faire de ce choc entre les deux anciens champions lourds de l’UFC la tête d’affiche de MVP Dubaï, le 24 décembre […] L’article Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï est apparu en premier sur Boxemag .",
+   "frame": true
+  },
+  {
+   "title": "Calendrier UFC 2027 : dates, villes et combats annoncés",
+   "link": "https://combatsmma.fr/calendrier-ufc-2027/",
+   "source": "Combats MMA",
+   "date": "2026-12-27T09:00:00+00:00",
+   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/calendrier-ufc-2027-3d.jpg",
+   "summary": "Toutes les dates UFC annoncées pour 2027, avec les villes, les combats principaux et les horaires français.",
    "frame": true
   }
  ],
