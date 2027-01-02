@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-02T14:50:44+00:00",
-  "ares": "2027-01-02T14:50:48+00:00",
-  "ksw": "2027-01-02T14:51:22+00:00",
-  "news": "2027-01-02T14:52:31+00:00"
+  "hexagone": "2027-01-02T16:51:36+00:00",
+  "ares": "2027-01-02T16:51:40+00:00",
+  "ksw": "2027-01-02T16:52:14+00:00",
+  "news": "2027-01-02T16:53:24+00:00"
  },
  "events": [
   {
@@ -4768,11 +4768,20 @@
  ],
  "news": [
   {
+   "title": "Justin Gaethje revient sur sa défaite face à Khabib Nurmagomedov",
+   "link": "https://lasueur.com/justin-gaethje-revient-sur-sa-defaite-face-a-khabib-nurmagomedov-02-01-2027",
+   "source": "La Sueur",
+   "date": "2027-01-02T16:13:19+00:00",
+   "img": "",
+   "summary": "MMA – Justin Gaethje explique que sa carrière n’aurait peut-être pas été aussi belle s’il avait vaincu Khabib…",
+   "frame": true
+  },
+  {
    "title": "Khamzat Chimaev rend hommage à Jon Jones",
    "link": "https://lasueur.com/khamzat-chimaev-rend-hommage-a-jon-jones-02-01-2027",
    "source": "La Sueur",
    "date": "2027-01-02T13:42:52+00:00",
-   "img": "",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f91d.png",
    "summary": "MMA – Khamzat Chimaev rend hommage à un combattant qu’il respecte : Jon Jones. Khamzat Chimaev est l’ancien…",
    "frame": true
   },
@@ -4781,7 +4790,7 @@
    "link": "https://lasueur.com/paddy-pimblett-sattaque-a-ilia-topuria-je-le-deteste-02-01-2027",
    "source": "La Sueur",
    "date": "2027-01-02T11:38:49+00:00",
-   "img": "",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f976.png",
    "summary": "MMA – Paddy Pimblett relance les hostilités avec son grand rival Ilia Topuria. Paddy Pimblett sort d’une victoire…",
    "frame": true
   },
@@ -4864,15 +4873,6 @@
    "date": "2027-01-01T18:40:15+00:00",
    "img": "",
    "summary": "Benoît Saint Denis vise un retour dans le top 5 des légers en 2027. Le Français affronte Quillan Salkilld en tête d'affiche de l'UFC Sydney, le 7 février.",
-   "frame": true
-  },
-  {
-   "title": "Max Holloway annonce son ultime objectif pour 2027",
-   "link": "https://lasueur.com/max-holloway-annonce-ultime-objectif-2027-1-1-2027",
-   "source": "La Sueur",
-   "date": "2027-01-01T16:50:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png",
-   "summary": "MMA – Superfight en perspective pour la légende de l’UFC. Ainsi, Max Holloway annonce son ultime objectif pour…",
    "frame": true
   },
   {
