@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-02T13:01:40+00:00",
-  "ares": "2027-01-02T13:01:44+00:00",
-  "ksw": "2027-01-02T13:02:17+00:00",
-  "news": "2027-01-02T13:03:08+00:00"
+  "hexagone": "2027-01-02T14:50:44+00:00",
+  "ares": "2027-01-02T14:50:48+00:00",
+  "ksw": "2027-01-02T14:51:22+00:00",
+  "news": "2027-01-02T14:52:31+00:00"
  },
  "events": [
   {
@@ -4768,6 +4768,15 @@
  ],
  "news": [
   {
+   "title": "Khamzat Chimaev rend hommage à Jon Jones",
+   "link": "https://lasueur.com/khamzat-chimaev-rend-hommage-a-jon-jones-02-01-2027",
+   "source": "La Sueur",
+   "date": "2027-01-02T13:42:52+00:00",
+   "img": "",
+   "summary": "MMA – Khamzat Chimaev rend hommage à un combattant qu’il respecte : Jon Jones. Khamzat Chimaev est l’ancien…",
+   "frame": true
+  },
+  {
    "title": "Paddy Pimblett s’attaque à Ilia Topuria : « Je le déteste »",
    "link": "https://lasueur.com/paddy-pimblett-sattaque-a-ilia-topuria-je-le-deteste-02-01-2027",
    "source": "La Sueur",
@@ -4867,15 +4876,6 @@
    "frame": true
   },
   {
-   "title": "Alexander Volkanovski : changement de carrière choc en 2027",
-   "link": "https://lasueur.com/alexander-volkanovski-changement-carriere-choc-2027-1-1-2027",
-   "source": "La Sueur",
-   "date": "2027-01-01T16:30:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
-   "summary": "MMA – Gros bouleversement en perspective pour l’Australien. En effet, Alexander Volkanovski va connaître un gros changement en…",
-   "frame": true
-  },
-  {
    "title": "Prochain combat de Robert Valentin : adversaire, date et heure en France",
    "link": "https://mma-official.com/prochain-combat-de-robert-valentin-adversaire-date-et-heure-en-france/",
    "source": "MMA Official",
@@ -4921,15 +4921,6 @@
    "frame": true
   },
   {
-   "title": "UFC Dallas : Rodriguez vs Garcia, heure et carte",
-   "link": "https://combatsmma.fr/ufc-dallas-rodriguez-garcia-heure/",
-   "source": "Combats MMA",
-   "date": "2026-12-30T08:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-dallas-etoile-octogone-3d.jpg",
-   "summary": "L'UFC reprend à Dallas le 16 janvier 2027 avec Yair Rodriguez contre Steve Garcia. Heure française et carte.",
-   "frame": true
-  },
-  {
    "title": "Rafael Fiziev affrontera Esteban Ribovics en main event de l’UFC Fight Night 300 à Las Vegas",
    "link": "https://boxemag.ouest-france.fr/ufc/rafael-fiziev-vs-esteban-ribovics-ufc-fight-night-300/",
    "source": "Boxemag",
@@ -4939,30 +4930,12 @@
    "frame": true
   },
   {
-   "title": "UFC 336 Van vs Kape : heure française et carte complète",
-   "link": "https://combatsmma.fr/ufc-336-van-kape-carte-heure/",
-   "source": "Combats MMA",
-   "date": "2026-12-29T08:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/ufc-336-deux-ceintures-3d.jpg",
-   "summary": "L'UFC 336 a lieu à Toronto le 30 janvier 2027. Joshua Van défend son titre contre Manel Kape. Horaires et carte.",
-   "frame": true
-  },
-  {
    "title": "Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï",
    "link": "https://boxemag.ouest-france.fr/mma/jon-jones-francis-ngannou-mvp-dubai-noel-2027/",
    "source": "Boxemag",
    "date": "2026-12-28T13:12:19+00:00",
    "img": "",
    "summary": "Le superfight entre Jon Jones et Francis Ngannou est de nouveau sur la table. Selon Bloody Elbow, Nakisa Bidarian, cofondateur de Most Valuable Promotions et associé de Jake Paul, a affiché son ambition : faire de ce choc entre les deux anciens champions lourds de l’UFC la tête d’affiche de MVP Dubaï, le 24 décembre […] L’article Jon Jones vs Francis Ngannou : MVP vise la veille de Noël 2027 à Dubaï est apparu en premier sur Boxemag .",
-   "frame": true
-  },
-  {
-   "title": "Calendrier UFC 2027 : dates, villes et combats annoncés",
-   "link": "https://combatsmma.fr/calendrier-ufc-2027/",
-   "source": "Combats MMA",
-   "date": "2026-12-27T09:00:00+00:00",
-   "img": "https://combatsmma.fr/wp-content/uploads/2026/12/calendrier-ufc-2027-3d.jpg",
-   "summary": "Toutes les dates UFC annoncées pour 2027, avec les villes, les combats principaux et les horaires français.",
    "frame": true
   }
  ],
