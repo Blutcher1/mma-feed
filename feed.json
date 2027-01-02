@@ -1,10 +1,10 @@
 {
  "v": 2,
  "sources": {
-  "hexagone": "2027-01-02T10:49:04+00:00",
-  "ares": "2027-01-02T10:49:07+00:00",
-  "ksw": "2027-01-02T10:49:42+00:00",
-  "news": "2027-01-02T10:50:32+00:00"
+  "hexagone": "2027-01-02T13:01:40+00:00",
+  "ares": "2027-01-02T13:01:44+00:00",
+  "ksw": "2027-01-02T13:02:17+00:00",
+  "news": "2027-01-02T13:03:08+00:00"
  },
  "events": [
   {
@@ -4768,6 +4768,42 @@
  ],
  "news": [
   {
+   "title": "Paddy Pimblett s’attaque à Ilia Topuria : « Je le déteste »",
+   "link": "https://lasueur.com/paddy-pimblett-sattaque-a-ilia-topuria-je-le-deteste-02-01-2027",
+   "source": "La Sueur",
+   "date": "2027-01-02T11:38:49+00:00",
+   "img": "",
+   "summary": "MMA – Paddy Pimblett relance les hostilités avec son grand rival Ilia Topuria. Paddy Pimblett sort d’une victoire…",
+   "frame": true
+  },
+  {
+   "title": "Topuria passe sur le billard avant son retour à l’UFC",
+   "link": "https://lasueur.com/topuria-passe-sur-le-billard-avant-son-retour-a-lufc-02-01-2027",
+   "source": "La Sueur",
+   "date": "2027-01-02T11:32:00+00:00",
+   "img": "",
+   "summary": "MMA – Victime d’une luxation de l’épaule lors de sa dernière sortie à l’UFC, Aleksandre Topuria a dû…",
+   "frame": true
+  },
+  {
+   "title": "Après 16 ans aux côtés d’Alexander Volkanovski, son entraîneur brise le silence",
+   "link": "https://lasueur.com/apres-16-ans-aux-cotes-dalexander-volkanovski-son-entraineur-brise-le-silence-02-01-2027",
+   "source": "La Sueur",
+   "date": "2027-01-02T11:15:00+00:00",
+   "img": "",
+   "summary": "MMA – Joe Lopez officialise sa séparation avec Alexander Volkanovski après seize années de collaboration. C’est une page…",
+   "frame": true
+  },
+  {
+   "title": "Diego Lopes dévoile son combat de rêve pour 2027",
+   "link": "https://lasueur.com/diego-lopes-devoile-son-combat-de-reve-pour-2027-02-01-2027",
+   "source": "La Sueur",
+   "date": "2027-01-02T11:06:37+00:00",
+   "img": "",
+   "summary": "MMA – Diego Lopes dévoile le choc qu’il aimerait le plus voir en 2027 à l’UFC. Diego Lopes…",
+   "frame": true
+  },
+  {
    "title": "Islam Makhachev critique le choc Prates vs. Morales",
    "link": "https://lasueur.com/islam-makhachev-critique-le-choc-prates-vs-morales-02-01-2027",
    "source": "La Sueur",
@@ -4840,15 +4876,6 @@
    "frame": true
   },
   {
-   "title": "Viré par MVP MMA, une des plus grosses stars du PFL vise déjà l’UFC",
-   "link": "https://lasueur.com/vire-mvp-mma-une-des-plus-grosses-stars-du-pfl-vise-deja-lufc-1-1-2027",
-   "source": "La Sueur",
-   "date": "2027-01-01T15:55:00+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png",
-   "summary": "MMA – AJ McKee a été évincé sans ménagement. Mais la star du PFL semble filer tout droit…",
-   "frame": true
-  },
-  {
    "title": "Prochain combat de Robert Valentin : adversaire, date et heure en France",
    "link": "https://mma-official.com/prochain-combat-de-robert-valentin-adversaire-date-et-heure-en-france/",
    "source": "MMA Official",
@@ -4858,39 +4885,12 @@
    "frame": true
   },
   {
-   "title": "Arman Tsarukyan nomme son adversaire de rêve",
-   "link": "https://lasueur.com/arman-tsarukyan-nomme-son-adversaire-de-reve-01-01-2027",
-   "source": "La Sueur",
-   "date": "2027-01-01T13:57:57+00:00",
-   "img": "",
-   "summary": "MMA – Arman Tsarukyan nomme le combattant qu’il aimerait affronter à son prime. Arman Tsarukyan est l’un des…",
-   "frame": true
-  },
-  {
-   "title": "Une star du PFL interpelle Dana White",
-   "link": "https://lasueur.com/une-star-du-pfl-interpelle-dana-white-01-01-2026",
-   "source": "La Sueur",
-   "date": "2027-01-01T12:07:16+00:00",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png",
-   "summary": "MMA – Une star du PFL envoie un message au président de l’UFC. MVP vient de faire une…",
-   "frame": true
-  },
-  {
    "title": "Venum Tactical XT ou Hayabusa Icon : quel short de MMA choisir en 2026 ?",
    "link": "https://mma-official.com/venum-tactical-xt-ou-hayabusa-icon-quel-short-de-mma-choisir-en-2026/",
    "source": "MMA Official",
    "date": "2027-01-01T11:00:20+00:00",
    "img": "",
    "summary": "Le Venum Tactical XT et le Hayabusa Icon visent le même rayon short de MMA. Comparaison du tissu, de la fermeture et des fentes latérales avant achat.",
-   "frame": true
-  },
-  {
-   "title": "Jake Paul et MVP font le ménage et vire un de leur champion et 350 combattants",
-   "link": "https://lasueur.com/jake-paul-et-mvp-font-le-menage-et-vire-un-de-leur-champion-et-350-combattants-01-01-2026",
-   "source": "La Sueur",
-   "date": "2027-01-01T11:00:00+00:00",
-   "img": "",
-   "summary": "MMA – À peine arrivé aux commandes du PFL, MVP se sépare de plusieurs combattants, dont son champion…",
    "frame": true
   },
   {
@@ -4909,15 +4909,6 @@
    "date": "2027-01-01T08:41:36+00:00",
    "img": "",
    "summary": "MVP MMA a libéré le 31 décembre une partie des combattants du PFL, dont A.J. McKee. L'organisation remodèle son effectif autour des catégories de poids.",
-   "frame": true
-  },
-  {
-   "title": "Sac de ground and pound : forme, poids et remplissage pour un club de MMA",
-   "link": "https://mma-official.com/sac-de-ground-and-pound-forme-poids-et-remplissage-pour-un-club-de-mma/",
-   "source": "MMA Official",
-   "date": "2027-01-01T08:40:16+00:00",
-   "img": "",
-   "summary": "Le sac de ground and pound se frappe au sol, en silhouette de 102 cm ou en sac long de 150 cm. Poids, remplissage et enveloppe varient selon les modèles.",
    "frame": true
   },
   {
